@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-11-28T07:54:43Z",
+  "updated_at": "2026-11-28T20:10:28Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
     {
+      "title": "Urban canopy Archives",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ucUFLT1VHcktHWUQ2Ul9HNXd2MG9SbjZpQ2dpWU1VQ1BSeWFDU1BwSXRmOTFqQkxHY0xvNzRNZVlQa244VWIzTnU2bkYyYUk3WjQ4cnBmR05FWjUzVmJydA?oc=5",
+      "published_at": "2026-11-28T14:44:47Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
       "title": "Thoroughbred Park precinct to require public or community housing",
       "source": "Region Canberra",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnpzZmxrUDFGWEg0N05YOWtFZzZfY2ZYU0E1OVRjM3JsUnQ1QXo3TXJoVndCOXlwb096cTAzZDdzQlFXNEpWb1FiUWUwNXpKNzZtMTU4TWdPaWQxRk5xRXhXN2ZDbmExUC1RSXhaNDlCU1YzSUc2eEVqUTdBQTJfUHdtbUFVRG43OUE3d2R6S09UdEwzeXVYLUtsVnE?oc=5",
-      "published_at": "2026-11-28T02:21:01Z",
+      "published_at": "2026-11-28T09:13:44Z",
       "region": "Canberra",
       "topic": "Housing & residential"
     },
@@ -24,8 +32,8 @@
     {
       "title": "Why the money being poured into housing isn't making life easier",
       "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9399629/is-social-housing-the-best-way-to-improve-affordability/?src=rss",
-      "published_at": "2026-11-27T18:30:00Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR2lCZ05QUERURGNpdWxmOXJ0NmU5V09Pam1BNXJmTVYzOTNmN0Z0WHNpVTJTRk1Seks3MV9nMllzdXNSdDNEcXhsQ1pLaDFlRElCaVdVR2hBMzc0dUtKNHk5M0FtOG1IRGU3TlNQZEp2cy1WSVJmN3FnR1BsS3F6NmhuajhQWDFIOVlZak1OR0lqeFJWcUZXZlUtMEVyYkswWkV4MnBn?oc=5",
+      "published_at": "2026-11-27T18:33:41Z",
       "region": "Canberra",
       "topic": "Housing & residential"
     },
@@ -401,14 +409,6 @@
       "title": "Melbourne Property Market Outlook 2025",
       "source": "Property Update",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QdHg0V21ZUXB4Z2UwUnV0WF9LMVd3d05MbVhuZTA3MmNFVFFGTTZPNGdkdVNrQTE4bjRSSmdBMjVWLW5pVVAwaXpFLWpMNzlteGtia2ZRRWNUdUFUOGJ6UlhDajNmVm16YXlrcw?oc=5",
-      "published_at": "2026-11-23T08:00:00Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "What’s ahead for Brisbane’s property market?",
-      "source": "Property Update",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TWV9TeDg2Njh2dXR4eGVmMDNzVVNudXI5YXJaVTZ4a1VyaTV5dDZGcDVzcm1tNUdDSU1FRjdTbUlyeWFRWTVQcjBHdE1hQmhLX1pSWVAtcXdYQU5zc2xlVm9fVHh5dUN1Zm16MmY4N2hGdlhoR1pF?oc=5",
       "published_at": "2026-11-23T08:00:00Z",
       "region": "Australia",
       "topic": "Development"
