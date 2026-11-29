@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-11-28T20:10:28Z",
+  "updated_at": "2026-11-29T07:33:31Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "OPPORTUNITY FOR URGENT RESET: PROPERTY COUNCIL CONGRATULATES WILSON LIBERAL GOVERNMENT",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTFNNYVRORUF2Q0RhclZGc1ZsQ3FCdDRUYjdxbng5R2o2VERFYkpldzR2cEh1TUdheG9fckY0SDhMZHZsSldiNlNNQjRkWkozRjdubWZmeDB5V3p3NmRRbzZ4NjdqejhJb19tdkIwWkw0bVE5LXdScHh6UW9hT0lxQTVubG53RlNhNXF0YU9YcW9nOWxLOFZRUDFibF8wRmxKRnFUYTBNTEZvNTJSbE8yOFdaUTNYel9RTzJLajVKTE5iZG1UOThxNkpodUlDUG1z?oc=5",
+      "published_at": "2026-11-28T22:03:55Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
     {
       "title": "Urban canopy Archives",
       "source": "Property Council Australia",
@@ -38,20 +46,20 @@
       "topic": "Housing & residential"
     },
     {
-      "title": "Developer of 350-unit Belconnen project enters receivership, leaving buyers worried",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9399043/belconnen-markets-residences-developer-in-administration/?src=rss",
-      "published_at": "2026-11-27T18:30:00Z",
-      "region": "Canberra",
-      "topic": "Development"
-    },
-    {
       "title": "'Significant step': major win for Woden light rail",
       "source": "The Canberra Times",
       "url": "https://www.canberratimes.com.au/story/9399596/light-rail-to-woden-granted-federal-environmental-approval/?src=rss",
       "published_at": "2026-11-27T18:30:00Z",
       "region": "Canberra",
       "topic": "Infrastructure"
+    },
+    {
+      "title": "Developer of 350-unit Belconnen project enters receivership, leaving buyers worried",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9399043/belconnen-markets-residences-developer-in-administration/?src=rss",
+      "published_at": "2026-11-27T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Development"
     },
     {
       "title": "Next light rail stage granted environmental approval in 'significant' step",
@@ -402,14 +410,6 @@
       "source": "Green Street News",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YWnBjTnlnbW9LUEE5TlZkUG92VFpXRC1OTGJySDg0bjc5V0tURVpiZU93bUlyZ3ZmeEY2SGtOMTFjQWJtN0c2TjI5Z2dCRGZwMTZiQmhWaDdVMGJMUGU5cFNWWFd6NVlhUFpjN0Y2Rjd6d21ObUV5U3ZabFR6cHc?oc=5",
       "published_at": "2026-11-23T22:27:32Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "Melbourne Property Market Outlook 2025",
-      "source": "Property Update",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QdHg0V21ZUXB4Z2UwUnV0WF9LMVd3d05MbVhuZTA3MmNFVFFGTTZPNGdkdVNrQTE4bjRSSmdBMjVWLW5pVVAwaXpFLWpMNzlteGtia2ZRRWNUdUFUOGJ6UlhDajNmVm16YXlrcw?oc=5",
-      "published_at": "2026-11-23T08:00:00Z",
       "region": "Australia",
       "topic": "Development"
     },
