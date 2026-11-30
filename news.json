@@ -1,10 +1,50 @@
 {
-  "updated_at": "2026-11-29T20:36:09Z",
+  "updated_at": "2026-11-30T08:31:02Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "Australia-first plant in Perth’s north already looking beyond housing",
+      "source": "The Age",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcnBRSnFXT1VoMkN0UjY4Nmxtb0ZVMmp5a0c3VVNoNy1Yekc0dnpXYjhvaEFBaTdtSlVobFdoc1BkdG9ycTdJYi02dHNSaS1YUmNNMURSLXdhTHlrQVpZMkVZdGdna3VFMEZGb3h2SDVVTURJN2xDU2oyT29vY25xVF9xcWlzRHNRaWdGaUtHNHp4U1lyMkk5U1NmSXhETXh0VVZVWjM2V1BDeDNZSGg0bklPWG1nbTIzc1h1bnprUXFUeV9IZXQtQVlQOWJuSnBhZUF5YWJXWHFXNGM?oc=5",
+      "published_at": "2026-11-30T05:24:49Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "$8.9m boost for new Perth soccer precinct",
+      "source": "Inside State Government",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSVJUMUwtV0FCOFZKaEs3NXYxOTE0LVBGVXVkdmZfMFc1WjJmckttNERnbmVPT0FLYnpZNkhNU1Q4MVNGM0hnVzNabldnbXVBb184MDFXSkVBMkNic3Z4dGEzSkR6ay1Zb3N2Y1BJbVBUWmJWaWh5dWJsT085VnpUTm4tbU9wRzdkdnc?oc=5",
+      "published_at": "2026-11-30T03:26:41Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "The growing Sydney precinct putting liveability first – and the new release helping buyers get in",
+      "source": "Real Estate",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcHR5WEUta3Z2QXQyaHFDWmsyc3F5aElieUxOanRBbGRCbDFsWmRqU0Q3RTV2emQ2eG5lSFdXc1BOcTRaQVdtVEVFejduZU1GNktSMFV2eFpYRFBxdDh4LUczRGdBdUZ0ZUw0TmxqYTVrZVJRQzlLNmo5RE1KcG1pQmlqNGg5OTBzaVdxWllPUEtJU2pMYXA5dDlMSHZVX2JKWFNIQW5YemRVTHhENjlKSmdSaFRxYmszR2VUdHpZVDVUak1pRFFhcGh6QQ?oc=5",
+      "published_at": "2026-11-30T02:01:47Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "New affordable rental homes in the inner north",
+      "source": "Chief Minister, Treasury and Economic Development Directorate",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQWZONDFVNmU5WmU4YTN2VFM5SDdqM2todVhTeEdoYmtVeVVzUHdwSndGX3diYzdhaEpwckJWN2ZGLVB6dlQtWEl6RWVZRk1mU252Y2tpSVMxMEFLX3FKRnhuNWRrejh0ZWZSS1AwZmlfbnlUc2ZWQklBcmlxYko3S0VwYms5NlVXdEhSZ0VhQmo5V0N2Z1BLRjVNQjQ2QU5KMWRxXzFkVG0tQ0RrYkI0MkxYTUw5X0ZyeWJNVDhoNWJOUWZqQjRWSFE4dXFkeDhWanhhNm5n?oc=5",
+      "published_at": "2026-11-30T00:24:30Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Dexus’ Melbourne industrial precinct secures approval",
+      "source": "Green Street News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWF9oSnl4TXpFRDF0NmtyWjlVbzdHQ3JCT0R4YjVWVWpWQ3dMQUJYLTFsWUFwVUZkeDBNTGYzVXB4djFXTllxYnYwaGs1TzRMMVZYaVowSlluTThzcWwzSWNHQUdYQkZLZjBPQzZ3dXAxeHVFbUNRUGNpVFVyX3RaU1VwNEpkV3ozcWctMzRZR2poU3c?oc=5",
+      "published_at": "2026-11-29T21:47:05Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
     {
       "title": "Norwood’s iconic The Parade could be transformed by a bold 84-apartment, 7-storey plan",
       "source": "Adelaide Now",
@@ -12,6 +52,14 @@
       "published_at": "2026-11-29T18:33:45Z",
       "region": "Australia",
       "topic": "Housing & residential"
+    },
+    {
+      "title": "First Canberra school microforest under development to platform kid scientists' data collection",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9399403/first-canberra-school-microforest-under-development-to-platform-kid-scientists-data-collection/?src=rss",
+      "published_at": "2026-11-29T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Infrastructure"
     },
     {
       "title": "300 sports projects on Canberra’s wish list, but infrastructure audit may miss deadline",
@@ -382,44 +430,12 @@
       "topic": "Land & precincts"
     },
     {
-      "title": "R.Corporation drives urban renewal for South Melbourne’s Normanby Road",
-      "source": "Build Australia",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVFOQ2FaMTlYUWtUMzVaOVFiY1JyYkVxT3YwRWV3bFYzbUhoaC0yU0w2YXhFVWZGZVBDdGMydm9VaVdSMUNDaDN0eW5YdGJUaEQ1eTE4Y0xOVXJZRmZnVTUtODh0d3ExblFYRUFGTkp5cEV2TWdjLXM5NVNsZ2pHVF9IMW9MQUdwU0RZSjJyVU5jSmdJT1FlUUNEN2tfSUVSay1IVmRYQmhuTHo5bHVNUjlxMA?oc=5",
-      "published_at": "2026-11-24T08:39:10Z",
-      "region": "Australia",
-      "topic": "Infrastructure"
-    },
-    {
-      "title": "Jobs slump could signal the end of rate rises, and property markets finding a floor | Property Insiders",
-      "source": "Property Update",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94QnctUTFCajB5Sm5renNBLUpxOUhGZ3JTdDRxbXA3cWY2aHIweWV0NkNybVNVQUZyY0xxR0hWU3lpTFltZmVwODQ5UC10QnY0dUg4Z1Y2QmpzbFAxYnp2MzloVGkyck1MVlZZeXA2WUdSdw?oc=5",
-      "published_at": "2026-11-24T08:00:00Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
       "title": "Firefighter injured, 100 evacuated during civic building fire",
       "source": "The Canberra Times",
       "url": "https://www.canberratimes.com.au/story/9397292/firefighter-injured-battling-rooftop-fire-in-canberras-cbd/?src=rss",
       "published_at": "2026-11-24T03:28:20Z",
       "region": "Canberra",
       "topic": "Development"
-    },
-    {
-      "title": "Property Council support for Sydney’s Special Entertainment Precinct proposal",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeHJyWGZ5Ykc3Nk03Q2RiT2tRTVBWcmdBQnJDbHNrb0VIQThrR0R5VDlzLW5jZFpFdGZNOWN0cWRUdS1RNGQ3bnlxaDZsclJ4bjRFd3ZzV1FfZ3Nvd2Jjemw1TDBrNktHMmtZWVhoMlloMFZibWcxODhiUTd4NzhqM0xRQWkxeGxvUXNIbXNzWDdGTWhvZkY1SFVfeU1mcl84cjV5bkM4SHFmUXRZZFd2ZEM0cmgxeFlIN01iaGVlZWY?oc=5",
-      "published_at": "2026-11-24T02:57:22Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
-    },
-    {
-      "title": "Dollarama chooses Kensington’s Younghusband precinct for Australian headquarters",
-      "source": "themelburnian.au",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMWVSUXE5aHJ3WXVfUjlVZmNyWnpfdTR3aEZHZW1ibFdmY3NEWWs4NHgtbjZrVTVQX1BsZE5ISFNmek9JQ1E3SDJZeVpHOC1nX2VNNEFIWHRtd2RwZmtrSG0wQmVkZ215U0tOQmo0MWI5aHZzd2pRZnI1VzhPc0pERV9CMDFwQm5pWXlINWxKdE9NMGtzNlM2bk11RTRSUFNWSEFqR2xYOGo?oc=5",
-      "published_at": "2026-11-24T02:02:00Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
     },
     {
       "title": "Stabbing, biting, property damage: police called to multiple alleged family violence incidents on weekend",
@@ -498,22 +514,6 @@
       "source": "The Canberra Times",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2dLX1B2WnZjR1k5Rk9xVXM3dFpySGFFTktEeUpRckxjNHZUdGlrRk9NdDhGSlZ1RTNkU0F6Uk1pY085ZV93RHNrVzhZQUN0cFNwX3lxUm1uMkV2RWdGQUN4MFR0ZWdBVUhJSWFHN0VGTEFINHo5UnJuWDRuTEgycV8tNlhGY0stOTV6Sm1sUTdSakhYVk9jN20wMXZrZW9uNUx6U1hmQWwzdUZX?oc=5",
       "published_at": "2026-11-19T18:30:40Z",
-      "region": "Canberra",
-      "topic": "Development"
-    },
-    {
-      "title": "Game development funding doesn't match demand in Canberra as gaming goliath projects billions",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9394200/canberra-game-developers-battle-gta-vi-wave-as-funding-dries-up/?src=rss",
-      "published_at": "2026-11-19T18:30:00Z",
-      "region": "Canberra",
-      "topic": "Development"
-    },
-    {
-      "title": "First stage of controversial Molonglo Town Centre development awarded",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9394956/molonglo-valley-town-centre-contract-awarded-for-700-homes/?src=rss",
-      "published_at": "2026-11-19T18:30:00Z",
       "region": "Canberra",
       "topic": "Development"
     }
