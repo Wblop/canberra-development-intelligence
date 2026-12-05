@@ -1,15 +1,63 @@
 {
-  "updated_at": "2026-12-04T13:27:10Z",
+  "updated_at": "2026-12-05T07:54:46Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
     {
+      "title": "Public housing tenant satisfaction plunges to seven-year low despite claims of maintenance turnaround",
+      "source": "Region Canberra",
+      "url": "https://region.com.au/public-housing-tenant-satisfaction-plunges-to-seven-year-low-despite-claims-of-maintenance-turnaround/1019880/",
+      "published_at": "2026-12-05T00:30:58Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Planning (Non-Urban Zones) Technical Specifications 2026",
+      "source": "ACT Legislation Register",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40TGpJckI1VTlhZXhySVNFU1ZHdHNhVlByeHBqcTRnbGRjdnE4aTBUclBxOV9yUlFsQmlXYVJkb2RadHNfWXVUd2VLT1lvTEN0UjFTd2FraUY0UFk?oc=5",
+      "published_at": "2026-12-04T19:39:19Z",
+      "region": "Canberra",
+      "topic": "Planning & zoning"
+    },
+    {
+      "title": "'Can't get you out of a wheelchair': building strength to fight Parkinson's",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9402356/how-anthony-overs-trains-with-young-onset-parkinsons-disease/?src=rss",
+      "published_at": "2026-12-04T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Development"
+    },
+    {
+      "title": "Housing Delivery Archives",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDaTVZckM4TVFkei00Y3E5SXFrX3FVWVFQcks5UVFRajQ3RFNVbmtfOXU5Y3RBdXlVN3hzN3RMbm9ucExURlNGMmgtWDNjN0pDSWhNUnhfMC1tcXhkdTEwYmNmelltQQ?oc=5",
+      "published_at": "2026-12-04T14:34:32Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Planning (Denman Prospect FUA Uplift) Minor Plan Amendment 2026 (No 1)",
+      "source": "ACT Legislation Register",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YUFFMcUdjb1ZzUDlzbVcwV3NZNm1sbU9xd2tpb2dyOVZVdlNtSGpjRmpKZVFibzhOYS01VWt5NHVwLWJWRndGVHhxRnRzdVljOUZ5aFlDeG1acGM?oc=5",
+      "published_at": "2026-12-04T14:01:10Z",
+      "region": "Canberra",
+      "topic": "Planning & zoning"
+    },
+    {
       "title": "Man arrested after 27-year-old stabbed in Brisbane’s inner-city Queen Street precinct",
       "source": "7NEWS",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQemx6WWhRWUdMRDI4ZFA2bTI0X0tFNXl4bGs1Slk4Um0zd2dSY2JQR3VvVk01RVEwckIwdXFOdXRNR1FGVWVzZkhDVm9tS2xOSkNXand3ZDY5dkg2bnBoVUpreERUQnJiZTJsVjluVWcwMllCT3RHcDNMTEFoVUxtUWx4bmZBbHhfNU1FWW5ZQXAzMU0xLVdPajYxZl9Mc2ZuVVpCZkdGU1NocmVxWGZKVXdQMzNaNzJHdDRocmlRZkRiRjktbkVwRVZB0gHPAUFVX3lxTE5iY2dKS2lTdWtXWVNpVmh1Ulp0SExCYlo1Z2w4dlo1V25abUVodEh1YVRCbjQxamRrd3Y4ZHpwSTd0R3ZMQ3NVa3pPMFlOS0trV0FfVmRoR01sT0dMaGJaZjdNRlNOc0F4Ynl3bjFobFo0M2ZNMEF4d0J4bW5McDIwUFEtWHBUM0w3OTRXTlZISkVBYjhaeUkxQXRpYmxqeG92Qk93MzVaNG8teWpmUFZBVFZnYXVKanJoREVPdHRkdGJNT0hVVXJjM1psUkktZw?oc=5",
       "published_at": "2026-12-04T09:15:00Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "Man charged after 27-year-old stabbed in Brisbane’s inner-city Queen Street precinct",
+      "source": "7NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQemx6WWhRWUdMRDI4ZFA2bTI0X0tFNXl4bGs1Slk4Um0zd2dSY2JQR3VvVk01RVEwckIwdXFOdXRNR1FGVWVzZkhDVm9tS2xOSkNXand3ZDY5dkg2bnBoVUpreERUQnJiZTJsVjluVWcwMllCT3RHcDNMTEFoVUxtUWx4bmZBbHhfNU1FWW5ZQXAzMU0xLVdPajYxZl9Mc2ZuVVpCZkdGU1NocmVxWGZKVXdQMzNaNzJHdDRocmlRZkRiRjktbkVwRVZB0gHPAUFVX3lxTE5iY2dKS2lTdWtXWVNpVmh1Ulp0SExCYlo1Z2w4dlo1V25abUVodEh1YVRCbjQxamRrd3Y4ZHpwSTd0R3ZMQ3NVa3pPMFlOS0trV0FfVmRoR01sT0dMaGJaZjdNRlNOc0F4Ynl3bjFobFo0M2ZNMEF4d0J4bW5McDIwUFEtWHBUM0w3OTRXTlZISkVBYjhaeUkxQXRpYmxqeG92Qk93MzVaNG8teWpmUFZBVFZnYXVKanJoREVPdHRkdGJNT0hVVXJjM1psUkktZw?oc=5",
+      "published_at": "2026-12-04T06:47:00Z",
       "region": "Australia",
       "topic": "Land & precincts"
     },
@@ -92,6 +140,14 @@
       "published_at": "2026-12-03T11:28:55Z",
       "region": "Canberra",
       "topic": "Planning & zoning"
+    },
+    {
+      "title": "Property Council welcomes new joint housing finance package to unlock stalled builds",
+      "source": "Build Australia",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVjVvQ2tVd20xcHNMX0Y0RGdGYlRaMERfV1ZiOUQ5Smw5Mjg0ZVc4eVl5bjROSlVwVFJTQlNZMjVFMWRVWmVRLXZmdXphemRNa2RqajQ0dzVDR1BvUEVCNHFTaVpIUGt0LVlJbzlCVXdsNE41cjE1TjJRS1ZjUHFBYVlNdjgyRFEtTVIyZnh2WHZwQW9relg1ajdhZVVDU1dhaXlDWGcwMnBkRnpaeXBfOUdwSUlqcjB2bDB4T3l1NU1sMUw2M3U2aXZWbmI?oc=5",
+      "published_at": "2026-12-03T09:17:33Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
     },
     {
       "title": "Cedar Woods Properties to buy Yanchep residential development site for AUD 61.1 million",
@@ -310,35 +366,11 @@
       "topic": "Housing & residential"
     },
     {
-      "title": "Property investors have ‘fallen off the cliff’, developers say",
-      "source": "AFR",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNXlQLVJSQ2F1UmRJX2hXcmxxamxJZHNnRmtXbnA4U0tlYU9ONk9JdDRIZmUwVExoYkRpd04yRXlmYmZzb2c3WmJST05RLXVWeEdFWUhaajhvR29YU21YYTFvMy1odGJrVEt0RlpiWlNqdWgwZWcwMEVudGwxbDdnWVdHOHNBcFhGYkNaM3RhVDlJRkk1SGJhTDlNUzM1QU4zbFJWRjhvS292SFl6eUs0bmd4MHdFYXc?oc=5",
-      "published_at": "2026-12-01T05:00:00Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "Meet the young guns behind the food at Sorrento’s landmark new dining precinct",
-      "source": "WAtoday",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVhtbVhNek9lN0wxalQ5aWpkaW9aWGl6clpZRkxCM3NHUEVOUlZKSmxGdUg4djFEallLQ0pRYUNwUjBfbGxrRF9yaXA0WlFTYTEtMHZpNXNHNVVfc2p2SENmSGp2LU1NNlVYNk42WmEzejRpTlpfRTdOWk5hcjlGVlZLc1ZiSlJwMVVyb3pubmRBZGtsU0ZfTDROd1VsSEtFcTNhZ044dFlHMXVkcGc3ZDlzMHVCQjhIZGFEdEI5dWFtU2NBVWVxdlhUeFVxZFN3a1U5dzJVeVBnRU5QeEp3?oc=5",
-      "published_at": "2026-12-01T04:09:31Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
-    },
-    {
       "title": "'Enabling housing supply': Thoroughbred Park progresses to next stage after community consultation",
       "source": "The Canberra Times",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTFpsYzZ2MURNalhic3U2RjRjUVlzRzhYN2Ryc2JuSEgxWFhqUmZQa3dpMTRfT29zczJHWVU1TnhadzhvVU5QWE4zX1F6czJpNlRlNTNGWnNkSFZLR3RHQ1lWendnN0o3NXZsdElfUzZUMmZVM3pXbFROLWoxMV8tTU84ZzkybUNWZEZMU2NLbFNfWTNheFdja3VRamswalN2NnA5bVBQR2tCOWc?oc=5",
       "published_at": "2026-12-01T03:59:09Z",
       "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Housing data: Albanese government must respond to structural damage of nation’s ‘housing supply pothole from Hell’",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1ltd0NBLVRTZ0t5WE1nYzV2dTFOLVFaMlpRdE42X0xadUZ4X1ZBOF95R3NsaHpnQ3B0U0ZKZDBsT19PME04QmtvVmFHeFBhYnpsdG5aeWZEZlR2TnpaZWlLOEdqTERkS09wa011dGd0SkFZaDhsZFE5bkZUZDFzWlgxb3c4SV8tLVV2aVVHM0J0QjktUUtTaWVoSHJva1pWSXBDYllVUGtjTldMek4yUHBUT0w5M1RoTGd5cEhHWjNJWTBISWR0XzR6X2pFa3BzOEVyMFZCTDhmTlltekJWQXdjS0dMakhMZWthVXF5YWNIQQ?oc=5",
-      "published_at": "2026-12-01T03:33:49Z",
-      "region": "Australia",
       "topic": "Housing & residential"
     },
     {
@@ -484,38 +516,6 @@
       "published_at": "2026-11-27T06:14:08Z",
       "region": "Canberra",
       "topic": "Infrastructure"
-    },
-    {
-      "title": "Light rail to Woden given environmental tick of approval from Commonwealth",
-      "source": "Region Canberra",
-      "url": "https://region.com.au/light-rail-to-woden-given-environmental-tick-of-approval-from-commonwealth/1019287/",
-      "published_at": "2026-11-27T05:03:24Z",
-      "region": "Canberra",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "Next step for Thoroughbred Park precinct to support new homes and community spaces",
-      "source": "Chief Minister, Treasury and Economic Development Directorate",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQODR2bHh5UWNKaW1wTGxWSTFmVUFwNXU3d2FUTUNfdVBEZUNSQ3lWT2ZjalZfWC1VVWczVE81R1g2SlRGSWY2c0tWWVM3dUQyVmU2Uk5iakZLd2E0U0RrVUlRZHhKT1dVNmFsYUd5RjlVMzhLektNY0hrdXNSMFBVU3NiYlhTYy1DZVM0cXhJczFwc01wUWkyMXk2RERSejdNa2IwTjdOanlIa2VyWERIaDlxTzRGTFpLaUxUaHREZTVEMGQzc18xdHZfYjNRSEtDSVdTaUZmdWk3WHB4enRKc29NNzFyUjN6eXI4Y1R0YWFJN0xlWEJwc2t0a09HUHdBNmduN2hObXVodGJ5cUVKSXpFTWpfcEExaVVLaXF5d3lxMlBlSEpRNw?oc=5",
-      "published_at": "2026-11-27T04:54:28Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Light Rail to Woden receives environmental greenlight from the Australian Government",
-      "source": "Chief Minister, Treasury and Economic Development Directorate",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOTGpLcVpKbVdTdjdHbFcwMC12aHJmMDRWX2l1clJDQTkycFp3c0FpanlPcEp3cXRENTFTeE5pcEg5RmNobG04eFNiMUlzX20tZVlXUUZwa2l1MHlZekxsVjBtWnY4dmxpT1EycEdsZVA3UWNKMVE5d2hEeUdxdHhLeDc1VUdfUXRtelNRaWw1c2FCdmdYbDFldmNzaUpqREEzYno1V1o1cm9ZZUlhZmdkemRScGtTWk1pVkxZN19qaE9hOTRIdGw0ODdiNEhYVGcyMmNwR0p3MFNyWmVkVDlWV3pTbEptNkNOekNyQzduNDJpcFAta19WOTVJcEtndXRvTVZ0Vksxb1c2VTBPUzZnQ3pkWnNZd3Z6MFhRUEMyU1pNWUJzS0twMVdlRQ?oc=5",
-      "published_at": "2026-11-27T03:44:28Z",
-      "region": "Canberra",
-      "topic": "Infrastructure"
-    },
-    {
-      "title": "Recommendation to cut Staffordshire Terrace from Hume precinct rejected",
-      "source": "The Canberra Times",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORjNQRVA3MzcxeU9kYlJwTlM4ZWh4NFdVRVBjdnRMUkpqYTc0aWpFVFBQUlN5aTdUREgteFQxWTF6SG1mUjNsTTdUc1lueFZhSkFHWmpoQUVwMHc0dkFqSDEtSVhlQ2VjMThOZG8ydFI5b3VhZnZJbkc2cU54MFZ6X1M5WWM3X0hjQWlBejN2WGRJUVRVRW5KNXNEMTRYYmtfZVJmREY5QWs?oc=5",
-      "published_at": "2026-11-26T00:41:49Z",
-      "region": "Canberra",
-      "topic": "Land & precincts"
     }
   ]
 }
