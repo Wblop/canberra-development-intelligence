@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-05T07:54:46Z",
+  "updated_at": "2026-12-05T20:34:26Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "SP QTON 48 Answer - HCSD - Housing ACT annual inspections - BARRY",
+      "source": "ACT Legislative Assembly",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbVh5MzJ5VktRVmdyc0VoV1NCcGhpUEdJYmNjdlN1NGxwRjhvSEhVREVCdGZ4clpLeTU1YUtFRzJ2cF9mZjNUcDAwWjQ4SnBlamtxeG9FeUIzWkhsZV84Q3dPbU9DSFNKZzh2S2VPZUtRb0tQVG9vZ09vZGJwVEUxTGNTV2ttQVhJc1hXTWViQm5zQXpKX2p5d3BGZTFocWRjR3RnQzBnRHA3dXpnYmEwWHlaTVFzbWJrRFdmOG9PNU4zaTVrdjUxTlMyQWs3dw?oc=5",
+      "published_at": "2026-12-05T15:41:56Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Melbourne Airport opens new 1,000sqm retail precinct in Qantas domestic terminal for enhanced CX",
+      "source": "Future Travel Experience",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNUdPc3NrRzhTZ3NTYzdKendENW1Cbm5SRXlmV1JmR2h4UnVNSm9fLXM4SzVzWFRBYjFWdjJ3dWJYRDRxdmQ1c2ZqZzcyNEVoUDlYTnd2SkVPTmFDcDVERm1sV1djM3dnS1BFS0F2VnpsT1UxVHVONWp6RGdOcnBibnZFdW5QMlBQaUh2d1BrYXNONkx4NWR0eTFRdVlFaWltWlVYdHNYOHl5YVBOb2tLYnBxSXdvSlFPUnF1b0tNNE1tMjZQaDhvTzVicklScDhrRWZMcDc4VWtiVmM?oc=5",
+      "published_at": "2026-12-05T12:29:38Z",
+      "region": "Australia",
+      "topic": "Infrastructure"
+    },
     {
       "title": "Public housing tenant satisfaction plunges to seven-year low despite claims of maintenance turnaround",
       "source": "Region Canberra",
@@ -247,8 +263,8 @@
     },
     {
       "title": "Gamuda bags RM2.1bil Sydney metro station contract",
-      "source": "NST Online",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmZ0a3pCV01VNk16dzlLVVYtWFdJQ2VkTjFTSWhNOVQ2NlpLZ0RmMF81WWNpdFM4b1lONk5DWHpWYjJMMTFpbS1ET0dtQ0hBZ29PR0ZUMGpkdEVYUDVfdHY3MTYweVJBQnhQMmd3aktNVjJ1eGFYYzE1MmdOMjhZXzNGVTJqWkctdmdGd0ZsbHBHcUJuN19NN0I1V284OTdZODF0eC1Ldm9OMTdZVFBXa9IBsAFBVV95cUxPZmZ0a3pCV01VNk16dzlLVVYtWFdJQ2VkTjFTSWhNOVQ2NlpLZ0RmMF81WWNpdFM4b1lONk5DWHpWYjJMMTFpbS1ET0dtQ0hBZ29PR0ZUMGpkdEVYUDVfdHY3MTYweVJBQnhQMmd3aktNVjJ1eGFYYzE1MmdOMjhZXzNGVTJqWkctdmdGd0ZsbHBHcUJuN19NN0I1V284OTdZODF0eC1Ldm9OMTdZVFBXaw?oc=5",
+      "source": "KLSE Screener",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWtRWWNxaVRtVUJ4Mk1zelN0bThlR0MwS0x5TnhreTc4N1N4WkNkY0ktOTh2VzhzekhONTNTNVBzaWgtcmxtQ0RxWXJBSVZvcHJrZGNWVFVjTHVBN2pEelhzMV9WZ3RBeDFYdmtNTWdQdzJNUUJnbXpVWGQ1TVdtVy1FOFk3ems4ZDJ4RTlvNUV2TXpQMy15R19JRVZ2cHY4M3c?oc=5",
       "published_at": "2026-12-02T09:49:33Z",
       "region": "Australia",
       "topic": "Planning & zoning"
@@ -286,20 +302,20 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "The $47.5 Billion Economy Behind Retail Property",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcXJUNWZuOUxhRVJZeENfeS1zVVJySUJObHdrTzFWYUtfUEVocDN3MzFHdGVVX0dZdHJKdGhROWdpVmRYYjg4OW9PbUhwQUZ5MXF6TTJSSXJMYWRfQ2tHWGpTWnVEcFJIQnYtbEMyUjN4Z1JGT0RYLUZlUXBqbnpIVjBhSUZoY3dKV3NGVkRZMHdrZXM?oc=5",
+      "published_at": "2026-12-02T00:28:26Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
       "title": "What tighter lending means for Australia’s housing supply",
       "source": "Property Council Australia",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXVIMU5ieVI0eHlkMmlBX0lUcHhicXlSZE5xYjc0Ym55Y1JJM0tkb1czRDFldVQ5aGlrNWI0bU5icm15bjBoYWxDRmY5cW9TMVpPaHA2NVNPSmZaSDMyODJLMkVtYzFja21KUENNbnJKLVdiejAyNGZBQmlBczdBQk45bndUdEwtcThxeTJ6MHZIVW9wNXMtUU02dm5HV1VpSnRMWUJGYm5NTVhhQk1ONFBpU0FuVGRmY1F6TDlaTDlsdw?oc=5",
       "published_at": "2026-12-02T00:28:26Z",
       "region": "Australia",
       "topic": "Housing & residential"
-    },
-    {
-      "title": "The $47.5 Billion Economy Behind Retail Property",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZUJMUjhqTV9oY3dHaWVKOGhZOTIyZUxzV0pDRHZaQlRxUTBIMzJ3cS1KUXhwc292Wmd6cy0xWmVNanlzVkstY1V1QnpaREkwdnI1VVVlR29KMHFoRDlxSFNvcHF4RlhrYkd3WVN6bkI2RF9ZdXA3NTJqSkhPa3YzRnBlV0J5WVRqTXU5Q21qZXh0bnJVT29CQUoyMy1iUmFWcTlkY0FR?oc=5",
-      "published_at": "2026-12-02T00:28:26Z",
-      "region": "Australia",
-      "topic": "Development"
     },
     {
       "title": "Prominent Sydney developers win approval for $416m Woolloomooloo precinct",
@@ -350,20 +366,20 @@
       "topic": "Housing & residential"
     },
     {
-      "title": "Melbourne Property Market Outlook 2025",
-      "source": "Property Update",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QdHg0V21ZUXB4Z2UwUnV0WF9LMVd3d05MbVhuZTA3MmNFVFFGTTZPNGdkdVNrQTE4bjRSSmdBMjVWLW5pVVAwaXpFLWpMNzlteGtia2ZRRWNUdUFUOGJ6UlhDajNmVm16YXlrcw?oc=5",
-      "published_at": "2026-12-01T08:00:00Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
       "title": "Federal tax changes pass Parliament as Canberra turns a tin ear to housing warnings",
       "source": "Property Council Australia",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeG5JUE5aYzM5Z2N1Y2oxTkMyV0E5MnBOd3FsREdrQUlKc2pPVXJLaWZ2NzRTbkJncV9PeHhraGtiU1hVRHgyM3l6cVNZLXJMbXltdktCZEVmZXE5RnJBUVNuRWVZay1zejdmbm9XNnctT0RBdF9DNk82YVotMFhkUG5TejFFWVl2dU5yZGN5N2JyOTV4YUlNZEFFeER5Q1d5V3FTMkZUS083UjFIaTJPLWRReFh0OXZ1M3I5S3NEU3dGSDl0eS1kYUVEZjNxcEhfZ0hr?oc=5",
       "published_at": "2026-12-01T06:35:38Z",
       "region": "Canberra",
       "topic": "Housing & residential"
+    },
+    {
+      "title": "ACT housing approvals plunge 60 per cent, industry calls for action",
+      "source": "Canberra Daily",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRThtdElmemcwVGhCM0NhMnRNcmVDYkU2VW9XZldWVFN1ZjVFRXM2NkQ4VEY0NmZTTUVFaVZ0NGM0VzdIeTAtZHVHM1IySmEzZmhabjd2dl9TZ25IM3hyU1k4UmFJb0ZIUXhybmtQeGlrQWhPajFPQVVDZkYxTnJTSHhmUjRoYXpDS1lOOHp5aTJGNWo3VWxVR3VHZGI?oc=5",
+      "published_at": "2026-12-01T05:53:53Z",
+      "region": "Canberra",
+      "topic": "Planning & zoning"
     },
     {
       "title": "'Enabling housing supply': Thoroughbred Park progresses to next stage after community consultation",
@@ -500,22 +516,6 @@
       "published_at": "2026-11-27T10:26:24Z",
       "region": "Canberra",
       "topic": "Planning & zoning"
-    },
-    {
-      "title": "Thoroughbred Park a major step towards more homes for Canberra",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ2pqMVR1b0JWdlF5b0M2dXN5WEl4SjZlcmRvOThxejUxM0Z0Rjl0bGJpb3NIV19pMDhYNmVsWnVZWFlFWDl0M3hWa0I0MmNPUkhFbmVVT0hWZjd5MzFMMDJhU0NOTkR5NERYQ3NJV2V2SzNrcmN3LWlWS2tEZEhKUTRDUVQ1bGhoTUlhMU1CbmF6V0RCZWJtanpQTW9GZkZ5Q1JQcUlqVDlJRmR6Zk03OHNn?oc=5",
-      "published_at": "2026-11-27T06:46:52Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Belconnen light rail, new stadium flagged in fed govt masterplan for Canberra",
-      "source": "The Canberra Times",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTU1xTGNtZUlFVjlhV3BCMUh1SkpfTTN3ek1TOGRfQTdFMmFHVTZxbVJvNnBhRnpkYkZ1MUhhSnR6cjlnTkppNUNXaW9WX0RQYUdBMjhhQXJ4QndiVUlOMVREN3BLR3lvSkJ2RzZqLVgwNEMtVkZaVV82NmZkWDFWMU5zS1dVd3E2QTlQX0lhWklqZGlhODI2OEdHOVFrQW9QcjBzMV9ra2M?oc=5",
-      "published_at": "2026-11-27T06:14:08Z",
-      "region": "Canberra",
-      "topic": "Infrastructure"
     }
   ]
 }
