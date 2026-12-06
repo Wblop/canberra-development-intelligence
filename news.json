@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-05T20:34:26Z",
+  "updated_at": "2026-12-06T07:40:17Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "Mill it over: New life for historic site with 400-home plan rezone bid",
+      "source": "Adelaide Now",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQQ1hITU5WV2NLUTNoUFBoc1pyV0hjQ0FZaVZZUGlxaWtwdHNyV01URlFESjhYbUtzbjNxVC1LTE5INC15c3VvbWt2dXhObkh1dkJmOU52bXBnb19PRjVraDRvV3MtcGQydnd0bWRpYnRtTzVLMjlyeGU3Z2ZMWXp1ZnZ2ZXRKc0R1WnlSQTRHcDFuQTZyU1ppWXNmN0dPN1psQWNIZ2dRVEdmamIzQkhUUEd2Y3U4RThPY2Qwc05jelY4Yng4bUNQakw0b3VwWHdraE9yNnJoaXFXdFdEaXk0N1lKR2ZrNlFqZ1dIOFd5Zjlnakw0SHpBTEFnZ19jX1dDTUJuTEc1OVJlUU1ITzZRZ1EwMkpGRTlZUkNXTmJXcVpHYVF5ZHBPcmFocEtubGdJV3RRT0pR?oc=5",
+      "published_at": "2026-12-06T04:50:11Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
+      "title": "Ms Kiersten Fishburn PSM 30 October 2026 Secretary NSW Department of Planning, Housing and Infrastructure Locked Bag 5022 PARRA",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUkdkOEVSckRkUjh1RHJKMGtiUnVFT3ZMRHFWTFEtVjRYVnRrSFpDaEYxNUtET0N1LUNKd1JxaWk1VVhHN1FaTkNxb0Y0Z2tnNTdaelpMT3NERGVROE9rX0p2bUsyX0NYSzNlUjU5RVg4U2MzVDdaUjlCT25NUEQtZENFOFRYSkJXWUIxdzZ1Y1U4X3JGR2RLMUIwTHZ6U20wbTZIUnNleExUcGVON1lXbDNJM0t0b3poOWxiVHRQR0NLNDhxTFlyQg?oc=5",
+      "published_at": "2026-12-05T16:28:27Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
     {
       "title": "SP QTON 48 Answer - HCSD - Housing ACT annual inspections - BARRY",
       "source": "ACT Legislative Assembly",
@@ -20,6 +36,14 @@
       "published_at": "2026-12-05T12:29:38Z",
       "region": "Australia",
       "topic": "Infrastructure"
+    },
+    {
+      "title": "Planning (Parks and Recreation Zones) Technical Specifications 2026",
+      "source": "ACT Legislation Register",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TX1BjQ3ZtajZodzAxZ01qSDZMU0g5ZUI1NXpwV3ZNOElUcThOOXN3OVp4XzlacHBHNFFWcmlOVDh5RFNXMWcyeC1JZnZ4WXJ5MVVPUjBublZrUQ?oc=5",
+      "published_at": "2026-12-05T07:50:05Z",
+      "region": "Canberra",
+      "topic": "Planning & zoning"
     },
     {
       "title": "Public housing tenant satisfaction plunges to seven-year low despite claims of maintenance turnaround",
@@ -350,22 +374,6 @@
       "topic": "Housing & residential"
     },
     {
-      "title": "Will Bega Valley's celebrated housing rezoning actually build any homes?",
-      "source": "Bega District News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVRHakJtb0gwZE1kTE5EODVyNTFBbWw4UzJfUy1xbVZYenV3azdMTVBwVDR4STBjaV8tSzlwbkpaa1lUTEtlTXlyRHp4blBrYVJUWlVYSTBhY2wwT3BCTmxSVHVXaHhPRTh0X1M3V1M1ZVZuWmNuYkRLclVSWHEzdzd3OXlPNklWZTB5aTNyQ1F0ZWhzN2tsQUZGcTgzUWNENURmTHNvRkUzb1haWFE?oc=5",
-      "published_at": "2026-12-01T10:50:37Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "NSW must focus on getting homes built",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUi1xNm9KYWc5NjZHUGZDX29wOEZXZDBOTVpBT0xNYkUyNkVKaHlFajZYRnROWEpVcVgxX3pLYmpLdEtzeF92eDhrNTZZTGI2Q3VyMkFUSS1mSk1wWjRNTTN6Y3ZYT3p2ZGQ1TktSRENZR0w4dXZrZ0s1TFVpSVg2b1VzN21ucTNYcTE1VUR4a0Y?oc=5",
-      "published_at": "2026-12-01T08:09:49Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
       "title": "Federal tax changes pass Parliament as Canberra turns a tin ear to housing warnings",
       "source": "Property Council Australia",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeG5JUE5aYzM5Z2N1Y2oxTkMyV0E5MnBOd3FsREdrQUlKc2pPVXJLaWZ2NzRTbkJncV9PeHhraGtiU1hVRHgyM3l6cVNZLXJMbXltdktCZEVmZXE5RnJBUVNuRWVZay1zejdmbm9XNnctT0RBdF9DNk82YVotMFhkUG5TejFFWVl2dU5yZGN5N2JyOTV4YUlNZEFFeER5Q1d5V3FTMkZUS083UjFIaTJPLWRReFh0OXZ1M3I5S3NEU3dGSDl0eS1kYUVEZjNxcEhfZ0hr?oc=5",
@@ -508,14 +516,6 @@
       "published_at": "2026-11-27T18:30:00Z",
       "region": "Canberra",
       "topic": "Development"
-    },
-    {
-      "title": "Canberra’s Light Rail Stage 2B wins environment approval, more consents ahead",
-      "source": "Railway Supply",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaThfd2s1ZEZ4T0wxN1F3ZWU2VUg1ZTFmNVlEbVF3WDdLdlBJdFV2TnoyNEg2QVFURExFRDRKTzJCWnRXRFpLV2RuMmR4Y3IxTVVValF2Tk9jczJVaGFDdFpRUjhoR3hYQVJJTFZtRVJKMHV3WkhfaEktVlliY09ZczVEajZDWm14blJYOG5oMGJGUDhELXJFUTdRNkdEWG9UQUpuaFVn?oc=5",
-      "published_at": "2026-11-27T10:26:24Z",
-      "region": "Canberra",
-      "topic": "Planning & zoning"
     }
   ]
 }
