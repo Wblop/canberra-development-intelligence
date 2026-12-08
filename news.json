@@ -1,10 +1,50 @@
 {
-  "updated_at": "2026-12-07T08:21:49Z",
+  "updated_at": "2026-12-08T02:07:42Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "'Different but connected experiences': Stadium proposal would help complete events precinct from city to lake, report says",
+      "source": "Region Canberra",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSkF2NE5LZnVOOFh1MTRhVU9jWnJPcDBadTl6Z29EekhkV2pvTHVrczVJdER3NzRobDlsbGhjT1Q3R2k3Tnp4Nld5RUVNbGtHVUVCa3NpYXhRUGJTYXlYRUxXdVBYS1E3QmlGR2Y3SUxKdWNJQ0Rka0dKMG1NRkVHTjM0cVBfMHFjQWdXZzJ1X0FHbG9VOGE0eDdSSnEyS3BzNXh1QWZCd2xfSlM5ZzViTzJkNTdJUkdOY3ZqaWtuS3F5Y1NaM1Q4cThjYXF4UG1EWnEyTXpILXh4LUlQOHNtaU0yMA?oc=5",
+      "published_at": "2026-12-08T00:21:22Z",
+      "region": "Canberra",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "Housing bid in lease change application for Kingston icon",
+      "source": "Region Canberra",
+      "url": "https://region.com.au/housing-bid-in-lease-change-application-for-kingston-icon/1021596/",
+      "published_at": "2026-12-07T23:11:10Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Payments for urgent apartment repairs, contractors blocked after major strata company folds",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9404595/canberra-strata-collapse-affects-more-than-30-complexes/?src=rss",
+      "published_at": "2026-12-07T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Related-Party Property Development Deals in the ATO's Sights: Final Guidance Applies to Existing Arrangements Too",
+      "source": "Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU2g1dEYxOHVqSmFRSXR6NUxWTHFiMVlGYVVhUzhGOVl3V24wNGpmSjA5bFBkQkNxLVQ0ZHFiNzBEcHFSVkplRVYzR1JzX0tDOVh3b0NhekJKSmhLMmFZSDRYNzZQdldtUEJtSFlhVnFKeTRJWjRtZXhwRFRrZlZVUG5sTTJHTl8tUzFwWk1xNzRNXzlQeFhTZTRhblBHZHU0Qlo1WkF5UVZ6ZTc3U3N2bE5ibEgwbWVSUzFXWWVOcG9lcTJRcjBlR1V6bE1FUHJoMWdYMDh1elFwZ1RLRldJTUhnUllUUllB?oc=5",
+      "published_at": "2026-12-07T11:10:00Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
+      "title": "'People in rentals don't care': Residents fear loss of tranquility with rezoning proposal",
+      "source": "Illawarra Mercury",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXh3NTVONHpxQnp3RUJtdUNqN21rLUE2b2NqVVY0RWFCdTE2YlVGdVRrZGN0Y0JmX1dXMG5wY3BDTERSU3Fxb29JaUlVWUIyRk1sdkRNSFRSMDJoRWZoNXpWNlhNRzEtdUJEVFNTVFJUbnR5YTRVZGdTWkNOOFk3MS1SODc2OXV0WW9PcHdxbHEzTXppaGFfRzY0UDU4dTlQZkwzd2p3SktYcDhRNG9V?oc=5",
+      "published_at": "2026-12-07T07:17:45Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
     {
       "title": "Plans for five-tower inner-Sydney precinct on public exhibition",
       "source": "ArchitectureAu",
@@ -17,9 +57,25 @@
       "title": "Little Waterloo tops out as Sydney urban renewal precinct nears completion",
       "source": "Apartments.com.au",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOME5pc2lNY3ctdjBlTjhPVEhMb0NLeDI5OTdXMG1LUGtKa3liSEtlTlM5SE1ET1ROMVVvMzgxSnlVWnR3Skx4ZVdhM01mSC11N3V1Vk1pbVFYdXdTT180MFRNelpRbXh0eF81WWdwSmlrRjdydkVoMGVENEt1WmpZcHIzazJWSTBZZWpmcHNYQXdYeVNHUlZKZGRvX0tkaXNYRFZPc2F0MkRyb1dXMEM4c05HQQ?oc=5",
-      "published_at": "2026-12-07T03:28:07Z",
+      "published_at": "2026-12-07T03:30:47Z",
       "region": "Australia",
       "topic": "Land & precincts"
+    },
+    {
+      "title": "Property Council submission on the Willoughby Growth and Infrastructure Framework",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbjhJZWRIcUI5MEdwSVY3RjJON3lIeXFDMDdickdFdUZRMHR3dnZHeDRnbXdNc2dlTm5jQ0pQZTNiY3RPYUJoY05CYjh5NGlWSXJpNFpYR05BaDRKMnNUNkYtXzlHbzh6ODN2Qm1zd0drcU1qb1FpWTN0STh2TlkyaEhDSDZDeXdLalRqYWZxUWV0Wnk1WXZ6UzVCM3BRSU5COVFMcE1EMEt1SjZoWTRVcjJOTFNjWThOUHdsMERVTl9OQmttU253?oc=5",
+      "published_at": "2026-12-07T01:55:38Z",
+      "region": "Australia",
+      "topic": "Infrastructure"
+    },
+    {
+      "title": "Gamuda extends Sydney rail, property push with RM2b Pyrmont win",
+      "source": "The Malaysian Reserve",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNkdyNzV2RnZfYzVVUHkxQ3ZQUm1va0E1Q0FKYVI4eXNRcnBuUWhLU1UzWV9pUnpyQVQtUkR5YzR0YzQ0dDdlbVB1U0RlVGtUNmNQanN3TnMzYjZtU0xvVlVRQlpueGFYU0czYi1Wa3lPRmpBd1NtVGt6T0Vyem1Ma2JrbnFYR05LdkI5SHEtQlBMbWFqaWtPM2h3SHdYdmNqZ2V0Q2pLN2NMdw?oc=5",
+      "published_at": "2026-12-07T00:45:50Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
     },
     {
       "title": "Australia’s Housing Crisis Deepens",
@@ -108,6 +164,14 @@
       "published_at": "2026-12-04T18:30:00Z",
       "region": "Canberra",
       "topic": "Development"
+    },
+    {
+      "title": "Gamuda-Urban Consortium Wins Sydney Metro West - Pyrmont Integrated Station Development",
+      "source": "Gamuda Berhad",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTERxR09PNlAxLWxBMk83MjNFNnA5ejFfQmw0MEdsYnpfNnU0WlVkODlKaVB1aGNaYlBhVmdCN0tjelozS3BUUFI3VmotMFpoWmRWYzJBNWNfWExvZGZFdGlKa3otaUoxZG1tcVFGNkxmUnByUk5xejlVSjk1cXVfQ0xkU29LYjZ5ek1OWml6MVJ2Vnd4Rk1QajFiNEhVRDdWR2Q1R1lONGlSNnh3d2NPem5FM2oxTGFkd3c?oc=5",
+      "published_at": "2026-12-04T15:12:39Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
     },
     {
       "title": "Housing Delivery Archives",
@@ -238,6 +302,14 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "Property Council submission - Proposed industrial lands planning changes",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX1ladHpWTDUyakZDZUZWRUxvWHBoaHRXZUZtWFdPRXZCNHFxTWp0dXZPVW8tbkJ2aEhQRVQ1cHJncURBQjN2UktkYUNIRzdSYzJVajkyeFlGX19ObFpNd1dJdmZNSDFDTmpydXY1SnZUYU1FUHZobUJpMFFKWDhUczNod3hQenZwbXF1UGh3RlRUZ2lwTEZycFExVS0ydTVHNXg4cUxCb1lhakV1Sk5UVGlZYUw0VFdCNXdOUThmQmJ3OUY2bjJCc2R3?oc=5",
+      "published_at": "2026-12-03T08:00:00Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
       "title": "Cedar Woods Properties to buy Yanchep residential development site for AUD 61.1 million",
       "source": "PropNewsTime",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNX3F1Q1VuT0dVR0w2Q09VdWsxSWJtdUpUUzEtWUR5Nm5MbzdNM3B4M0V6Q2N3WDF6cEFfUWZZS3dJOWhlUU5RaVE1Ti1qYkR1UWFCTVk3blFUdG82MVpQT20zQWh2a0xsTTVqRXhuMVE2ODk5Y1EtOU1sSnotYjZnMVNSLUZuckxsZmV5aGd2WXROR1RicVdhYlhEeGRRODVqY2NKVXIyM1hBWGV5djE5WDRJRDZkTHlDMUNQX1dDaGZhNHJHM0VHOGZLZUZvS1NuNUxlbzhR?oc=5",
@@ -318,38 +390,6 @@
       "topic": "Housing & residential"
     },
     {
-      "title": "West Perth’s Epic New $100M Precinct Will House A Luxury Hotel, Rooftop Bar And Co-Living Village",
-      "source": "Urban List",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa2xFdVRxM2JRbTdvTm5ZVkFyZEI0eEFENDBlMmdFY2pUSUd5Q1ZVdHFqZFB3QnNjR1dnQ0ZpMGVnRmh6SklLTHN0MFNkZnE4TUhOM3BEc2xPakdGRktwNVIxV3RPOUlGa1FucXVJR0RqWW1idk5qbk9WSG1JQlpkWQ?oc=5",
-      "published_at": "2026-12-02T16:15:05Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
-    },
-    {
-      "title": "APRA opens door to more competitive residential development lending",
-      "source": "The Adviser",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWTBFcDJoVndEcWdNZVJ5NVJsTXkyQXlmenRKNWhIUHExZTN5OFJiV1d4LWxWYmF3ZEFpYVppcnJMOVhnNWJDR0tKRnFxcnZlQUlPZmoyTFYxRGIxaDhBc3k0Mnk3S2d2b2RSZDMzQ1NYMkhvMkk0Z1lVU0RuWklWTGxycEtWMVNOZ0R3Y0RpQXFaMDE0d3dsdGJiblBBTUwyS09ST0Q5U1FxM3pKOHc0?oc=5",
-      "published_at": "2026-12-02T12:59:07Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Gamuda bags RM2.1bil Sydney metro station contract",
-      "source": "KLSE Screener",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONWtRWWNxaVRtVUJ4Mk1zelN0bThlR0MwS0x5TnhreTc4N1N4WkNkY0ktOTh2VzhzekhONTNTNVBzaWgtcmxtQ0RxWXJBSVZvcHJrZGNWVFVjTHVBN2pEelhzMV9WZ3RBeDFYdmtNTWdQdzJNUUJnbXpVWGQ1TVdtVy1FOFk3ems4ZDJ4RTlvNUV2TXpQMy15R19JRVZ2cHY4M3c?oc=5",
-      "published_at": "2026-12-02T09:49:33Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "Fiery 5-4 vote locks in Bega rezoning after heated chamber clash",
-      "source": "Bega District News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQURlUW9rbndvUzJ5LU5iX0dZR0NLRDFYNm5MVU9QeWY4akpTY1Y0VVJqNzcyWi13QzB6R0dJQzVyNFpPemp0cjlCdTFTVzgtTzFhN3JxcDBwTVRreWE2RGY0ekpNeFl4Ml93MWtJYkdPbFV4QUdUbnVFX1F4SnEwRnlDWjZBSEpjUzlDZVJhS0x0a0pkcllOS3IxV184bjhRS1JvVXFwb0g4QjRDMmNR?oc=5",
-      "published_at": "2026-12-02T07:28:39Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
-    },
-    {
       "title": "Man says Dezi stayed in a bus on his property, and he 'doesn't consent' to jail",
       "source": "The Canberra Times",
       "url": "https://www.canberratimes.com.au/story/9402316/mark-mahony-refused-bail-over-alleged-dezi-freeman-charges/?src=rss",
@@ -358,28 +398,12 @@
       "topic": "Development"
     },
     {
-      "title": "Spud King Reveals Plan to Beef Up Southern Perth Potato Precinct",
-      "source": "The Urban Developer",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2ZQXzFBbTkyQVhGcFdCSnhfdl9tY3p3aW11eHdJN3c3bF82WldKZV9rOEh1RjAtOXhBcWJaNElsWEdQdXJ3Zl9IZ0x6LWs0d2xEcHNrSHVqbDloaWRqNktReGR6WjNSa0ZrakJSRGs2bG9DY1BMZllJUGZCTEFiT3h3NGtha3kwUUQ4czBSaUZZRG1iMTVFSTJHdE5YTE5Wa1VzWDJsQzByT2dONHVQS19GbFBmTDA?oc=5",
-      "published_at": "2026-12-02T05:53:45Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
-    },
-    {
       "title": "Missing middle housing: your questions answered",
       "source": "ACT Government",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZzlBMjJJa1ZqeHotN0Rsc1RtYnltUDA5MG9QbU92UUFDYWRndlhmWUtyN2JQV0k2M0FWREFEQkVkS3NNUkJ0V1A5ZVhkSXNVZkhXRUxGenpVWVB0SzRtd21IVWF3VFBRWG5UOFlyOFB5eXVzUGVXMzZFMDNJVTI2MUs2dFJaU2hQdEN1VF9YQ2ZwOGFZbGVFelNIdHY4WFcydEpzcTItSjE2TjR6?oc=5",
       "published_at": "2026-12-02T05:19:42Z",
       "region": "Canberra",
       "topic": "Housing & residential"
-    },
-    {
-      "title": "The $47.5 Billion Economy Behind Retail Property",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcXJUNWZuOUxhRVJZeENfeS1zVVJySUJObHdrTzFWYUtfUEVocDN3MzFHdGVVX0dZdHJKdGhROWdpVmRYYjg4OW9PbUhwQUZ5MXF6TTJSSXJMYWRfQ2tHWGpTWnVEcFJIQnYtbEMyUjN4Z1JGT0RYLUZlUXBqbnpIVjBhSUZoY3dKV3NGVkRZMHdrZXM?oc=5",
-      "published_at": "2026-12-02T00:28:26Z",
-      "region": "Australia",
-      "topic": "Development"
     },
     {
       "title": "ACT housing approvals collapse, worst in the country",
@@ -490,30 +514,6 @@
       "source": "Region Canberra",
       "url": "https://region.com.au/markets-residences-developer-still-in-business-working-with-receiver-buyers-told/1019246/",
       "published_at": "2026-11-27T18:45:08Z",
-      "region": "Canberra",
-      "topic": "Development"
-    },
-    {
-      "title": "Why the money being poured into housing isn't making life easier",
-      "source": "The Canberra Times",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR2lCZ05QUERURGNpdWxmOXJ0NmU5V09Pam1BNXJmTVYzOTNmN0Z0WHNpVTJTRk1Seks3MV9nMllzdXNSdDNEcXhsQ1pLaDFlRElCaVdVR2hBMzc0dUtKNHk5M0FtOG1IRGU3TlNQZEp2cy1WSVJmN3FnR1BsS3F6NmhuajhQWDFIOVlZak1OR0lqeFJWcUZXZlUtMEVyYkswWkV4MnBn?oc=5",
-      "published_at": "2026-11-27T18:33:41Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "'Significant step': major win for Woden light rail",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9399596/light-rail-to-woden-granted-federal-environmental-approval/?src=rss",
-      "published_at": "2026-11-27T18:30:00Z",
-      "region": "Canberra",
-      "topic": "Infrastructure"
-    },
-    {
-      "title": "Developer of 350-unit Belconnen project enters receivership, leaving buyers worried",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9399043/belconnen-markets-residences-developer-in-administration/?src=rss",
-      "published_at": "2026-11-27T18:30:00Z",
       "region": "Canberra",
       "topic": "Development"
     }
