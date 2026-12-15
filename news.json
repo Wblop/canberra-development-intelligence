@@ -1,10 +1,146 @@
 {
-  "updated_at": "2026-12-14T03:48:42Z",
+  "updated_at": "2026-12-15T10:06:38Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "Housing All Australians joins as Charity Partner for Women in Property Signature Lunch",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT2pOa2c1cXBXVUNLejhQUERHWWNJVF85VTB5N1BsV3RnZHQ5Wk1kUm9wVm5ObVJxYk9pQXRuYjEzYmwydnRTdHVzYkhkSzU3dHJud0hjRDNBZGZxcTZUUlFJS18zZ3RUaDg2bFVwV2tUTnlJd1p0WFI1VGFhUTRFQzl0UndzbU1xUGJjTjlhZ3ZEZzgyMk9NTU5pLUNEMGl6TTAtSmVPUDdSWDY0R3BKVTQ3T1Vzd2RFVmdYeU8yM0pfUQ?oc=5",
+      "published_at": "2026-12-15T08:14:00Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Sydney Olympic Park commences 18-month trial of Special Entertainment Precinct",
+      "source": "Australasian Leisure Management Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUtsMEJ5T1ltbDJWUXVsN1JpVlRvbHdiNTFod1JvUXJET3JPRC10LXByTm93MVB4Rjd2WkN5TzZ6c1BFeVhSS2FENFZHWHdPOWZhTFEzUFF3R3I4MW04dnRlRy1zbEw0TTY4RUl5bFcxYkhpLXJsVVh1bmQ0WWVIaWpWdEpsaFNtMGtGMWlPVWp6MjBJMEwtSlhOT09XN3RBekhNOGQ0SnVBd21HeTZKTC0zMA?oc=5",
+      "published_at": "2026-12-15T05:37:11Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "Housing’s Christmas hangover comes early as Treasury slashes supply outlook",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmxUMHl6a0lSSlhyUTlUTWNPNnZnOWJENUliMVFJZ3UtbFQ0MFA5eGpkT0NwUWhwQV91aFZEWEc0OUYxSm5OQUpYMkZNZGVidUMyUVFleWEzQU1iX0lwYkVaNDdZUkJ0WHpDQ3B5QnduN2ROYlVwVFJCMnJFa0Y1dDIyUHpTelhjM1RkNHdsOXpuR3cxakZXNUdUd0pPQUhHR040N3NYWjFsN2hvMlNSQlBDNXpSS2pWUFE?oc=5",
+      "published_at": "2026-12-15T05:28:06Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Housing cost savings risk going out the window under proposed tariffs",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjZ0VnNrTUdRY09wdmNVRzdLQ1pieGI1eTVNWUZybUd5MHM2Nm9xVkhwNWxVMmVEbFh6QXpsaXdfYU1QOGExay1SUVRIa3AwVE1oNEVmMjI3SEc5clJ3NGM2OWtfNTE5QVZ6dkd5VUczN3ZrMXBaTHhQT18wSVY1MU9NckU3R0x5VV9QRkZZOF9tYmFBWlVta2NpSVhjelNGcVZGYTk4QnJuRk1zWklEbEpPN1l3bUppR0V1N0lDWTBHcm9YdUE?oc=5",
+      "published_at": "2026-12-15T04:29:43Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Vietnamese buyer picks up Melbourne serviced apartment complex",
+      "source": "realestatesource",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORDJnaGtEVkNGLTl5NC1Rc3lBS3c1T0NjMmhfNEk2TEZWbGZTU01rNFZhZ3k0dTlac1FndzhhRmFnaWdRR05uZGp2N2FnVjc5akYyX0pnZUdBZklqcEt3SUNHTWN5Y0pkNmVHNDQwVXB1MENWZEZmcDU0MFhnMHN6UnhzWUJfTk9FQ3R5bE90NHctRnpYaUZCWDItSFNkb3lC?oc=5",
+      "published_at": "2026-12-15T03:15:17Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Ho Bee Land purchases two Australia residential sites for A$66.5 mil, can yield 529 lots",
+      "source": "EdgeProp.sg",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWm03MXcxaTN6T090eXl3cFhvZ01ibWlBUllIXzlaYjNOd1RLTzltV1B5Zzk0QVRZdEE1cGtLSTdsZFRfbFZyc0hWOVhOZGVNYk44UE9iSUtnSzFOeldHVE5OR0xhRjM2NHRfUU9KRG01ckh5LUtZUVB1MzVkaVRhdzMyTUN0NDhxMy1RTl9za0JpRHpwN1Zzd1lRRXJNRFY3dk95d2Z5TmZ2TmJfRk1IcVA1Tl9FR1p5eU9z?oc=5",
+      "published_at": "2026-12-15T02:38:31Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Antipodean secures approval for landmark Surrey Hills residential development",
+      "source": "Apartments.com.au",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaURqYVZ3azU0dXJodlNBZmJlMFZmdExHRm5zNTlvcWF4MTdQMGtjcFktRjNDTXFiSUIxV3lSTlUyX0FmeUhyVEpQNjNkeFFub1dOajA2YV9CWVBWUjUxdTlUdWFmZEc3cjYxa3YyM3YzYW4wUmlYNDZ5STg5c1lqYlB0UmJlMEtILW5qeldCSUx6R3NSZlBwZTZicXAtSl9WektkM2l0X2pyN1d1aTFjeW0ycHAyUjg?oc=5",
+      "published_at": "2026-12-15T01:44:41Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
+      "title": "Light rail progress may mean an early ride to Commonwealth Park",
+      "source": "Region Canberra",
+      "url": "https://region.com.au/light-rail-progress-may-mean-an-early-ride-to-commonwealth-park/1023904/",
+      "published_at": "2026-12-15T01:18:48Z",
+      "region": "Canberra",
+      "topic": "Infrastructure"
+    },
+    {
+      "title": "‘Housing code savings risk going out the window’ under new tariffs",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZzNQWDhiODJzNFJNTllxTGpTZFdIcy03VnBJSURRTEh2OF9aQ3BwTFBwSGRfdzRQaWlkbENhcVFXV0UtTnpIRlVmdWE3dXU0eVA2MlFzdzBCNHBZMm9xcE1CbHVZM2p1VERZNUwySEV4WFlsNWl3UEhBckM4UWFKNmpmZjNBVzJFWU9tamYwVEZJb19wblFzdWdmcU1Da3I1TDlOMWVReERaSlBpMnhGVFE1Z0s?oc=5",
+      "published_at": "2026-12-15T00:27:37Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Bridging property development and lived experience of ageing",
+      "source": "theageingagenda.com.au",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXBNd1F1Mlc1LW9CMGg1aGFNUjh2X05fWDMxNGZ4czdTTXFYUVVJVEhJWGdFQkFuclRkRmctQnhZZkJ4X1JpQ0JhMGQwdm94S2lPNG12THBvZmJqNkQ2Zlc4UGdQcWxLUzFpMmVPcEh3aEtRUFZPZ0J2bEdIZS1ZbmYwY19sNkdrbG1ibGRXb1dzcXBmNjI5NzlkWEUtNi14dkNySg?oc=5",
+      "published_at": "2026-12-14T23:57:50Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
+      "title": "MEDIA RELEASE Housing Summit tops property industry’s 100-day agenda for Premier Wilson",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWNISUt4OGVCTnFNV0R1VUJEU2JYWk9uQnRRQmhXMnpTb2JITkMtUldHYVVhb3FiWFZfNWpjZGpjckJlQW5nZ05OV0J5MzFWSUNPclZkeDBudVZBb2hZN3ZyYVFfbDh3M1pGMWNYVXpZRkUwbnNrMkdkWWF0bE1URHY4eTI5RzlFRzdzRjNjUmpQYU0wVERxSEZ0Q1U4UG9DcTFXaERlMU1YTEFsMXp0LUlQVG1WdUdQVmY2eWNMZw?oc=5",
+      "published_at": "2026-12-14T23:12:20Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
+      "title": "Families turn to multigenerational living as housing supply crisis deepens",
+      "source": "The Canberra Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeFhGWmZ5X2xBcTBjTHk0ZFdQYVQtMVdrbDJmSVVCcVZqMVlmTVhqRUtaWkc1aVFyTHRnSjRtX09VOEJZdk4tMm5CcGZQNlVxbEhqN0x6bVBTX3ZzVHNsWGFaeEtlN2lDMndZanJSaHhFX19Qck9LV0dheDZjTllmSGtmeXFtOVl4RHA3YWxTcmVOMkhoWnJIZ1lOM1U0VWpldjZpVlRKV0FRcXZy?oc=5",
+      "published_at": "2026-12-14T23:11:47Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "National Security Office Precinct project unmissable, but we can't say much",
+      "source": "Region Canberra",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEh6VFY0bXpheHpUTU5tRjlaUloyQWNlb1F4RzN0WUFqeUxXYlFpNmVZWmRPbmNjdXFzRmE3TmZsanVxWnlDX3lmclR6Y084NGhLTEUzODByQ195dndfUVpzbXJ0S3Q0RWJVNHdkTWRMNnU3SUJyazRkUWsxVEFLLUNyN1l6VXAyRTMwVFI2TmstQ1ZvMEhtb25GaWpTeE5jVWdSZy1aYw?oc=5",
+      "published_at": "2026-12-14T22:47:03Z",
+      "region": "Canberra",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "New light rail stops cap off milestone year of construction",
+      "source": "Chief Minister, Treasury and Economic Development Directorate",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR09pWmtrLURCbVhodl9kS0hXcHNiYzFDdlVrTUYtTjR0NDlyUEJsSkV3ei1RWVhibms1bkRXN25xc3FrTUtSMmk1SUNYUk9YN1JzYkpYckhORzFmZDZnOGptSlZvbmxXZmJwUWJZN2MyS1JxOTNWLXRaOXpwX01RaXB6V2QwVk9UOUhnNEpBQlIwc0N2Vm1rUHBOX3U2T3VONzN0NFNCZFltbmNvR3NQQmNjc1BjbU1kbVc4V1ZjXzNLSDJWMlpfa2x5My1JTWNYLWRKVS1kRDgtTkFNWGRsZjRRWmtGYnpJcGc?oc=5",
+      "published_at": "2026-12-14T22:29:27Z",
+      "region": "Canberra",
+      "topic": "Infrastructure"
+    },
+    {
+      "title": "Experts reveal how states could still meet Australia’s home building target",
+      "source": "Real Estate",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWmNfSjBlUDBKUFRrRVMzVzdKdjFubXZIcTR3dHFlVEE4UjV3WGtSdVhqNkM3dDJDeTZIZFYwM3hnN0M0cXNoaUpRWGRzYkFFdktEQ0dMcGg1YmJuSDV1aWJKc2hJa3BwcFJuWFFfWnotWDNvNkpCeUhJaGlRQzF6aGVsWVlLV0dlZXNVcXdxdktjUmJacHZ1VWpwN2Npc3RQVWRxT1ZzaDhMYnhROVNZ?oc=5",
+      "published_at": "2026-12-14T18:53:15Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
+      "title": "The ACT's biggest home price drops for 2026. Is your suburb in the top 10?",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9408887/canberra-property-downturn-oconnor-home-values-fall-14/?src=rss",
+      "published_at": "2026-12-14T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "Units of Singapore property developer Ho Bee Land buy 2 Australia sites for US$43.2 million",
+      "source": "The Business Times",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0dWNG9XWHUyOUNSUzl3eDEyaEI5T09SM2JJaG96Rm15Xy1SeGZiZ2RDSVlSOTJXWmxpQ1JGaTNPN0VMMXNYTHdNYTF5WnhqZXVBMjl1cTJSNElBWUhpcGNHejBCZ2pYbk1nY2FEbUVlMzBOVG5TN1o0Z1QtLVJ1N285bWlOYnJhLTZQVGl5a2FLYkJ3Yld4eVJHalNsV3ZMWHA0Q1g2alVnRWhsYXRWX05mU1Z0UUZwN2NvdmFXR2V0RVhsekFoT3lHV1YyTXM?oc=5",
+      "published_at": "2026-12-14T10:55:00Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
     {
       "title": "Property Council advocacy delivers progress on tax reforms but overall message still grim for the industry",
       "source": "Property Council Australia",
@@ -20,14 +156,6 @@
       "published_at": "2026-12-14T02:26:44Z",
       "region": "Australia",
       "topic": "Housing & residential"
-    },
-    {
-      "title": "National Security Office Precinct project unmissable, but we can't say much",
-      "source": "Region Canberra",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEh6VFY0bXpheHpUTU5tRjlaUloyQWNlb1F4RzN0WUFqeUxXYlFpNmVZWmRPbmNjdXFzRmE3TmZsanVxWnlDX3lmclR6Y084NGhLTEUzODByQ195dndfUVpzbXJ0S3Q0RWJVNHdkTWRMNnU3SUJyazRkUWsxVEFLLUNyN1l6VXAyRTMwVFI2TmstQ1ZvMEhtb25GaWpTeE5jVWdSZy1aYw?oc=5",
-      "published_at": "2026-12-14T02:04:58Z",
-      "region": "Canberra",
-      "topic": "Land & precincts"
     },
     {
       "title": "Ho Bee buys two residential sites in Australia for A$66.5 mil",
@@ -51,6 +179,14 @@
       "url": "https://region.com.au/act-to-spend-1-million-developing-housing-pattern-book-but-no-dwelling-target-set/1022406/",
       "published_at": "2026-12-13T18:30:07Z",
       "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Non-bank lenders seize housing lots after Supavest collapse",
+      "source": "realestatesource",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONFRFQ2NTTlNyMlJ6S1VBUlVSOHFMOVhzaEticWFqOXl2bVpUVXQ3ZUdDWVQ4QzI4VllpZzFPZVdfS0xENWVCX2lKa0NKQUp5YndmczY5TWhDVDBOSVkzY3ducUNXTFBwNDRSVjRaTEIzM3RmeTRoNVRrUVMtZ2tHODY2bnFSYi1pbWNmNzdIYWMxUzRlc3BBb3BSYWw?oc=5",
+      "published_at": "2026-12-13T15:00:00Z",
+      "region": "Australia",
       "topic": "Housing & residential"
     },
     {
@@ -98,6 +234,14 @@
       "source": "Australasian Leisure Management Magazine",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVhCNnJUUWhDSmFBVl9BdjV3ZU8yeGxYLWVqNHl1OF80eXM2LWhGVVlrbHktellHNy1paHB0djJLaGdxUmg4TzNwM2hhTkk0T1I5eWxuWHVmT2t4TzluMHh4Rm9HSGNrWG8wb0VfMHFGaTNjLTBDTWJ3d2J1NC1ERnFSMThnYWtpcXpTNzNCbVlveE1nd3VZOW1yN1lZX2VES29MY29xc0lpRzdtWWJPXw?oc=5",
       "published_at": "2026-12-11T19:58:27Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "First development marks the start of Curtin’s new Exchange precinct",
+      "source": "Curtin University",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZmJlX0lfMzZ3UnMxV29LdDV2S0V0MWlwMFI5TUppYjRVeTVOVGFYZlFLcUNpWDhZTkV5WlBQT3pLeklIRC13M3p2WTRXSlZrTkl4MUdFRGFpTWY5bTgxMm1YX2w0Si1YWHRETlpaOGNjT1hoUlZSZDhtOUhhUmlqTkdQQ1ltaTlYcFdXUVBtNVVLdGpTLVNxakxicEtCV05GLURTaGV6NERZTXNxR0hYSXlwOGM2b1pFRWc?oc=5",
+      "published_at": "2026-12-11T08:00:00Z",
       "region": "Australia",
       "topic": "Land & precincts"
     },
@@ -214,46 +358,6 @@
       "topic": "Land & precincts"
     },
     {
-      "title": "Adelaide finance business plays its part in South Australia’s housing future",
-      "source": "Glam Adelaide",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2VjV3duT0FaRWkxQnliOW9LXzJXak1OUmotNmdPZHFFQUpTWkFjc2lJclhsODhQNWxhT2hzMzRKUVVHaEVBb2N3WW9TZlFQdzN2R3NtS2ZzMmNJM2JoV0pyaXVXeVFhRDFMejdLc0Nrb0p0RW92QjdVSnpucVVLYnVNdElPX0QxVHpPcnhiNWljcjVpNVl2UnFJRXV3N29SXzA0aGdUZw?oc=5",
-      "published_at": "2026-12-09T17:59:19Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Property Council welcomes Coalition commitments to cut housing costs and boost investment",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdURISllCSlQ5QXhwN2Y1RjZHNHduUkV4QmZwbGhBYVo0aUhqeDM3N2NHcUhCMTYwZGdzTEdGZ282eTl2QTM2X0ZUVjNLYTZibmdMVGY3VDIwTEtuTEh3eXdhQzE2Sm04bmFLWGljdkNOblBLTElhOGEtUFJqclpIZGU4MDhGZmh2eS10TVlSWmNBcW4zbS1CQnRvblJlMzBiN3FUMkpQdWQzN0d6eGoyTnVPWk81NXoxbE5YODhycFVYd0pxbm14WTJ0a3NGNkNobW8yeUtR?oc=5",
-      "published_at": "2026-12-09T08:00:00Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Property Investors: The Hidden Costs Of Australia’s New Tax Rules – And Why Your Ownership Structure Matters",
-      "source": "Property Update",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNG5mYUdraVNoS0dpZkxIUWh6aUN1ajh4eGoxSnE4Mm9VMkswN3RwdkFudGp3c2p1YmxVWmlkM0ZUX2x1b0N2OXFXVmJYRmVIdWlyQ2MxbWtVZTh6U0dtSl9GMnZLZkhvOTJXaTlrcXhkWGpVdTJDcVdHeWhxSERfYzVZNWt2OHRVd3AxRGNqYW5QV1RCUzJqNGRfZURrYU1fNDJ0bE04UENaVmcwcjhweXBYWWxCVF9XYVFLSEJuT0lrUzVNZ0JNZThqOU9hdl81?oc=5",
-      "published_at": "2026-12-09T06:34:51Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "PCG 2026/4 Warning: 2 ATO Risk Zones for Construction Deals",
-      "source": "NewsCop",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmSW1kQmdEWFF5OGdZTDVCOXNHLXlkWVQzQWxyNEthVW1JWWpwNkowNUxDYlRVamhvSVktdDBoQTdRN2hwVHBIc0RGdksyWERHV3pQLWpOaTVlazlyY2l3UUp1RXNodmNQTG11eXVtcEt0UjVMY0FGMzZB?oc=5",
-      "published_at": "2026-12-09T06:00:31Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "Housing code reboot a sideshow next to Federal tax hits on future housing supply",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb1dtYmpCWXg1REFrbWJPRDNETFc3aEtRZlV6RkN2VkxtZkpEU2FXb0JOUlZHVkVEZi1YY3VWM2pzbkdIS0JWTG55dWVmTE1Yd0dWZHl4dFF2dTVNSENZZWx2cHB0UXRnWHlCMGxlcElQajBqYTRuTVdXZUZUSXJvcGdnU1RoNV9mak5henpSdFJEaXRQVXV2c1ZQbW9kNUYyV21PREFXNDl1NTJobkJ4SnB6WW9CRktvQmVib2RIU09xMnZaT2hidXln?oc=5",
-      "published_at": "2026-12-09T05:22:47Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
       "title": "Fears power bills may soar under housing code overhaul",
       "source": "The Canberra Times",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV0d0VmwxeUVZczhxXzYzUlBxdGZiM25MRVE0WER2blpWdlZJZFFXUG9BZU9zZEx2UTgzVjlIcGs0dTRveWRFeG9iZjYwcmJGclZIejBDbGxUY2ZSeWlfdlRlak9DS29oX3BHc3pON3dPVGkwWW03X2ZxbFVZWXBISVFjX3I4ZXlLY0dJTXZRV2xBT1FHR2VVa0xjQWVyUzlxR1BOag?oc=5",
@@ -270,84 +374,12 @@
       "topic": "Land & precincts"
     },
     {
-      "title": "Inner West Mayor Faces Renewed Backlash Over \"Fairer Future\" Rezoning Plan",
-      "source": "City Hub Sydney",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWJXOFB0am5pYkdsaFRTeFpzeGFhUS0tY0xBRkpfTnNJdnVvaDJDY1c5M2hnalhGSWV3UlNZcFpVQUVKMmI2U2phTndYSDFub0JEMkNCSlRXbkxWZFJucm9IejBucXFqY1dDeDNUc0N2V1FQcW5oQ25GMUtQQVRRVDZWcXRsejgxV3h0TVp2RVdqWEh0THNpUDJod20?oc=5",
-      "published_at": "2026-12-09T03:12:20Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "Sydney Plan puts flood-prone Narrabeen on the map for more development",
-      "source": "Manly Observer",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmpsQUR2UHB1R1Jna1NsamdfbldQZ0F6d1JvazJOOGc0eEVPTTZ3RWxvWUhWRlhsZUYtaG5lMnVJcmhvQkJreGdja3FSOC14U2VmSnZpMTVGN1ZMV2ZYbFRLMHdYeThkSW1Bem9ncDBPc2hublpmZDZURFZMYVZwcERQck1YVmxDNWk4OTVWODNnTVho?oc=5",
-      "published_at": "2026-12-09T00:34:13Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
       "title": "Planning progresses for the future of Telstra Tower",
       "source": "Chief Minister, Treasury and Economic Development Directorate",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb19SU0IxQmM0MWlkcUxtaVpBWFJ4dVo0c3JPTTFmQkZFcUxsaHNlQThiUjlaTnZJY29aQzl2OEYxSl9fR2ZzR3hTVTdFNFVwMFpIMUl0SEdoUUVTbExFdGtGNERaVG5uTFQxd1E2RW1KeUZ5NFo4aWI2VGx1MzVnbkZRLUlYLVlpckJJckNzUUdVNm9STTNCNVR0Ui1yaThDM20yVllOLW5tNTE0eGdObDRoUDZSd3lqTzFSNXlaRTRZT2syQlhqNWg3UXhMZ3ZLNzlDRlpZaW1raGhS?oc=5",
       "published_at": "2026-12-08T21:57:28Z",
       "region": "Canberra",
       "topic": "Planning & zoning"
-    },
-    {
-      "title": "Inner West mayor defends housing plan as residents rally against rezoning",
-      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOGVwdTcyZnVJUEozcy1BellnNGtJUVJLTGYtcmprVWM5Mk83Q3pYZHhMbFI1bHhpNmhEYWlvaEhPZy1XbGdNT3BJUVZGS0J1RkEwanZLUlZKYklkc2JGUGdVQnpSdkpMblkxTlpiSW54bjZBWkpFSW90QUduQmpiVXBhR3ZBVzlNSExYWEJ5UTEzaFlkaHBfRDd5ajBsVllaQjZSekdVTjJCNnpQRG9XNw?oc=5",
-      "published_at": "2026-12-08T20:26:52Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "Rents ease, home building falls and auctions stay soft as the RBA meets | Property Insiders",
-      "source": "Property Update",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94QnctUTFCajB5Sm5renNBLUpxOUhGZ3JTdDRxbXA3cWY2aHIweWV0NkNybVNVQUZyY0xxR0hWU3lpTFltZmVwODQ5UC10QnY0dUg4Z1Y2QmpzbFAxYnp2MzloVGkyck1MVlZZeXA2WUdSdw?oc=5",
-      "published_at": "2026-12-08T08:00:00Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "Adelaide riverbank arena scrapped, but hotel and housing plans evolve",
-      "source": "https://www.thetraveler.org/",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQkJVdDdKTUh1MVlSVFhrNnJtMFd5ZmpRdGhLTWE0ZGJpVkxIdDE2SXRQd1JjdFM4czA3YzFTN3A5ZE1QODJ5Y1hzdy0tOERvSDlpb0NNdmhWM2tBODdEbnZXUnVhU0xXQmh3RHZmcG80UVIzSjBacVJ2U3lWSWJmSWZneGNvOXhCelM3UkxXTTVpS3N5ODRzWklwdFNoQQ?oc=5",
-      "published_at": "2026-12-08T07:50:45Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Adelaide Airport's new Northern Exchange industrial precinct for lease - JLL and Leedwell",
-      "source": "The Industrialist",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbWFQeTlRenRubmNDdlp3UDFXOC1qNWFhV0VVbFN1R0hQSF83MS0yaHR1SndGb3dQQjBBX293RVpBcXo4NU5kb0NSaUs1TnMzenZjZ1NyNHNDOU5MZHI3Y21KU2J5NTF3bzItWUk4TWx4VEtMa1hXQkpKSmRHRFlLeGJvaDg5Y0I3Nkc1R0RmZFNFU045SlEyLUtYbGxtaGxDbEJVR3lfbmptd3RLbkl1S1ZtYktEd2ZEekZtN3ZKcjZhLUR3VTlPOF9OYw?oc=5",
-      "published_at": "2026-12-08T06:49:05Z",
-      "region": "Australia",
-      "topic": "Infrastructure"
-    },
-    {
-      "title": "Architectus and Bates Smart reveal design for 500-home Sydney Olympic Park metro precinct",
-      "source": "Architecture & Design",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEZ5YnlDZUZ2WlFEWjNzNW9nS0toRF9yUjczeU9mTkJrR1piWGp2U1RSWjZpMkc5TThLZmk2Z01qcm8xU0V3T3hNSUh3T2FJWndpSjNvSkRKZzBWSllUR040bXVBRVRLRG5UTWNCN1I4ajhkMGNhdm8zT1E1ZWMyaHdwdXlHYjhoeUdJUG1pRGM1VkVtMV9lWTZtREZiV1FIOUg3MmNWbmtDbGlpQ3Nr?oc=5",
-      "published_at": "2026-12-08T05:52:33Z",
-      "region": "Australia",
-      "topic": "Infrastructure"
-    },
-    {
-      "title": "Sydney Olympic Park apartments revealed for metro precinct",
-      "source": "Architecture & Design",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEZ5YnlDZUZ2WlFEWjNzNW9nS0toRF9yUjczeU9mTkJrR1piWGp2U1RSWjZpMkc5TThLZmk2Z01qcm8xU0V3T3hNSUh3T2FJWndpSjNvSkRKZzBWSllUR040bXVBRVRLRG5UTWNCN1I4ajhkMGNhdm8zT1E1ZWMyaHdwdXlHYjhoeUdJUG1pRGM1VkVtMV9lWTZtREZiV1FIOUg3MmNWbmtDbGlpQ3Nr?oc=5",
-      "published_at": "2026-12-08T05:52:33Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Rate hold a reminder Albanese government still ‘hell-bent on ignoring housing supply earthquake and tanking state budgets’",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWkhpSkR1WEhMdEdZb1NLVTY3TTFSNzNiNFVRcmFabUsxRlB0NjQwWHBjcmZEaUxHZElyLW44eWloVzdPdE1MM0Uwbi10QXVMNzlvaFdTdVNvN2NLMXdUdXZENWwyeXo4cEtLcmdkOEpyTTVMeGVWTTd6aTdEVF9KSXU3SmJnOHVNWmoxbk5MRG84dWlEVExJaFVmYThvQ2lReWRmSVlkS0Vkd2N4TWNtRE9tTHlvVXJZbmRqaEdTRXdCbkdrTjZudmlRZEpKRmdwV2twcEdjMXVDOEtGQ2h2bDhtVnBsX3oyWm50WEIxTlY4cjRsNVRRUUVsM3AwUDA?oc=5",
-      "published_at": "2026-12-08T05:25:24Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
     },
     {
       "title": "ACT Capital Region Housing Summit",
@@ -462,6 +494,14 @@
       "topic": "Planning & zoning"
     },
     {
+      "title": "First milestone reached for Convention and Entertainment Precinct",
+      "source": "Chief Minister, Treasury and Economic Development Directorate",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSXNjZjFxejFlUlVQZUNtVmlncXI1dFdaODhEel9yNEduaW5CUGdibGxzM1FpQUo5ZjMwaEUxTkNjekhzQTdRM3V0blhLY25xSFlBcFJpcHJUeEhzSGZOZ0U2QXZlV3REQkVEVE5IQnFIc24yTWxHOWJKcGlRaTR0a3NBUlVWelZzVXpGR2ZDLWR4VlQwOWJMTFVMVmNXc0NBMDFGak1OQXNXZGdkQXN4Sk83SFJwaWVBa3p1T3V3NjhCX2dNUkRuZmtYSWF2ZklYUkFtT0NfUU03dTFHY25lZnlsem5qTWlubjFlcTFjTQ?oc=5",
+      "published_at": "2026-12-03T08:00:00Z",
+      "region": "Canberra",
+      "topic": "Land & precincts"
+    },
+    {
       "title": "Billionaire Leaves Social Housing Legacy While ACT Mulls Minimum",
       "source": "The Urban Developer",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEI2M3FPaXd6c2hWZUlaQmxWZ0ZmeEtGQlhsaC1vMUg0VFRPdlRyVE1kcU5FZ2pnRW56czZBTVZCaGZmWkxxLTVSMHhHNVctR2N0YlZhcEFSZm42alFibk4wUGlmSmE0cUhFbkZjU1dDcGd3VzRDYjM0alpIOVcxODA4S2MwX21KZkViekI0S0dDc0czODJTejhXZ3BJMTYtdnlsc1VsN3NnbE5KTnRsRVA4RVE0c0hibXhOUjFfdzhtWkRNNHlnY1ZB?oc=5",
@@ -474,46 +514,6 @@
       "source": "Region Canberra",
       "url": "https://region.com.au/from-eyesore-to-affordable-homes-turner-one-is-just-the-start/1019894/",
       "published_at": "2026-12-03T02:40:28Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Why Canberra cannot afford to stall the Thoroughbred Park housing plan",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9402100/thoroughbred-park-plan-could-deliver-3200-canberra-homes/?src=rss",
-      "published_at": "2026-12-02T18:30:00Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Man says Dezi stayed in a bus on his property, and he 'doesn't consent' to jail",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9402316/mark-mahony-refused-bail-over-alleged-dezi-freeman-charges/?src=rss",
-      "published_at": "2026-12-02T07:00:00Z",
-      "region": "Canberra",
-      "topic": "Development"
-    },
-    {
-      "title": "Missing middle housing: your questions answered",
-      "source": "ACT Government",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZzlBMjJJa1ZqeHotN0Rsc1RtYnltUDA5MG9QbU92UUFDYWRndlhmWUtyN2JQV0k2M0FWREFEQkVkS3NNUkJ0V1A5ZVhkSXNVZkhXRUxGenpVWVB0SzRtd21IVWF3VFBRWG5UOFlyOFB5eXVzUGVXMzZFMDNJVTI2MUs2dFJaU2hQdEN1VF9YQ2ZwOGFZbGVFelNIdHY4WFcydEpzcTItSjE2TjR6?oc=5",
-      "published_at": "2026-12-02T05:19:42Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "ACT housing approvals collapse, worst in the country",
-      "source": "Canberra CityNews",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVTlWOWM5UDJtUmI1dGdEX01wcF9KTlFfeml3U3ZmZ0FLTWlYRl9sY3dQdmlBd21XVzBIR0JsN3p5TnJNTEg2Qm0wX3NrSzRkU3dWUDJCTEJhR3h1dW04NDFJdWlNWjJyMkF3ekJSOU1SdGZPTGhrQmRTb016S18yVm9PSGc4bkNP?oc=5",
-      "published_at": "2026-12-01T21:04:17Z",
-      "region": "Canberra",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "Federal tax changes pass Parliament as Canberra turns a tin ear to housing warnings",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeG5JUE5aYzM5Z2N1Y2oxTkMyV0E5MnBOd3FsREdrQUlKc2pPVXJLaWZ2NzRTbkJncV9PeHhraGtiU1hVRHgyM3l6cVNZLXJMbXltdktCZEVmZXE5RnJBUVNuRWVZay1zejdmbm9XNnctT0RBdF9DNk82YVotMFhkUG5TejFFWVl2dU5yZGN5N2JyOTV4YUlNZEFFeER5Q1d5V3FTMkZUS083UjFIaTJPLWRReFh0OXZ1M3I5S3NEU3dGSDl0eS1kYUVEZjNxcEhfZ0hr?oc=5",
-      "published_at": "2026-12-01T06:35:38Z",
       "region": "Canberra",
       "topic": "Housing & residential"
     }
