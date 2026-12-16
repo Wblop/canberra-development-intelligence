@@ -1,15 +1,31 @@
 {
-  "updated_at": "2026-12-15T10:06:38Z",
+  "updated_at": "2026-12-16T05:58:35Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
     {
-      "title": "Housing All Australians joins as Charity Partner for Women in Property Signature Lunch",
+      "title": "Things to know before planning a reno",
+      "source": "ACT Government",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUpIbGlDNEFtTEVsNUhLZENMT2NNT0xtVEw3aGV4RF9iU3Nib1hEOUN0Zzc2aHl0QnJtY2NxSzZyVk5Ya1hVWVJtNWVueEpCYWt4MmRXTWhLa2hNQ0ZKSWtpWXNhal9ieXNWaEhiOUJoQzFVQ2tHMFowcGhmZG5acmg4TkxlNFM0NERQcFNURV9CTWFiT19GYjVlbVpDNFBx?oc=5",
+      "published_at": "2026-12-16T05:10:06Z",
+      "region": "Canberra",
+      "topic": "Planning & zoning"
+    },
+    {
+      "title": "Property Council advocacy secures major Pillar Two tax rethink",
       "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT2pOa2c1cXBXVUNLejhQUERHWWNJVF85VTB5N1BsV3RnZHQ5Wk1kUm9wVm5ObVJxYk9pQXRuYjEzYmwydnRTdHVzYkhkSzU3dHJud0hjRDNBZGZxcTZUUlFJS18zZ3RUaDg2bFVwV2tUTnlJd1p0WFI1VGFhUTRFQzl0UndzbU1xUGJjTjlhZ3ZEZzgyMk9NTU5pLUNEMGl6TTAtSmVPUDdSWDY0R3BKVTQ3T1Vzd2RFVmdYeU8yM0pfUQ?oc=5",
-      "published_at": "2026-12-15T08:14:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFZFYWJKSC1TM2FucDBmMTdOMmNlQmR5bGR1elB0Q3NXZHhlX2dhb2NVejB3VUpXbFg1OVVBd1ZINGhXT0c4LTVZalk2NzVoSmhGVTNSZ1h5Tk03TTlnWEtYN3k1R2poRzFYOUotVHZLNEd3NEVFWDUtZ053ZmRva040ajNlVnc3cng0b0YxSzg1UVdOWHB1S3NuZVdFOC1iUXhYdkt5S084dw?oc=5",
+      "published_at": "2026-12-15T23:35:30Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
+      "title": "From vacant homes to safe havens: Property industry helps families in crisis",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZDNwZnEzVHB6ZUJ3aWdLS2RmWmxTdk5DakphNGVlLWV1VGViaFV0R2ZLTDgtRUlTR2g1bHlWSVlvcW9RbktqMkJxSG9yMktHbWdsZ3pIRTZhbHdrTU4yZkphNDFzRVhvb1JSWTgzNU1TVWdSWVlJdXF4WHhVVFBlbkJhalRSZk1ZTzhTNXBCbEhiUGxfUXhqM0tmcVd0SlBlRjBzejZ2OEU5OC1KY2s2NDRuZF96dy1fRVZF?oc=5",
+      "published_at": "2026-12-15T23:30:29Z",
       "region": "Australia",
       "topic": "Housing & residential"
     },
@@ -17,9 +33,17 @@
       "title": "Sydney Olympic Park commences 18-month trial of Special Entertainment Precinct",
       "source": "Australasian Leisure Management Magazine",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUtsMEJ5T1ltbDJWUXVsN1JpVlRvbHdiNTFod1JvUXJET3JPRC10LXByTm93MVB4Rjd2WkN5TzZ6c1BFeVhSS2FENFZHWHdPOWZhTFEzUFF3R3I4MW04dnRlRy1zbEw0TTY4RUl5bFcxYkhpLXJsVVh1bmQ0WWVIaWpWdEpsaFNtMGtGMWlPVWp6MjBJMEwtSlhOT09XN3RBekhNOGQ0SnVBd21HeTZKTC0zMA?oc=5",
-      "published_at": "2026-12-15T05:37:11Z",
+      "published_at": "2026-12-15T12:12:50Z",
       "region": "Australia",
       "topic": "Land & precincts"
+    },
+    {
+      "title": "Housing All Australians joins as Charity Partner for Women in Property Signature Lunch",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT2pOa2c1cXBXVUNLejhQUERHWWNJVF85VTB5N1BsV3RnZHQ5Wk1kUm9wVm5ObVJxYk9pQXRuYjEzYmwydnRTdHVzYkhkSzU3dHJud0hjRDNBZGZxcTZUUlFJS18zZ3RUaDg2bFVwV2tUTnlJd1p0WFI1VGFhUTRFQzl0UndzbU1xUGJjTjlhZ3ZEZzgyMk9NTU5pLUNEMGl6TTAtSmVPUDdSWDY0R3BKVTQ3T1Vzd2RFVmdYeU8yM0pfUQ?oc=5",
+      "published_at": "2026-12-15T08:14:00Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
     },
     {
       "title": "Housing’s Christmas hangover comes early as Treasury slashes supply outlook",
@@ -47,7 +71,7 @@
     },
     {
       "title": "Ho Bee Land purchases two Australia residential sites for A$66.5 mil, can yield 529 lots",
-      "source": "EdgeProp.sg",
+      "source": "EdgeProp Singapore",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWm03MXcxaTN6T090eXl3cFhvZ01ibWlBUllIXzlaYjNOd1RLTzltV1B5Zzk0QVRZdEE1cGtLSTdsZFRfbFZyc0hWOVhOZGVNYk44UE9iSUtnSzFOeldHVE5OR0xhRjM2NHRfUU9KRG01ckh5LUtZUVB1MzVkaVRhdzMyTUN0NDhxMy1RTl9za0JpRHpwN1Zzd1lRRXJNRFY3dk95d2Z5TmZ2TmJfRk1IcVA1Tl9FR1p5eU9z?oc=5",
       "published_at": "2026-12-15T02:38:31Z",
       "region": "Australia",
@@ -80,7 +104,7 @@
     {
       "title": "Bridging property development and lived experience of ageing",
       "source": "theageingagenda.com.au",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXBNd1F1Mlc1LW9CMGg1aGFNUjh2X05fWDMxNGZ4czdTTXFYUVVJVEhJWGdFQkFuclRkRmctQnhZZkJ4X1JpQ0JhMGQwdm94S2lPNG12THBvZmJqNkQ2Zlc4UGdQcWxLUzFpMmVPcEh3aEtRUFZPZ0J2bEdIZS1ZbmYwY19sNkdrbG1ibGRXb1dzcXBmNjI5NzlkWEUtNi14dkNySg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzFfLTRvZEhSYkpGSzB6d2JDV0diRTZ6UldPdXFaZXY5M2tXNTlXX21BcFpxSUREWE5KLXdkMHNjQm1sc0hNS0daWE9xSGNxaUVHZEU3Wi11ODk0T1l6REstZjRBdHl3NlVWWF9WdUx2aTZUZ1dIeGtZT0R2QWhMdGxjazU0WDVldXI2MFdWc0RHNmc1MzFQUWJ2LTVvdUdnaF8w?oc=5",
       "published_at": "2026-12-14T23:57:50Z",
       "region": "Australia",
       "topic": "Development"
@@ -148,6 +172,14 @@
       "published_at": "2026-12-14T03:17:38Z",
       "region": "Australia",
       "topic": "Development"
+    },
+    {
+      "title": "Ho Bee Land Acquires Two Australian Residential Development Sites",
+      "source": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTlmbDlNRWp3clV2d0N0M2JLTHBndmZwVWYxcEY0bTZERjZndXpPUDVQTXl4aVRNeERoaks3N1ljTjBFV1NJazZFVmhsbmRvbnVZeVR1WHdnX0JBVno5c1NFUW14cmdGdE5rdG0zVHJ6NVp2XzdFTXp4Ni1SMlpmZGwtVG1OM0t1djJja2k4bGRaREhqTHR0RzljMHpRTlBGSHFhOFdoM1Mxdm1Ja19JTWV1QzFrQTFf?oc=5",
+      "published_at": "2026-12-14T03:10:54Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
     },
     {
       "title": "Queensland leads the charge as states find new ways to build more homes",
@@ -326,30 +358,6 @@
       "topic": "Development"
     },
     {
-      "title": "Spud King Tony Galati’s Gym Proposal for Rockingham Potato Precinct Decided",
-      "source": "The Urban Developer",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMlFXRjlkU09Ndy04VklFUjFGWF94dUhJZ2p2a3FiWW92TmREX2lzQjZEU0VmSWdpa25ncXZNZ0R5RWJROFdNQTY5a2JGeW81elBiOHZjS2liWl9LVTAwVGZsOEJra0t5VEZMczdVTF9zeHNHbDZJM2swaWZjUk0xOTBCdExhb2dJcjQ2bXpSWENydXZ2VkpYamQ1SVo1UGlBTURhdGIyV3FKa0pObDNWbi1n?oc=5",
-      "published_at": "2026-12-10T06:34:32Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
-    },
-    {
-      "title": "Submission: Angle Vale Infrastructure Scheme",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaU56Q0JRM05VdWlDd0NydUFXcVNTTkhDSGpfbk5POXV6OThNT2tyM0xFSG9XbHZ1SF9aWGNabTRxRDVCNkE4amliUmMyWUVNTS1ja2JQU2V1S3RDenBvTFA4bzRCd0o1N3BiMmRmQmZEVVhrQ2Q1dEwzdFlUOERMOGl4R0xidw?oc=5",
-      "published_at": "2026-12-10T05:16:52Z",
-      "region": "Australia",
-      "topic": "Infrastructure"
-    },
-    {
-      "title": "Housing approvals hit new low in nearly a decade",
-      "source": "InDaily Queensland",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3pGN0tKT3BqQXJXNXhQZUFYdUl4NXNxTjI0SGR5d3hYWm1ZYlJxR2I1VEJhNEphWE45bDdUOERnb040YlNBSjF1a2VwUTBnUkd6TXV6R05HazZoTi1hWkUyYTRRekhsTWJNSlN2RDBKTGJEYXZNdXFUSGVMcDJreExRQVBaZnM2OE9VYW1kSHBKZFdIck9mWlN1bW5qZw?oc=5",
-      "published_at": "2026-12-10T02:24:11Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
-    },
-    {
       "title": "Recommendation to cut Staffordshire Terrace from Hume precinct rejected",
       "source": "The Canberra Times",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORjNQRVA3MzcxeU9kYlJwTlM4ZWh4NFdVRVBjdnRMUkpqYTc0aWpFVFBQUlN5aTdUREgteFQxWTF6SG1mUjNsTTdUc1lueFZhSkFHWmpoQUVwMHc0dkFqSDEtSVhlQ2VjMThOZG8ydFI5b3VhZnZJbkc2cU54MFZ6X1M5WWM3X0hjQWlBejN2WGRJUVRVRW5KNXNEMTRYYmtfZVJmREY5QWs?oc=5",
@@ -506,14 +514,6 @@
       "source": "The Urban Developer",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEI2M3FPaXd6c2hWZUlaQmxWZ0ZmeEtGQlhsaC1vMUg0VFRPdlRyVE1kcU5FZ2pnRW56czZBTVZCaGZmWkxxLTVSMHhHNVctR2N0YlZhcEFSZm42alFibk4wUGlmSmE0cUhFbkZjU1dDcGd3VzRDYjM0alpIOVcxODA4S2MwX21KZkViekI0S0dDc0czODJTejhXZ3BJMTYtdnlsc1VsN3NnbE5KTnRsRVA4RVE0c0hibXhOUjFfdzhtWkRNNHlnY1ZB?oc=5",
       "published_at": "2026-12-03T04:28:23Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "From eyesore to affordable homes, Turner One is just the start",
-      "source": "Region Canberra",
-      "url": "https://region.com.au/from-eyesore-to-affordable-homes-turner-one-is-just-the-start/1019894/",
-      "published_at": "2026-12-03T02:40:28Z",
       "region": "Canberra",
       "topic": "Housing & residential"
     }
