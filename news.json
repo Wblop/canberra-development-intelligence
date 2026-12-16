@@ -1,10 +1,74 @@
 {
-  "updated_at": "2026-12-16T05:58:35Z",
+  "updated_at": "2026-12-16T21:07:45Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "Labor hailed its new modern art gallery precinct – then hid a $380m cost blowout",
+      "source": "Herald Sun",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNU2NKN0xjUVJWZHlSTUhacnB4MUNTZDc3MWZOeDFoR3MxZDJsNDByUUZDZlpvdEYzWHNFNjFFT1Exb0RFbUR6MnFfVzhjcng1bXdLbDFGOFpMb3kxTFk2dVlYOXVUd082ZHdQU3J5MV9VQ0pQYW1mc29TQ2Y0Mlg2S2tFdFoxaWdFeExQaVpRcWZNY1Rja3A1NWJzVnFzanZmMS1UNV9nZVFKRXUzRF9ZN2d1M0pYUzNlUkgyX3BvanZpNHREZENsaUk3WHQ4bEFVNm4tWEFiUG5OS3JaNW85S3JSajZGT0NUZm9YdHlaY1hYZlBaMGtKa3dxMFZRVTk1OEU0cTc5TDBWNTQ?oc=5",
+      "published_at": "2026-12-16T21:01:59Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "Summer travel impacts for Light Rail Stage 2A",
+      "source": "ACT Government",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1BySnlHeFV3T1VHdElqNXVBNWZTV3hiN215UldiRkJLaXVyNmRzYmh2LWlnZGdxMDJZd2IwQkRMZVRfZnV1elZiX1I0eGdtaWtVSmZiMWRNRHVRZlU5VUxmTDJUTEJyTXNpUGlPWTZhLXBQU3QzbDBuRWpYeG1DeEZBWmFfbUhBQi0yUWFScVhCT2JabzFZdE9NMDBIVXFZckJLV1FNQnZxa0k?oc=5",
+      "published_at": "2026-12-16T20:03:28Z",
+      "region": "Canberra",
+      "topic": "Infrastructure"
+    },
+    {
+      "title": "Lease Variation Charge changes to boost housing but Steel doubles down on need for tax",
+      "source": "Region Canberra",
+      "url": "https://region.com.au/lease-variation-charge-changes-to-boost-housing-but-steel-doubles-down-on-need-for-tax/1023773/",
+      "published_at": "2026-12-16T18:45:56Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "The new super rule you should check before buying an investment property",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9409656/buying-property-with-super-smsf-rules-and-costs-explained/?src=rss",
+      "published_at": "2026-12-16T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Development"
+    },
+    {
+      "title": "NSW Education Property Summit",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rVWFFN3luOUVtNGtkc0o0TWJWa2VPYktMcVFVZHpXYzhZMWk5N29XZkZtaGtmMGtreFhoTjNzdlQ2TFdJb3hrajRYZl9yY3pyN2Q1SG1CeVNWYUtIeUtYOEZ2S29YV1JEUnl6N29RckUxejd6U0ZqSm53?oc=5",
+      "published_at": "2026-12-16T09:38:09Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
+      "title": "What Does Cedar Woods' Record FY26 Profit Mean for Its Residential Development Pipeline (ASX:CWP)?",
+      "source": "Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM3N5MmZYMTJBVDNfVGJwSURYSUxHcEdPZTJZbm5fODdlSktTVUdPSW82ekZhNy1pZ1BBMks5TmFROUp5dGdXM0szNUlidWlNaDg3b05ic0VSTnBuRDJBQ2h1d3JVOW9QR0pac0Q2eWZSdkptaGlFVXBSeHVndXJwWGZlalhQQjQ5VVAyb082Q2FyaWctTUNORElEZ3pxSkdYMi1QNGVFRl8yRGVJZmRkNmNoNWFSVnR2emt1M3VrUkNMV0xRZ3VSUXJRcXNsQQ?oc=5",
+      "published_at": "2026-12-16T09:22:00Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "The $380 million surprise waiting in Melbourne’s arts precinct",
+      "source": "SMH.com.au",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMDkyTmVXajZlLUl6TUdvR3M1QkVxOGhFbThMb2F3LXdGeDcwSk9JOWs4RWZuNkZqUDloeWlmVnhQTkFuZ0pOYnllaTcwNU5ISkZoOExlZEd6UlRlMlF5aFd3WjhCSk9PRnUxSGFnOGw3cnA2bWJyc09VMUZFeU11aTZ0Rms3elVKU1Q1MF9JcWllTzRIZ0pWVW9rMXoxNFBZc01XMFUtaExCVXR1SURfT3dRaDE0WkM1WnhhanFtc1Q?oc=5",
+      "published_at": "2026-12-16T08:07:21Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "‘Dishonest and corrupt’: Labor hid $380m blowout on Melbourne’s $2.08bn arts precinct",
+      "source": "The Australian",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcm1NQXdQTk12Ml9ibWJMZzJWZ3A5U3hPUzJjUU0zd0U2cGdUbHJEQm4zWUp2RXFRRi05Q3M3Si1sbVIwYnRrbHZuRlRRc25JRkV6MDBFamExc1VyOWtTN19KdzJPZUVQUm5la3JuS3RPcTI3Umk5V2dKbWo1RnhSYTVRbGJKZUpVQ012ZG5iZ1ZidFozZ3MwcUtHZE5hbDk2a0VPc0dxYVB2cFZRSXg0M19NSU5tekhyOUZtZDBTaGpvT1JnNFlaVWpMbGk5R0ViVzdSMk5mYWE?oc=5",
+      "published_at": "2026-12-16T06:56:30Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
     {
       "title": "Things to know before planning a reno",
       "source": "ACT Government",
@@ -16,7 +80,7 @@
     {
       "title": "Property Council advocacy secures major Pillar Two tax rethink",
       "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFZFYWJKSC1TM2FucDBmMTdOMmNlQmR5bGR1elB0Q3NXZHhlX2dhb2NVejB3VUpXbFg1OVVBd1ZINGhXT0c4LTVZalk2NzVoSmhGVTNSZ1h5Tk03TTlnWEtYN3k1R2poRzFYOUotVHZLNEd3NEVFWDUtZ053ZmRva040ajNlVnc3cng0b0YxSzg1UVdOWHB1S3NuZVdFOC1iUXhYdkt5S084dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdjBKRTV6bG1zcmMwTHc2U1ZaTlQ2WjhIWjlLOXdKT3VxVWRDZFB3LU1tX2o3azJkcjEzSDdJZ3BmZV9yWEVIcmVuX25RdTJlWVJnYndHdlpqS3VpbGxlSGx2TVJrdlRxRVA4SEtaSVlNTW12LW1YcUlhNmp6VU5QUlEzTGtIUFZTYWNCSUF4V3I4cEg1a1ZfTUEwNHBOUEozMnZUbld4SE0tWThkNUk1NEJHRENsaXBOTnppbQ?oc=5",
       "published_at": "2026-12-15T23:35:30Z",
       "region": "Australia",
       "topic": "Development"
@@ -318,46 +382,6 @@
       "topic": "Infrastructure"
     },
     {
-      "title": "Bradfield Precinct Priority Roads",
-      "source": "Transport for NSW",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX1RUcXhQOWhSdENJM3pHaGpycHltSG1CUVFMNVl3Vzk2M21rMHRVVHBVdV8tYmlUZFM5M0NDQi1qQm1ZVGo3bzVDN1NwTEhoMFczMUFZQ09uMGs4UVFuM2o1MVEzWlNGbnJzNi13UnNDUUozQ1Ytdk03M1BELTJ2SlRCVzB0UGZzQzNtenFtUzVsQXV6NTU0?oc=5",
-      "published_at": "2026-12-10T22:37:41Z",
-      "region": "Australia",
-      "topic": "Infrastructure"
-    },
-    {
-      "title": "MYEFO – Albanese Government has ‘questions to answer on housing supply hangover’",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNmZUQzdzcktOSk9EbC0tdjJ3aHRwb0JEd0tRV0w1VHBKT2VQN015YUtlMmw0cGxxUWZwRlo2TUlXMzhrMUpRNHQ5X3NDcmN3c2QyZEtuakhBOWl1UC1QT1prSzJma3RwVkRlMFFOSjhudm1QWjNoZ28zVDU1UTQyUmpjT2F5M2t2a1lJM0hWWXRGT3dSWFVyX2lybVdRaWNKSUVDNHN5dFlkbXZsNU4zZDdqX2w3YjVyQ3gwck84elRVOG91?oc=5",
-      "published_at": "2026-12-10T22:13:47Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Property Council advocacy drives urgency on LVC reform",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdmZRVzM1VTNsbERMTEROS3Y2ekxlVFhEcXJaRlgtbE5iSmYxaENwUlBPMWJYZFplaUZGNVhIejFIV09maWtLeG91RlNqMHdGVGNiVmx0N1NLcGFsTmpTS013S3B0Y0V2WlpQTmgwdWdXeFF5c0hQRk9SS0lQdWFQU0lMdXpyMFRyQTEyb01iaDN6aURNdEFIV0oyODFHc3pXSDJmQXhzaw?oc=5",
-      "published_at": "2026-12-10T21:21:05Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "2027/28 Property Council WA Pre-Budget Submission",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS19WdnlIWHRtb3NMcjlCS2xFQmxBQ2tua2RoWGhuRlZWZkUzUlBWRTVYa3RuOVJpM0QyNlV5WERDUk52SHhSS2ljQmFPd1dGLW5WNXpQN2dqblczbW9wbzlWUXZzeEthTFgtYVJqLUV0djJKTkNnRUJWejNxcnF0ZUNtMTQ1LWxwZE9ENlREdW5OdE5kbDluY3hjQWRJX1NCQ3BjNE5oNUdUY2dndm5Td0NLVEVNZw?oc=5",
-      "published_at": "2026-12-10T12:13:33Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "ChatGPT in Practice for Property Professionals",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVmI3SW0yMjRMS0lyM285Z3JyOE5hcl8taldpUmRValNLc2tpRV9RenFXY0xHRzlkYXVKMXRQN1RwMWdkWkUwMnk2LWt4V0lKX0hzMEU2QnU5b3JRdnFxSmRKOUJILTRlbTlFRktzR2hvZVJXSU1VM1VLMHRHbkNKMmZOVnR0aGVQcmVkNUJYMXhhNU0?oc=5",
-      "published_at": "2026-12-10T09:39:55Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
       "title": "Recommendation to cut Staffordshire Terrace from Hume precinct rejected",
       "source": "The Canberra Times",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORjNQRVA3MzcxeU9kYlJwTlM4ZWh4NFdVRVBjdnRMUkpqYTc0aWpFVFBQUlN5aTdUREgteFQxWTF6SG1mUjNsTTdUc1lueFZhSkFHWmpoQUVwMHc0dkFqSDEtSVhlQ2VjMThOZG8ydFI5b3VhZnZJbkc2cU54MFZ6X1M5WWM3X0hjQWlBejN2WGRJUVRVRW5KNXNEMTRYYmtfZVJmREY5QWs?oc=5",
@@ -492,30 +516,6 @@
       "published_at": "2026-12-04T03:58:43Z",
       "region": "Canberra",
       "topic": "Planning & zoning"
-    },
-    {
-      "title": "Planning (Fees) Determination 2026 (No 2)",
-      "source": "ACT Legislation Register",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRHFlem9XLXlIajk2N3VJZ1o3RFQ3OWxRVm1PbVpNbjV1SDhXTktzWjd4VWFKRkphaS13eWFaaFhrVTVaMWYyWkxkZnR2WHYyRy1rTGY0akZkTjg?oc=5",
-      "published_at": "2026-12-03T11:28:55Z",
-      "region": "Canberra",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "First milestone reached for Convention and Entertainment Precinct",
-      "source": "Chief Minister, Treasury and Economic Development Directorate",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSXNjZjFxejFlUlVQZUNtVmlncXI1dFdaODhEel9yNEduaW5CUGdibGxzM1FpQUo5ZjMwaEUxTkNjekhzQTdRM3V0blhLY25xSFlBcFJpcHJUeEhzSGZOZ0U2QXZlV3REQkVEVE5IQnFIc24yTWxHOWJKcGlRaTR0a3NBUlVWelZzVXpGR2ZDLWR4VlQwOWJMTFVMVmNXc0NBMDFGak1OQXNXZGdkQXN4Sk83SFJwaWVBa3p1T3V3NjhCX2dNUkRuZmtYSWF2ZklYUkFtT0NfUU03dTFHY25lZnlsem5qTWlubjFlcTFjTQ?oc=5",
-      "published_at": "2026-12-03T08:00:00Z",
-      "region": "Canberra",
-      "topic": "Land & precincts"
-    },
-    {
-      "title": "Billionaire Leaves Social Housing Legacy While ACT Mulls Minimum",
-      "source": "The Urban Developer",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEI2M3FPaXd6c2hWZUlaQmxWZ0ZmeEtGQlhsaC1vMUg0VFRPdlRyVE1kcU5FZ2pnRW56czZBTVZCaGZmWkxxLTVSMHhHNVctR2N0YlZhcEFSZm42alFibk4wUGlmSmE0cUhFbkZjU1dDcGd3VzRDYjM0alpIOVcxODA4S2MwX21KZkViekI0S0dDc0czODJTejhXZ3BJMTYtdnlsc1VsN3NnbE5KTnRsRVA4RVE0c0hibXhOUjFfdzhtWkRNNHlnY1ZB?oc=5",
-      "published_at": "2026-12-03T04:28:23Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
     }
   ]
 }
