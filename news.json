@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:07:45Z",
+  "updated_at": "2026-12-17T05:57:46Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
@@ -9,9 +9,49 @@
       "title": "Labor hailed its new modern art gallery precinct – then hid a $380m cost blowout",
       "source": "Herald Sun",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNU2NKN0xjUVJWZHlSTUhacnB4MUNTZDc3MWZOeDFoR3MxZDJsNDByUUZDZlpvdEYzWHNFNjFFT1Exb0RFbUR6MnFfVzhjcng1bXdLbDFGOFpMb3kxTFk2dVlYOXVUd082ZHdQU3J5MV9VQ0pQYW1mc29TQ2Y0Mlg2S2tFdFoxaWdFeExQaVpRcWZNY1Rja3A1NWJzVnFzanZmMS1UNV9nZVFKRXUzRF9ZN2d1M0pYUzNlUkgyX3BvanZpNHREZENsaUk3WHQ4bEFVNm4tWEFiUG5OS3JaNW85S3JSajZGT0NUZm9YdHlaY1hYZlBaMGtKa3dxMFZRVTk1OEU0cTc5TDBWNTQ?oc=5",
-      "published_at": "2026-12-16T21:01:59Z",
+      "published_at": "2026-12-17T04:32:05Z",
       "region": "Australia",
       "topic": "Land & precincts"
+    },
+    {
+      "title": "Precinct reform key to unlocking billions in housing, jobs and investment",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnZxYkJvRUxBVEQ0dkdNSDloZklTdlZaTlY5cm1rdU4teERtYW40d3MtWFJmMDBoZWhfdVJhaE1fZnQ3ZDVBU2FKVFZkMGdtZGRsRnk5X3RzTTZkclVOdmF3RlEwRk5aMk5IRHdUODZRZ0FBbHZqNUJ3WkFYeUxPbDA5N0NUTGpNQ3hsYlRGV2lQdGVscmVMQlVmRTZuMmliQnoxTzlMYVBROTlUR2NFekpNdGV5SDVZTUlONjNVUQ?oc=5",
+      "published_at": "2026-12-17T02:41:05Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Climate Exposure, Future Net Zero Expectations Reshaping Australia’s Property Investment Landscape",
+      "source": "The Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbFRkQW9kNlJKa1ROTkJ2akNkVUQ1NHFLak1NQTFVTlBMXzY3X25sNzhWdTZxZXBQSGFWdEVBcVlFOU9pSDBIdTl1ZS1YQ05Xclpqel9VMDIzY3MyU0hRZHZXcDgtMElrbFpnRkVQeTJPSFFwbUZQZFU1Wl9tNDFvWVV1YXlOdmpFcjVubFo2bkJZOTUtS2J3VWdJUlNHQzNMTWlNWmV1X0wwWU9Qb2JSXzZNYkN4dU5NcnV6WjZRQ3F6ckY4dFkwZ0xMekJ5ZkFH?oc=5",
+      "published_at": "2026-12-17T02:37:37Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "Commonwealth Avenue closures and rail replacement buses in December and January",
+      "source": "Chief Minister, Treasury and Economic Development Directorate",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQd2VreU5kb3loVmdaMGVGeFdYN1VGM09Za1lFZGduZnRqakJCbVNaVEd1cjgtbE5JODc0eFZLRXRCbVVaUTFvOHBpYlZpaTEyT2xMUFRVZnZKY1V1WGlQWjhKdEJlM3Y4YjFRWUFKc1Q4eERSZ0RicTQ4UVBHTG5JcHc4M29VWFRzcEJWNkFURjBMblBXdzZJTkNheFRyMEtDMW5pY1VISHZkamxDdDgtMHljQWtVWC1Ec1FGVkxnMnFOV1JTZ0Zwdy04c1RiY29KVVZVWFpBdEljMTM3M2ZMaDUzeFRMdzhLVEVZWEdmT3F0MFlNRzBvbmQ0WmpkZi1XUEZNVnY1dWNxbWFNVGFyZE9Sb3NPd29GSVhz?oc=5",
+      "published_at": "2026-12-17T02:09:24Z",
+      "region": "Canberra",
+      "topic": "Infrastructure"
+    },
+    {
+      "title": "ACT public service announces major change for infrastructure delivery",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9411106/infrastructure-canberra-will-be-brought-into-cmtedd-in-actps/?src=rss",
+      "published_at": "2026-12-17T01:53:37Z",
+      "region": "Canberra",
+      "topic": "Infrastructure"
+    },
+    {
+      "title": "Testosterone, insulin and cancer tablets found at chemist worker's property after accused theft",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9410988/man-charged-over-alleged-prescription-theft-at-griffith-chemist/?src=rss",
+      "published_at": "2026-12-17T00:35:52Z",
+      "region": "Canberra",
+      "topic": "Development"
     },
     {
       "title": "Summer travel impacts for Light Rail Stage 2A",
@@ -75,6 +115,14 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUpIbGlDNEFtTEVsNUhLZENMT2NNT0xtVEw3aGV4RF9iU3Nib1hEOUN0Zzc2aHl0QnJtY2NxSzZyVk5Ya1hVWVJtNWVueEpCYWt4MmRXTWhLa2hNQ0ZKSWtpWXNhal9ieXNWaEhiOUJoQzFVQ2tHMFowcGhmZG5acmg4TkxlNFM0NERQcFNURV9CTWFiT19GYjVlbVpDNFBx?oc=5",
       "published_at": "2026-12-16T05:10:06Z",
       "region": "Canberra",
+      "topic": "Planning & zoning"
+    },
+    {
+      "title": "Bay County approves commercial rezoning for car storage facility",
+      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0lUQmNGUkUybm5fdTZMS2s2Q3JCb2poanRZSlJjRzZXTE94TXByME80QUlGdXdKcGV6WUxFcF93SXl3Q0RWV25sZk15REwtMWpjbU03QnVQNExvYU4zOFBsTkpxdTRDUU1HX2xOVkVPNS1iX2VVblE3THNMbThlTTVRd19pczRuTkdMUVZROVpBVmg0WXV3VWQwQlVBcTllNExxRnpFRWtCVkkyV0NYcFRIcHBBN2c2?oc=5",
+      "published_at": "2026-12-16T00:07:52Z",
+      "region": "Australia",
       "topic": "Planning & zoning"
     },
     {
@@ -342,22 +390,6 @@
       "topic": "Land & precincts"
     },
     {
-      "title": "Decades of development coming for Wollongong, says NSW govt report",
-      "source": "South Coast Register",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRnRiZm0wbDExalc2cFZ1SmEwdEU3ZlNPVktxaU1HengyM3NlRk5sbXQ4ZHNabWE4RFhBamZ0bF9odWRkS0NBcGx5bTU0ZUxRSldaTmoyQjhCOFlOMVZabG5FRk51U2R6MGh0djhHOUdYSHJ2RGNZU1BLbUw1ZGwtWE0tLWFjRTZ2QjVrTUxxbjNzdGtYalI4ZjlLcEtFWFI0MWQyM2kyMV8xdktXWmNMWHdqVQ?oc=5",
-      "published_at": "2026-12-11T05:27:22Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "Hospital bed crisis demands housing rethink: Retirement Living Council",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDNGdlpYY092ZUlHTklxTXVvWldXNk5qMm00MDh2Y3lKd2stQ3VTTVdOcEVYQVh0SF90R0ZJQVV5ajNCNUhuYlJIeGtmYkdIOHhRUDhKNFRubkQwaFlCdWRBR09ZeVlCWHd6VW5laTFFQjZmNklYVTBnWHJDcFJQaGxtNjJjdjhiOWhrdkg1YTU4SVRMd000RUpQeVY2bkVycXdzY3QwTXFHZVkxTXFjVW90S08zY3NVdUEw?oc=5",
-      "published_at": "2026-12-11T03:39:18Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
       "title": "ACT Budget forecasts wobbly as downturn and slow property market to hit bottom line, warns Steel",
       "source": "Region Canberra",
       "url": "https://region.com.au/act-budget-forecasts-wobbly-as-downturn-and-slow-property-market-to-hit-bottom-line-warns-steel/1023257/",
@@ -372,14 +404,6 @@
       "published_at": "2026-12-10T23:51:52Z",
       "region": "Canberra",
       "topic": "Housing & residential"
-    },
-    {
-      "title": "Woollahra Station Activation",
-      "source": "Transport for NSW",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNejlOS2p0TVphb1JFRWV3TW1iQUZQelRQb0ZObGJuZjYwVS1MQ01xVDlrRlVqQUdUTE8wWjVlZkV5ZHMxaGZkWFBxbFRqcjNWVGhSR3ZFOWpBOC1JQ0RBSHhkS1V5UnlYZVhfbzFTQjhkd0dXc0JMVzFGRGgyZnAteExsYk1YcWNsUlJoeXYtdTg?oc=5",
-      "published_at": "2026-12-10T23:05:20Z",
-      "region": "Australia",
-      "topic": "Infrastructure"
     },
     {
       "title": "Recommendation to cut Staffordshire Terrace from Hume precinct rejected",
@@ -490,30 +514,6 @@
       "source": "ACT Legislation Register",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40TGpJckI1VTlhZXhySVNFU1ZHdHNhVlByeHBqcTRnbGRjdnE4aTBUclBxOV9yUlFsQmlXYVJkb2RadHNfWXVUd2VLT1lvTEN0UjFTd2FraUY0UFk?oc=5",
       "published_at": "2026-12-04T19:39:19Z",
-      "region": "Canberra",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "'Can't get you out of a wheelchair': building strength to fight Parkinson's",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9402356/how-anthony-overs-trains-with-young-onset-parkinsons-disease/?src=rss",
-      "published_at": "2026-12-04T18:30:00Z",
-      "region": "Canberra",
-      "topic": "Development"
-    },
-    {
-      "title": "Planning (Denman Prospect FUA Uplift) Minor Plan Amendment 2026 (No 1)",
-      "source": "ACT Legislation Register",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YUFFMcUdjb1ZzUDlzbVcwV3NZNm1sbU9xd2tpb2dyOVZVdlNtSGpjRmpKZVFibzhOYS01VWt5NHVwLWJWRndGVHhxRnRzdVljOUZ5aFlDeG1acGM?oc=5",
-      "published_at": "2026-12-04T14:01:10Z",
-      "region": "Canberra",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "Planning (Reduction and Deferral of Lease Variation Charges—RZ1 and RZ2) Determination 2026 (No 2)",
-      "source": "ACT Legislation Register",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lWXpXTFQ1NTJVSzBLb1M2eFJCUktfLXVoTXVXeHpzdUZnYjRNRG9McGxIMVAtWF9qUDFjTWhMR3BUVzYxcGQzRThfa2RHTnhOX1VRR2t1VFdpUUU?oc=5",
-      "published_at": "2026-12-04T03:58:43Z",
       "region": "Canberra",
       "topic": "Planning & zoning"
     }
