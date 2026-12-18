@@ -1,10 +1,34 @@
 {
-  "updated_at": "2026-12-17T17:56:17Z",
+  "updated_at": "2026-12-18T05:29:00Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "Infrastructure Canberra to no longer stand alone in surprise shake-up",
+      "source": "Region Canberra",
+      "url": "https://region.com.au/infrastructure-canberra-to-no-longer-stand-alone-in-surprise-shake-up/1025232/",
+      "published_at": "2026-12-17T22:13:04Z",
+      "region": "Canberra",
+      "topic": "Infrastructure"
+    },
+    {
+      "title": "As light rail extension nears completion the big picture is becoming clear",
+      "source": "Region Canberra",
+      "url": "https://region.com.au/as-light-rail-extension-nears-completion-the-big-picture-is-becoming-clear/1025088/",
+      "published_at": "2026-12-17T19:00:13Z",
+      "region": "Canberra",
+      "topic": "Infrastructure"
+    },
+    {
+      "title": "A locked door, a triple bankrupt and the $100m housing charity",
+      "source": "The Age",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNzQ4Yk45cEpQMGh0TDhlRHJva1pja1BlM1p1VUh2N0dNRTVQa2hjTzJXTTJKdjY2SURONVluTlNqblhPdmV1elJiTWdSMmZEZFpLV1gxMjIwX2pud1JxcHdzTWdrRjZTdzhjUHpxS0FNbVFOZlN1R0pBRWhmTFVjY3hTUUJCY0cwZVJmRE90SlgxR0dqSnluX0JPWXZGTmlRS3lEZEVnb2VpVUkzNDlVN2t3dE1VYXhHcWN6RzJ2Z0JUMnlx?oc=5",
+      "published_at": "2026-12-17T18:00:00Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
     {
       "title": "Climate Exposure, Future Net Zero Expectations Reshaping Australia’s Property Investment Landscape",
       "source": "The Times Australia",
@@ -158,12 +182,28 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "Inside the desperate final days of collapsed Sydney developer Bathla",
+      "source": "SMH.com.au",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnhncmZCNGxsMHNQcTlWcnFNMnpNNzVtWXFZS2hfc2QtSE4zT25DWFF0TU1WRzRxdUJ1SzJFaUE4YW10ZlppeU1hUVM0VUd3OUdGNU9WR21ZLXdqbUVOZVFuRFlad2dwMWxmdjRhdDhsVlFJQlM4TEU5a2VVMkx1REw5bmhEX3FZRDJBVngybnEtR0E2SE84T2l4LUdLU2RQUTZPU0hhYURvZWJTUU50b19NbFlTeUdXOWFJaHczbF9QSFU?oc=5",
+      "published_at": "2026-12-15T18:00:00Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
       "title": "Sydney Olympic Park commences 18-month trial of Special Entertainment Precinct",
       "source": "Australasian Leisure Management Magazine",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUtsMEJ5T1ltbDJWUXVsN1JpVlRvbHdiNTFod1JvUXJET3JPRC10LXByTm93MVB4Rjd2WkN5TzZ6c1BFeVhSS2FENFZHWHdPOWZhTFEzUFF3R3I4MW04dnRlRy1zbEw0TTY4RUl5bFcxYkhpLXJsVVh1bmQ0WWVIaWpWdEpsaFNtMGtGMWlPVWp6MjBJMEwtSlhOT09XN3RBekhNOGQ0SnVBd21HeTZKTC0zMA?oc=5",
       "published_at": "2026-12-15T12:12:50Z",
       "region": "Australia",
       "topic": "Land & precincts"
+    },
+    {
+      "title": "2027 Girls in Property Day",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9QLTZwcG11ckJHY2tyS3QyUmxUZ2NYSFo3Zndqb0lYMlBTNlJTOTZIVW9id1kyMFpHN2VqZ2xJNXgxVTRYVzE0d2RSOFN5bGJKMnZ6U3VPZ2RwYTZNZUJtRFJaMktpVFNuOWR6dGNnelBYd0RlbXc?oc=5",
+      "published_at": "2026-12-15T09:41:56Z",
+      "region": "Australia",
+      "topic": "Development"
     },
     {
       "title": "Housing All Australians joins as Charity Partner for Women in Property Signature Lunch",
@@ -350,14 +390,6 @@
       "topic": "Housing & residential"
     },
     {
-      "title": "Four Seasons owners plot luxury apartment tower",
-      "source": "The Australian",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQalptQS1qYmlTVDRER09sY25nNUlReFBjRmpqYk51OVl4d19leEhIWVhWSHhrR1RBb3BEemlxMnV2N000eENsbEtQZ2hKZjUzOXk5c2VQT01NajZVdEF6ZHVGVEpuSmtqc1FzYTZGdjlZVDI2bjJxRVR5TkMtN3U2QWVRSERBWEJzMGFLcWxCMU8yS1NqdkJxWHJYdXBmOGo1YXBFSG81Q3J5RW93bW01TlYweVRNalJPb2JPRDBLVmR6QnQ5TzV5WVAxZVo4R3JyRUNsVU5rb242MnFmMlRWM3F1ZXZEZVJIb0hrcVZuT3d2TGl3WjhpTjIzLU1Rcm5DVF94SG5DandmeFhBX0w3Vw?oc=5",
-      "published_at": "2026-12-13T02:35:02Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
       "title": "ACT earmarks $28 million to restore vacant public housing as thousands wait",
       "source": "Region Canberra",
       "url": "https://region.com.au/act-earmarks-28-million-to-restore-vacant-public-housing-as-thousands-wait/1022254/",
@@ -372,22 +404,6 @@
       "published_at": "2026-12-12T18:30:00Z",
       "region": "Canberra",
       "topic": "Housing & residential"
-    },
-    {
-      "title": "A landowner was offered $24.4 million for property needed for Sydney's M12 motorway, then received a $0 v",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQcU9JM0w5WV94T1FCUC1naG9NNlBnZXZNbGNSNXFIdmVTZkVGQ091blZwVlZfV3gwYnNjZmhhOHpfTVFPRzM4ZS0zazQ2ejBkZFVoSnRpZElWVGMyNW0wd1B2bTFCak93aGtkWlFTTmtwQ3lsVHB6bjYtMDQzMVZ1aWFNejlUUkhfcFpOYmpIZTF3STZWai04OFRpazN3YW5DeHFPYUxNR1V3aHpiRGdOYjM0SmtEOTV5elUwTDNWampVS1d5ZmtqSVNSbndwRFRud3ltbDAwM0hoSG1EU19ZSVRaWWtmejlidlNmUV9nX0p5OVBTbUgxSTRxYWJmUHFTNkpETnp4MHRaQU1jZ3BLeXZaSTEwLTUxRHBpdUYwcnY1cTFXcWFENndMWjU3YUt3Zm5qaTZvRDdZOFJLR09rZm9vYUk1SVdaZHdXU1JXWnlXM1docnQtWmM0dGjSAeICQVVfeXFMUF90a3hsbXJPSHpRanlmbTQwbXhiMk5wQnBkQTlSTnlLOUhycHVuemNVdW9sUWlrVmJGTnl2SXBOcUVGUll0b3Q5ZVlMNjh3bTljWlJ0TkdVQXBxN1llNkNkb2E4NVRUbXJ5QVV3aUZzV2E0N3dzT0w3VkFTYzNFLV9mekFZOUJqLWQ5YVVIdWpmNFZ6MlVKXzRUUGwwSUV5bFQyQmZkeDhMM1h5RURSd3kyckhzUXBXbndCVW9US0xmMDc2SU5Edktyc0JsVFZSUEpBLUU0OHBuZ3NPT0diRGZZMDJSeTcwXzZIQ1BFVnkwLW54dG5oVG1WazNuZVJZOE5LY2NYd3NBNmY0UmE4dkpLZDNmcW54cDI0dGtSQTlPQ2Y0V2FENUtOdUhnUzA3MXlfNGVWaUdzS19ibmx2UXVoOUJ6TmhiOFpiV2hLYVAxSy1xVk9SLTBKekxwZVdVRGhn?oc=5",
-      "published_at": "2026-12-12T05:02:00Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
-    },
-    {
-      "title": "Footy legend Darren Lockyer reveals next big property play",
-      "source": "Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSFVSSUtsWUo0Ni1LTlNkUEp6T0pacFhWRGZmQ3BOb2JHNlBWY0J1WWY0MGtvMHV4YjV2U3U5aHdjdWo0bW9kd2dFejhFdFNKYkowSlRueS1uTGJJWElaLWdxS2M3MXNJNWhHSGhnYngzc21ySDFvQ3huRDBJdmkwd09rMHVIYWEyck5qUXMwei1OWFkwNzIyVzNB?oc=5",
-      "published_at": "2026-12-12T04:55:27Z",
-      "region": "Australia",
-      "topic": "Development"
     },
     {
       "title": "ACT Budget forecasts wobbly as downturn and slow property market to hit bottom line, warns Steel",
@@ -414,6 +430,14 @@
       "topic": "Land & precincts"
     },
     {
+      "title": "Planning progresses for the future of Telstra Tower",
+      "source": "Chief Minister, Treasury and Economic Development Directorate",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb19SU0IxQmM0MWlkcUxtaVpBWFJ4dVo0c3JPTTFmQkZFcUxsaHNlQThiUjlaTnZJY29aQzl2OEYxSl9fR2ZzR3hTVTdFNFVwMFpIMUl0SEdoUUVTbExFdGtGNERaVG5uTFQxd1E2RW1KeUZ5NFo4aWI2VGx1MzVnbkZRLUlYLVlpckJJckNzUUdVNm9STTNCNVR0Ui1yaThDM20yVllOLW5tNTE0eGdObDRoUDZSd3lqTzFSNXlaRTRZT2syQlhqNWg3UXhMZ3ZLNzlDRlpZaW1raGhS?oc=5",
+      "published_at": "2026-12-09T08:00:00Z",
+      "region": "Canberra",
+      "topic": "Planning & zoning"
+    },
+    {
       "title": "Fears power bills may soar under housing code overhaul",
       "source": "The Canberra Times",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV0d0VmwxeUVZczhxXzYzUlBxdGZiM25MRVE0WER2blpWdlZJZFFXUG9BZU9zZEx2UTgzVjlIcGs0dTRveWRFeG9iZjYwcmJGclZIejBDbGxUY2ZSeWlfdlRlak9DS29oX3BHc3pON3dPVGkwWW03X2ZxbFVZWXBISVFjX3I4ZXlLY0dJTXZRV2xBT1FHR2VVa0xjQWVyUzlxR1BOag?oc=5",
@@ -428,14 +452,6 @@
       "published_at": "2026-12-09T03:36:50Z",
       "region": "Canberra",
       "topic": "Land & precincts"
-    },
-    {
-      "title": "Planning progresses for the future of Telstra Tower",
-      "source": "Chief Minister, Treasury and Economic Development Directorate",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb19SU0IxQmM0MWlkcUxtaVpBWFJ4dVo0c3JPTTFmQkZFcUxsaHNlQThiUjlaTnZJY29aQzl2OEYxSl9fR2ZzR3hTVTdFNFVwMFpIMUl0SEdoUUVTbExFdGtGNERaVG5uTFQxd1E2RW1KeUZ5NFo4aWI2VGx1MzVnbkZRLUlYLVlpckJJckNzUUdVNm9STTNCNVR0Ui1yaThDM20yVllOLW5tNTE0eGdObDRoUDZSd3lqTzFSNXlaRTRZT2syQlhqNWg3UXhMZ3ZLNzlDRlpZaW1raGhS?oc=5",
-      "published_at": "2026-12-08T21:57:28Z",
-      "region": "Canberra",
-      "topic": "Planning & zoning"
     },
     {
       "title": "ACT Capital Region Housing Summit",
@@ -498,22 +514,6 @@
       "source": "ACT Legislation Register",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TX1BjQ3ZtajZodzAxZ01qSDZMU0g5ZUI1NXpwV3ZNOElUcThOOXN3OVp4XzlacHBHNFFWcmlOVDh5RFNXMWcyeC1JZnZ4WXJ5MVVPUjBublZrUQ?oc=5",
       "published_at": "2026-12-05T07:50:05Z",
-      "region": "Canberra",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "Public housing tenant satisfaction plunges to seven-year low despite claims of maintenance turnaround",
-      "source": "Region Canberra",
-      "url": "https://region.com.au/public-housing-tenant-satisfaction-plunges-to-seven-year-low-despite-claims-of-maintenance-turnaround/1019880/",
-      "published_at": "2026-12-05T00:30:58Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Planning (Non-Urban Zones) Technical Specifications 2026",
-      "source": "ACT Legislation Register",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40TGpJckI1VTlhZXhySVNFU1ZHdHNhVlByeHBqcTRnbGRjdnE4aTBUclBxOV9yUlFsQmlXYVJkb2RadHNfWXVUd2VLT1lvTEN0UjFTd2FraUY0UFk?oc=5",
-      "published_at": "2026-12-04T19:39:19Z",
       "region": "Canberra",
       "topic": "Planning & zoning"
     }
