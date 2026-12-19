@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:19:08Z",
+  "updated_at": "2026-12-19T17:08:32Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
@@ -116,6 +116,14 @@
       "published_at": "2026-12-17T00:35:52Z",
       "region": "Canberra",
       "topic": "Development"
+    },
+    {
+      "title": "Hills Rezoning Plans Delayed Following Community Feedback",
+      "source": "The Hills Echo Community Newsmagazine",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiMlFETTNyVEJxTXpwM3p2LW9SdWJqZzZrVFc1cEZMRjNWdWh1eXNxSnZ4WHoxeWZkOU5reXpmN2dtWVZjUlM5Uw?oc=5",
+      "published_at": "2026-12-16T20:42:38Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
     },
     {
       "title": "Summer travel impacts for Light Rail Stage 2A",
@@ -378,14 +386,6 @@
       "source": "Elite Agent",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnNFcTJUb0tib3VOSXdKSWFpSWROaEMxM3NrRGZfM2ZyS1J5MWdoa0sxUHFBVXR5ZTBncEFGNmdPaHpRZmladjJ6MHl6OHUyWURHVm5yN0ZEZkpBbDM5THVMUVYtaXdwYWVaZXFkSlMwUWR5OXV6NDZ2bXNTc0k2RktsRWZ1RXFJZ3laT1FFbGowbzFJbjg1RlNYdw?oc=5",
       "published_at": "2026-12-14T02:26:44Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Ho Bee buys two residential sites in Australia for A$66.5 mil",
-      "source": "The Edge Singapore",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNajZHOTlWWEZQSldTenZ0QUtGZE1NR3U1bzg4eF9xQW9rWHNzamxBYldhbzVoaWJuaF9iYVRLcGcwUGtsUTloYlczaVczcXBYRVdIS29razhiNC1Mc2R4Q2owNWxKamtHckVaRmJkMUxZVXZuWTBHeGxuaTBUbTk0WGMwSV9DNURHNHV1SUtydTRxWnBfY1d6TE1qRmk3QTRJ?oc=5",
-      "published_at": "2026-12-14T00:36:06Z",
       "region": "Australia",
       "topic": "Housing & residential"
     },
