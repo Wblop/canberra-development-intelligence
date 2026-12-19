@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-18T17:43:53Z",
+  "updated_at": "2026-12-19T05:19:08Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "Red tape strangling efforts to tackle housing crisis",
+      "source": "The Canberra Times",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkdjOUwwT0RfcjNncVpKMGJLZ3VrWHBRQUYzWVlRblVaZktkX0ZBSE5WcjdtOEgzY1ExWE9tQTR2Y25jZkQwdXBFLUV3MC1jdzVQa1hNSFIwdGpLMFZRc0lPYW8wYkMwNWRmZ3ZUOVlQYU5KYmZsOUp3UGNtVDlWRW1IblZVVE5BMk1yNVEwRkJldEhERm1lanF3MDZhNlhmdkE?oc=5",
+      "published_at": "2026-12-19T01:30:31Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
     {
       "title": "Families turn to multigenerational living as housing supply crisis deepens",
       "source": "The Canberra Times",
@@ -508,14 +516,6 @@
       "published_at": "2026-12-06T18:30:00Z",
       "region": "Canberra",
       "topic": "Planning & zoning"
-    },
-    {
-      "title": "SP QTON 48 Answer - HCSD - Housing ACT annual inspections - BARRY",
-      "source": "ACT Legislative Assembly",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbVh5MzJ5VktRVmdyc0VoV1NCcGhpUEdJYmNjdlN1NGxwRjhvSEhVREVCdGZ4clpLeTU1YUtFRzJ2cF9mZjNUcDAwWjQ4SnBlamtxeG9FeUIzWkhsZV84Q3dPbU9DSFNKZzh2S2VPZUtRb0tQVG9vZ09vZGJwVEUxTGNTV2ttQVhJc1hXTWViQm5zQXpKX2p5d3BGZTFocWRjR3RnQzBnRHA3dXpnYmEwWHlaTVFzbWJrRFdmOG9PNU4zaTVrdjUxTlMyQWs3dw?oc=5",
-      "published_at": "2026-12-05T15:41:56Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
     }
   ]
 }
