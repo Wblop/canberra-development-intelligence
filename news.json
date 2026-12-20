@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-20T05:08:51Z",
+  "updated_at": "2026-12-20T17:21:34Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "ACT GOVERNMENT PREQUALIFICATION SCHEME FOR CONSTRUCTION INDUSTRY CONSULTANTS APPLICATION",
+      "source": "ACT Government",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZnVXdVJYaXNteWFwMC1wT1RnMVl1andDdHlnU0NGN0M2dEFqRHY4eFREY05UU0x4MVRPNzIyZW9zeHNtdmZXYkJVSm1XTm0wdDlMRXRGRGlSUmppTkFwY2hVOFhweXA2XzU3OHdnYXlJX1JPUDR6a2o1Uy1kOUlfLURIc0gyeTBrcWFGTktISDdOQ3lvM1NlNVZCSURqX0RLZXJTR2hUMEVyLVU0RXRPSnhTVU51Z3VZMGc?oc=5",
+      "published_at": "2026-12-20T04:47:51Z",
+      "region": "Canberra",
+      "topic": "Development"
+    },
     {
       "title": "A rezoning headline is only the beginning for a property owner",
       "source": "The Times Australia",
@@ -280,7 +288,7 @@
     {
       "title": "Housing’s Christmas hangover comes early as Treasury slashes supply outlook",
       "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmxUMHl6a0lSSlhyUTlUTWNPNnZnOWJENUliMVFJZ3UtbFQ0MFA5eGpkT0NwUWhwQV91aFZEWEc0OUYxSm5OQUpYMkZNZGVidUMyUVFleWEzQU1iX0lwYkVaNDdZUkJ0WHpDQ3B5QnduN2ROYlVwVFJCMnJFa0Y1dDIyUHpTelhjM1RkNHdsOXpuR3cxakZXNUdUd0pPQUhHR040N3NYWjFsN2hvMlNSQlBDNXpSS2pWUFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbUE3Y3VYbzN3VkpUbXQyUDA5QW5hZ3IteTBwRGlLYV9YQUZKZkJRQ281THdUOG4yRVdzQ3ZOX3RjbVFQWkhuMEt1NHZsU0FOUlU2SWVxeTQ1bmwtOFo2LWU1Wl80WTFvUmpZTnExaWpRSHB6djBEZUVDMmpiODktRzF0TG5CMnZEVFJ0Y3RCN0R1UnVtZmZyMnJPcy0zQVRHTGx2VW55MWxWSElwT1lnSUJSbjR3eGJNTkdtdFhvbnFpbTQ2NWRB?oc=5",
       "published_at": "2026-12-15T05:28:06Z",
       "region": "Australia",
       "topic": "Housing & residential"
@@ -508,14 +516,6 @@
       "published_at": "2026-12-07T08:52:29Z",
       "region": "Canberra",
       "topic": "Infrastructure"
-    },
-    {
-      "title": "Tasty portion of popular Dickson food precinct hits the market",
-      "source": "CommercialRealEstate.com.au",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWl9HSWhrRU9lSzBxcjZfRFlqcDFuRUw5S29kWnE4VE43aDdDYVpjOVBwZS00dUVxUDVKeWFtX3gxcHNaMDdOaUpaRlluQWJPaHFmMHFNdFFTQXlfX0NNWlBvWExOTWdZOXc5YVZ3T1dKUUVnd0thOU8zZnJ5eU5lUlhuVmJ4Wl9nVWVNMXpQQXZuVmhpNVAzdEJQNUpGREtZdmZydnR3TVJGYnJkN2g4SXJhdU5qN1U?oc=5",
-      "published_at": "2026-12-06T18:59:00Z",
-      "region": "Canberra",
-      "topic": "Land & precincts"
     }
   ]
 }
