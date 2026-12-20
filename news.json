@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-19T17:08:32Z",
+  "updated_at": "2026-12-20T05:08:51Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "A rezoning headline is only the beginning for a property owner",
+      "source": "The Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbFU3RW4wUFVvbTZBb25kQzFSSl9ULTVOS3NWVE5NSms4cWlvZWNxVWgzSTdrMk4tNG1XNzUtWXZRWk9rVVJOVS1sT3FsdXlfbm5DQ296VXc2UXdSdmJKam1iajNaSHdYZ3dCM1diNm1xNERYd0NFdmZFd2VFY0tXOGlfdW96LUR6NFloVnJCVmZ4SF9xUTRUcDY4ekY0Ym1QTGhMTmhBLUo5ZGM2S3JsRTBn?oc=5",
+      "published_at": "2026-12-20T03:34:30Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
+      "title": "Rents jumped 8.2 per cent in this suburb while property values plummeted",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9412020/canberra-rents-rise-in-inner-suburbs-as-house-prices-fall/?src=rss",
+      "published_at": "2026-12-19T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Land & precincts"
+    },
     {
       "title": "Red tape strangling efforts to tackle housing crisis",
       "source": "The Canberra Times",
@@ -190,6 +206,14 @@
       "topic": "Planning & zoning"
     },
     {
+      "title": "Wee Hur expands beyond its construction heritage",
+      "source": "The Edge Singapore",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaURHeUhBcHFVVmI1T01ob2prUy12SmZLd3c4c0E2LVlZdmdHRHM4bVY1X1dvQVh2cGJ6ZFZUdTlvd0dDUjFpN1lCSkJNZHJtSVVxbVoteC1kTmdxREYwRHRKT3N1OTdNOGJkTjVFWWFHMWVyZzZ6NkVieDVHMnVSVkk4ZW52bEpqOWpaSmo0S01uSUl4NzdBZTZZSzlGXzRfTWVZNlZUcFdENFFRYVQ0TV92UlFCQQ?oc=5",
+      "published_at": "2026-12-16T03:31:00Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
       "title": "Bay County approves commercial rezoning for car storage facility",
       "source": "NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0lUQmNGUkUybm5fdTZMS2s2Q3JCb2poanRZSlJjRzZXTE94TXByME80QUlGdXdKcGV6WUxFcF93SXl3Q0RWV25sZk15REwtMWpjbU03QnVQNExvYU4zOFBsTkpxdTRDUU1HX2xOVkVPNS1iX2VVblE3THNMbThlTTVRd19pczRuTkdMUVZROVpBVmg0WXV3VWQwQlVBcTllNExxRnpFRWtCVkkyV0NYcFRIcHBBN2c2?oc=5",
@@ -246,6 +270,14 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "Melbourne Property Market Outlook 2025",
+      "source": "Property Update",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QdHg0V21ZUXB4Z2UwUnV0WF9LMVd3d05MbVhuZTA3MmNFVFFGTTZPNGdkdVNrQTE4bjRSSmdBMjVWLW5pVVAwaXpFLWpMNzlteGtia2ZRRWNUdUFUOGJ6UlhDajNmVm16YXlrcw?oc=5",
+      "published_at": "2026-12-15T08:00:00Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
       "title": "Housing’s Christmas hangover comes early as Treasury slashes supply outlook",
       "source": "Property Council Australia",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYmxUMHl6a0lSSlhyUTlUTWNPNnZnOWJENUliMVFJZ3UtbFQ0MFA5eGpkT0NwUWhwQV91aFZEWEc0OUYxSm5OQUpYMkZNZGVidUMyUVFleWEzQU1iX0lwYkVaNDdZUkJ0WHpDQ3B5QnduN2ROYlVwVFJCMnJFa0Y1dDIyUHpTelhjM1RkNHdsOXpuR3cxakZXNUdUd0pPQUhHR040N3NYWjFsN2hvMlNSQlBDNXpSS2pWUFE?oc=5",
@@ -256,8 +288,8 @@
     {
       "title": "Housing cost savings risk going out the window under proposed tariffs",
       "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjZ0VnNrTUdRY09wdmNVRzdLQ1pieGI1eTVNWUZybUd5MHM2Nm9xVkhwNWxVMmVEbFh6QXpsaXdfYU1QOGExay1SUVRIa3AwVE1oNEVmMjI3SEc5clJ3NGM2OWtfNTE5QVZ6dkd5VUczN3ZrMXBaTHhQT18wSVY1MU9NckU3R0x5VV9QRkZZOF9tYmFBWlVta2NpSVhjelNGcVZGYTk4QnJuRk1zWklEbEpPN1l3bUppR0V1N0lDWTBHcm9YdUE?oc=5",
-      "published_at": "2026-12-15T04:29:43Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUU5tOEhjdGd4OUVJTVRzc3V5TFo4dGlNSDFYeDBWTTFCSTdaeWhNaFFKMGNTdmpEa0pYMmNDMy1NYnNuSEFHaWFxWmtvbDNKdlItelJ0SWR2cl9TdGRJeGJibHZiQ0N2ck41M1FQNll6REJtekdGUkZiXy1Gb0RaekxmX0FMUHgzWXVST1pyRzJ5Q053RTFCUWNXbGkzeUFvdV81aUpqT2xEUHZMbm5uc0lRNA?oc=5",
+      "published_at": "2026-12-15T05:09:41Z",
       "region": "Australia",
       "topic": "Housing & residential"
     },
@@ -364,30 +396,6 @@
       "published_at": "2026-12-14T05:00:58Z",
       "region": "Australia",
       "topic": "Development"
-    },
-    {
-      "title": "Property Council calls for urgent reform as members face soaring CSLR levies",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOHd6elRfcDhvSzVxSzNPZ0xqZEtSMExfVEtaS1YxYTJBajNndEFpZlhqLVJLNDVuZG1sZ2ZFWUlvUzNiOFM4bExuc0tYcjRPUUVEb0ZEYThxNU9vOENab3c5a3VEVlNGZ3RwdjRYU1ZEbjRKRUV1T2pydzluSlZwelBaYnphRzhGc3k1Z2l5UWZ1ZTdrOEdUSWY1RHRscUVJ?oc=5",
-      "published_at": "2026-12-14T05:00:58Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "Ho Bee Land Acquires Two Australian Residential Development Sites",
-      "source": "TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTlmbDlNRWp3clV2d0N0M2JLTHBndmZwVWYxcEY0bTZERjZndXpPUDVQTXl4aVRNeERoaks3N1ljTjBFV1NJazZFVmhsbmRvbnVZeVR1WHdnX0JBVno5c1NFUW14cmdGdE5rdG0zVHJ6NVp2XzdFTXp4Ni1SMlpmZGwtVG1OM0t1djJja2k4bGRaREhqTHR0RzljMHpRTlBGSHFhOFdoM1Mxdm1Ja19JTWV1QzFrQTFf?oc=5",
-      "published_at": "2026-12-14T03:10:54Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Queensland leads the charge as states find new ways to build more homes",
-      "source": "Elite Agent",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnNFcTJUb0tib3VOSXdKSWFpSWROaEMxM3NrRGZfM2ZyS1J5MWdoa0sxUHFBVXR5ZTBncEFGNmdPaHpRZmladjJ6MHl6OHUyWURHVm5yN0ZEZkpBbDM5THVMUVYtaXdwYWVaZXFkSlMwUWR5OXV6NDZ2bXNTc0k2RktsRWZ1RXFJZ3laT1FFbGowbzFJbjg1RlNYdw?oc=5",
-      "published_at": "2026-12-14T02:26:44Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
     },
     {
       "title": "Yass Council’s anti-development stance under fire as it pursues massive rates rise",
@@ -508,14 +516,6 @@
       "published_at": "2026-12-06T18:59:00Z",
       "region": "Canberra",
       "topic": "Land & precincts"
-    },
-    {
-      "title": "'We have a great opportunity': former ACT planning minister to chair NCA",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9403860/ex-act-govt-minister-simon-corbell-to-chair-national-capital-authority/?src=rss",
-      "published_at": "2026-12-06T18:30:00Z",
-      "region": "Canberra",
-      "topic": "Planning & zoning"
     }
   ]
 }
