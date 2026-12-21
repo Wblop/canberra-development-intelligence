@@ -1,10 +1,34 @@
 {
-  "updated_at": "2026-12-21T05:46:33Z",
+  "updated_at": "2026-12-21T21:06:15Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
-  "feeds_ok": 7,
+  "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "United Overseas Australia (ASX:UOS) Expands Its Vietnam Development Footprint",
+      "source": "Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGs4dUZ0dkx6TjJKcXZlOFpIRWsxOTRvcWRSRndJdG5Ma3h6Njd4QzRiTUY4R2tBX1hVaEZHZFJ5X0h0SVdTYUhybHIyLVdSZDRsWEtkWE1ZRlQtUUpzV1haSDBJbWJodXpKQnhNeEdxLXEyZzJyQ2Z6UHBJZU5hMVN3VTFQWEtULWIzVUZHVzFSWllrNjdEbFExOUltYXJyTXU1S3R1ME5qbW9mTmZpZ1Rtdzk?oc=5",
+      "published_at": "2026-12-21T12:48:00Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
+      "title": "ACT GOVERNMENT PREQUALIFICATION SCHEME FOR CONSTRUCTION INDUSTRY CONTRACTORS APPLICATION",
+      "source": "ACT Government",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2tzTXlQNGs4WWtnbTUzU1NNVGRuczBOVVNoZkNuY1dLOGhDOFJJOThnRThHQ01VcmxfcTJHV2VRM3pKUi1SSTBPUFV0ZmREOGZtMjhqdk9GYXF2aklYYnNldUVJcXZqVXlZZ3R1ZTc0aFh3UWNiejl3eGZ5RTlzdlJ2aXJEOG80MHRWZm9wYmFUMUd4LURKSm56RWdLQTY3bW9FUkUySTBlbVAwekQ3MG5OcXIwRHM5dHRF?oc=5",
+      "published_at": "2026-12-21T09:44:00Z",
+      "region": "Canberra",
+      "topic": "Development"
+    },
+    {
+      "title": "NSW Govt finalises rezoning for new Werrington Precinct",
+      "source": "Inside State Government",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYmxDa1ozUTZCaUtwWHIzR0NZczRHNzM5eEMwUTJ5SldjZDN4RWJma3JDeTMyZEduU001WFJESWdPZzJBRXJ2T2l6Z0VVVFlCQ1B4MUhUaEQ4ZlNpelh5aGpiU3VYNjFaZUhOeWtBVFNoY2lwTlA2eHF1U3JlREtpYlh0cFNaYzVPQnZUYzhveVUySnp1ckVfZjFzZnlaZw?oc=5",
+      "published_at": "2026-12-21T03:25:26Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
     {
       "title": "The $19bn Vietnamese Development Giant Quietly Circling Australia",
       "source": "The Urban Developer",
@@ -18,6 +42,14 @@
       "source": "Region Canberra",
       "url": "https://region.com.au/developer-shane-anderson-given-jail-term-over-bikie-threats-at-building-site/1026116/",
       "published_at": "2026-12-21T00:42:05Z",
+      "region": "Canberra",
+      "topic": "Development"
+    },
+    {
+      "title": "They ripped down the flag three times. Now Chi Chiz is painting it straight onto the Sydney Building",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9412124/canberras-only-gay-bar-chi-chiz-marks-its-first-anniversary/?src=rss",
+      "published_at": "2026-12-21T00:30:00Z",
       "region": "Canberra",
       "topic": "Development"
     },
@@ -390,22 +422,6 @@
       "topic": "Infrastructure"
     },
     {
-      "title": "‘Housing code savings risk going out the window’ under new tariffs",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZzNQWDhiODJzNFJNTllxTGpTZFdIcy03VnBJSURRTEh2OF9aQ3BwTFBwSGRfdzRQaWlkbENhcVFXV0UtTnpIRlVmdWE3dXU0eVA2MlFzdzBCNHBZMm9xcE1CbHVZM2p1VERZNUwySEV4WFlsNWl3UEhBckM4UWFKNmpmZjNBVzJFWU9tamYwVEZJb19wblFzdWdmcU1Da3I1TDlOMWVReERaSlBpMnhGVFE1Z0s?oc=5",
-      "published_at": "2026-12-15T00:27:37Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Bridging property development and lived experience of ageing",
-      "source": "theageingagenda.com.au",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzFfLTRvZEhSYkpGSzB6d2JDV0diRTZ6UldPdXFaZXY5M2tXNTlXX21BcFpxSUREWE5KLXdkMHNjQm1sc0hNS0daWE9xSGNxaUVHZEU3Wi11ODk0T1l6REstZjRBdHl3NlVWWF9WdUx2aTZUZ1dIeGtZT0R2QWhMdGxjazU0WDVldXI2MFdWc0RHNmc1MzFQUWJ2LTVvdUdnaF8w?oc=5",
-      "published_at": "2026-12-14T23:57:50Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
       "title": "National Security Office Precinct project unmissable, but we can't say much",
       "source": "Region Canberra",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEh6VFY0bXpheHpUTU5tRjlaUloyQWNlb1F4RzN0WUFqeUxXYlFpNmVZWmRPbmNjdXFzRmE3TmZsanVxWnlDX3lmclR6Y084NGhLTEUzODByQ195dndfUVpzbXJ0S3Q0RWJVNHdkTWRMNnU3SUJyazRkUWsxVEFLLUNyN1l6VXAyRTMwVFI2TmstQ1ZvMEhtb25GaWpTeE5jVWdSZy1aYw?oc=5",
@@ -462,20 +478,20 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "Industry warns ACT housing tax reform must go further",
+      "source": "Canberra CityNews",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2l2aVJ3ejREMWhiRjRsVk1JMms4aW9lb2tYYXRZWGlkM1hkc252RWpMaEc5V3M3NHBsWTcyY1JhTklPQXNMOEVJaXR1YjFPc19uSUk5bUYxSlFOWU9kaGYxZGlvVkx0Z0tEOGhSUEVSendQWVJZdmZzMnp6d0Q1blNiVjIwNlFxd19B?oc=5",
+      "published_at": "2026-12-11T08:00:00Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
       "title": "ACT Budget forecasts wobbly as downturn and slow property market to hit bottom line, warns Steel",
       "source": "Region Canberra",
       "url": "https://region.com.au/act-budget-forecasts-wobbly-as-downturn-and-slow-property-market-to-hit-bottom-line-warns-steel/1023257/",
       "published_at": "2026-12-11T02:35:28Z",
       "region": "Canberra",
       "topic": "Development"
-    },
-    {
-      "title": "Industry warns ACT housing tax reform must go further",
-      "source": "Canberra CityNews",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2l2aVJ3ejREMWhiRjRsVk1JMms4aW9lb2tYYXRZWGlkM1hkc252RWpMaEc5V3M3NHBsWTcyY1JhTklPQXNMOEVJaXR1YjFPc19uSUk5bUYxSlFOWU9kaGYxZGlvVkx0Z0tEOGhSUEVSendQWVJZdmZzMnp6d0Q1blNiVjIwNlFxd19B?oc=5",
-      "published_at": "2026-12-10T23:51:52Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
     },
     {
       "title": "Recommendation to cut Staffordshire Terrace from Hume precinct rejected",
@@ -498,22 +514,6 @@
       "source": "The Canberra Times",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV0d0VmwxeUVZczhxXzYzUlBxdGZiM25MRVE0WER2blpWdlZJZFFXUG9BZU9zZEx2UTgzVjlIcGs0dTRveWRFeG9iZjYwcmJGclZIejBDbGxUY2ZSeWlfdlRlak9DS29oX3BHc3pON3dPVGkwWW03X2ZxbFVZWXBISVFjX3I4ZXlLY0dJTXZRV2xBT1FHR2VVa0xjQWVyUzlxR1BOag?oc=5",
       "published_at": "2026-12-09T04:10:41Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "'Different but connected experiences': Stadium proposal would help complete events precinct from city to lake, report says",
-      "source": "Region Canberra",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSkF2NE5LZnVOOFh1MTRhVU9jWnJPcDBadTl6Z29EekhkV2pvTHVrczVJdER3NzRobDlsbGhjT1Q3R2k3Tnp4Nld5RUVNbGtHVUVCa3NpYXhRUGJTYXlYRUxXdVBYS1E3QmlGR2Y3SUxKdWNJQ0Rka0dKMG1NRkVHTjM0cVBfMHFjQWdXZzJ1X0FHbG9VOGE0eDdSSnEyS3BzNXh1QWZCd2xfSlM5ZzViTzJkNTdJUkdOY3ZqaWtuS3F5Y1NaM1Q4cThjYXF4UG1EWnEyTXpILXh4LUlQOHNtaU0yMA?oc=5",
-      "published_at": "2026-12-09T03:36:50Z",
-      "region": "Canberra",
-      "topic": "Land & precincts"
-    },
-    {
-      "title": "ACT Capital Region Housing Summit",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWDBrV2k4OTREcXRSTUdlb2V0RXp2SnFyNGthX0hMa2RHWTk2Y2lmQkRDU3FWRHVKOUNoZU1wZHNmMGFhdmt4bjVrdEs2U0wzRGlNaldVcDRJTzRlWG16V01oVlZCUGR3R0hrSzJobjg2anM5Tkp4V1R1YjZSZEtMUVNsVzFKTzN4bEVQLQ?oc=5",
-      "published_at": "2026-12-08T03:30:33Z",
       "region": "Canberra",
       "topic": "Housing & residential"
     }
