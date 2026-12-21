@@ -1,10 +1,58 @@
 {
-  "updated_at": "2026-12-20T17:21:34Z",
+  "updated_at": "2026-12-21T05:46:33Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
-  "feeds_ok": 8,
+  "feeds_ok": 7,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "The $19bn Vietnamese Development Giant Quietly Circling Australia",
+      "source": "The Urban Developer",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcGNpMldVb25fVzRUeC1pSUQ5bnRrM3ZFMlFrQWFWb0NDek5wcjBQSExKa2xjZ0Z5N19CcE5VelFKbWNnZHJKX3BzVGhwRDRiWUpCUDkxUUY2ckNGdnFLSXgtSWhJeUNibDA2WElJcWxVaFpoUGkzZFd3ZEF6R09ONjRSQ2Q5MTllS2dmalBpN18wNHhPUTRCSU5BSzFiTXpnUmRHOWhGUEV2T2o3SlFOVHFwbXJvWW5z?oc=5",
+      "published_at": "2026-12-21T01:39:21Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
+      "title": "Developer Shane Anderson given jail term over bikie threats at building site",
+      "source": "Region Canberra",
+      "url": "https://region.com.au/developer-shane-anderson-given-jail-term-over-bikie-threats-at-building-site/1026116/",
+      "published_at": "2026-12-21T00:42:05Z",
+      "region": "Canberra",
+      "topic": "Development"
+    },
+    {
+      "title": "Werrington Precinct approval unlocks new homes in Western Sydney",
+      "source": "NSW Government",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FIS2Vtc0VDS25SUENoRnFUVVRlNkdIYmZSbGVQZmFyS1NtcGxpU21ya1RSWHl6eTktemxCRHVzdTJxaktOay1mamFZc1hjQ3VCWGsyV3E4cTNOemJkcWNsNEJfSHNqcXk5cU9PR3ZNQ3BSc1pTb2YtQlpWQWJLZlJlNE5Cbks2NXE4ZFZmejlYQm5qM0QwaW5peTU1MjFNdF9DUWJxV1U?oc=5",
+      "published_at": "2026-12-20T22:23:35Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
+      "title": "Woods Bagot's landscape-led Mosman residential development wins planning approval",
+      "source": "Architecture & Design",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEYxUGJ6TGo0bWlkZmdxU050ZDhWeGxGZy1sRUNFbzhBRzdoYUJYODVfM1puQXRqZWJKZVBjWGpqUjc5Q3lwLV9heFgtWGVuTGt2Q1RBelk2b3VDMjRiUWZLY1FQWFgwcUZtZ1ZIVE1pNDdOb0R2ZHMyQlBaUVZqcDF5SHZ6cGxVWEh2QnJiSnFCX00yM2dMTktqWlhoM2U4Smtvd180RFlVcVU?oc=5",
+      "published_at": "2026-12-20T20:48:35Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
+      "title": "Child care and medical centres proposed next to Village townhouse project in Weston",
+      "source": "Region Canberra",
+      "url": "https://region.com.au/child-care-and-medical-centres-proposed-next-to-village-townhouse-project-in-weston/1023853/",
+      "published_at": "2026-12-20T18:45:21Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "'An opportunity for all of Canberra': ambitious project to deliver affordable lakefront housing",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9408616/yarramundi-village-proposal-4800-homes-on-canberras-lakefront/?src=rss",
+      "published_at": "2026-12-20T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
     {
       "title": "ACT GOVERNMENT PREQUALIFICATION SCHEME FOR CONSTRUCTION INDUSTRY CONSULTANTS APPLICATION",
       "source": "ACT Government",
@@ -44,6 +92,14 @@
       "published_at": "2026-12-18T02:46:24Z",
       "region": "Canberra",
       "topic": "Housing & residential"
+    },
+    {
+      "title": "Sydney Harbour Bridge precinct",
+      "source": "Transport for NSW",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oNlFYcTZjdVgtR0tXM1oyNlRnbkZlQVNkU3lIa3JWdjVKRUgyMmVWUy1TS2pZVmlWSUNGUHlSbldfQ09MYkk5TG5qYzFwaG1G?oc=5",
+      "published_at": "2026-12-18T00:47:33Z",
+      "region": "Australia",
+      "topic": "Infrastructure"
     },
     {
       "title": "Infrastructure Canberra to no longer stand alone in surprise shake-up",
@@ -232,7 +288,7 @@
     {
       "title": "Property Council advocacy secures major Pillar Two tax rethink",
       "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdjBKRTV6bG1zcmMwTHc2U1ZaTlQ2WjhIWjlLOXdKT3VxVWRDZFB3LU1tX2o3azJkcjEzSDdJZ3BmZV9yWEVIcmVuX25RdTJlWVJnYndHdlpqS3VpbGxlSGx2TVJrdlRxRVA4SEtaSVlNTW12LW1YcUlhNmp6VU5QUlEzTGtIUFZTYWNCSUF4V3I4cEg1a1ZfTUEwNHBOUEozMnZUbld4SE0tWThkNUk1NEJHRENsaXBOTnppbQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFZFYWJKSC1TM2FucDBmMTdOMmNlQmR5bGR1elB0Q3NXZHhlX2dhb2NVejB3VUpXbFg1OVVBd1ZINGhXT0c4LTVZalk2NzVoSmhGVTNSZ1h5Tk03TTlnWEtYN3k1R2poRzFYOUotVHZLNEd3NEVFWDUtZ053ZmRva040ajNlVnc3cng0b0YxSzg1UVdOWHB1S3NuZVdFOC1iUXhYdkt5S084dw?oc=5",
       "published_at": "2026-12-15T23:35:30Z",
       "region": "Australia",
       "topic": "Development"
@@ -350,14 +406,6 @@
       "topic": "Development"
     },
     {
-      "title": "MEDIA RELEASE Housing Summit tops property industry’s 100-day agenda for Premier Wilson",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWNISUt4OGVCTnFNV0R1VUJEU2JYWk9uQnRRQmhXMnpTb2JITkMtUldHYVVhb3FiWFZfNWpjZGpjckJlQW5nZ05OV0J5MzFWSUNPclZkeDBudVZBb2hZN3ZyYVFfbDh3M1pGMWNYVXpZRkUwbnNrMkdkWWF0bE1URHY4eTI5RzlFRzdzRjNjUmpQYU0wVERxSEZ0Q1U4UG9DcTFXaERlMU1YTEFsMXp0LUlQVG1WdUdQVmY2eWNMZw?oc=5",
-      "published_at": "2026-12-14T23:12:20Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
-    },
-    {
       "title": "National Security Office Precinct project unmissable, but we can't say much",
       "source": "Region Canberra",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEh6VFY0bXpheHpUTU5tRjlaUloyQWNlb1F4RzN0WUFqeUxXYlFpNmVZWmRPbmNjdXFzRmE3TmZsanVxWnlDX3lmclR6Y084NGhLTEUzODByQ195dndfUVpzbXJ0S3Q0RWJVNHdkTWRMNnU3SUJyazRkUWsxVEFLLUNyN1l6VXAyRTMwVFI2TmstQ1ZvMEhtb25GaWpTeE5jVWdSZy1aYw?oc=5",
@@ -374,36 +422,12 @@
       "topic": "Infrastructure"
     },
     {
-      "title": "Experts reveal how states could still meet Australia’s home building target",
-      "source": "Real Estate",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWmNfSjBlUDBKUFRrRVMzVzdKdjFubXZIcTR3dHFlVEE4UjV3WGtSdVhqNkM3dDJDeTZIZFYwM3hnN0M0cXNoaUpRWGRzYkFFdktEQ0dMcGg1YmJuSDV1aWJKc2hJa3BwcFJuWFFfWnotWDNvNkpCeUhJaGlRQzF6aGVsWVlLV0dlZXNVcXdxdktjUmJacHZ1VWpwN2Npc3RQVWRxT1ZzaDhMYnhROVNZ?oc=5",
-      "published_at": "2026-12-14T18:53:15Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
       "title": "The ACT's biggest home price drops for 2026. Is your suburb in the top 10?",
       "source": "The Canberra Times",
       "url": "https://www.canberratimes.com.au/story/9408887/canberra-property-downturn-oconnor-home-values-fall-14/?src=rss",
       "published_at": "2026-12-14T18:30:00Z",
       "region": "Canberra",
       "topic": "Land & precincts"
-    },
-    {
-      "title": "Units of Singapore property developer Ho Bee Land buy 2 Australia sites for US$43.2 million",
-      "source": "The Business Times",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd0dWNG9XWHUyOUNSUzl3eDEyaEI5T09SM2JJaG96Rm15Xy1SeGZiZ2RDSVlSOTJXWmxpQ1JGaTNPN0VMMXNYTHdNYTF5WnhqZXVBMjl1cTJSNElBWUhpcGNHejBCZ2pYbk1nY2FEbUVlMzBOVG5TN1o0Z1QtLVJ1N285bWlOYnJhLTZQVGl5a2FLYkJ3Yld4eVJHalNsV3ZMWHA0Q1g2alVnRWhsYXRWX05mU1Z0UUZwN2NvdmFXR2V0RVhsekFoT3lHV1YyTXM?oc=5",
-      "published_at": "2026-12-14T10:55:00Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
-    },
-    {
-      "title": "Property Council advocacy delivers progress on tax reforms but overall message still grim for the industry",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2QwTlZ0bjdVeWdSWmUza092SmlUejJOVmp3bXBmLU9LWUJLaS1oeUJZRUJzdmh6VmtlSWdXMVBxUWFLN1VhY0lfZGRRYzdqU3hXRVFjSjJDbHJwTFkyR2Z5ZXhxOUpBUUJxX3Q4VkVieU83TmR2UG1keWl0Tm5zUENsak5qSkxjWEJWTVppMkItb2F4?oc=5",
-      "published_at": "2026-12-14T05:00:58Z",
-      "region": "Australia",
-      "topic": "Development"
     },
     {
       "title": "Yass Council’s anti-development stance under fire as it pursues massive rates rise",
@@ -492,30 +516,6 @@
       "published_at": "2026-12-08T03:30:33Z",
       "region": "Canberra",
       "topic": "Housing & residential"
-    },
-    {
-      "title": "Housing bid in lease change application for Kingston icon",
-      "source": "Region Canberra",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkFZdkJ0WTJUS2N2WTVkTjVUb2VRUHgxalU2UFpoODhwM3NRZEpudUpVU29IZEwzQlpYY3cyVWY5X3hMaGFiaDRuTFpuOVY1ZFdvVGpLdGhWM2lYUmQ3MXJpb1NPYVF1YXM2SFUxUHdQVUxxVEtJUHZxZ3dqbGEzSktPdi15RXotQjkzTWpfMnF1Zw?oc=5",
-      "published_at": "2026-12-07T23:15:01Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Payments for urgent apartment repairs, contractors blocked after major strata company folds",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9404595/canberra-strata-collapse-affects-more-than-30-complexes/?src=rss",
-      "published_at": "2026-12-07T18:30:00Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Buses to replace light rail services Saturday 19 to Tuesday 22 December 2026",
-      "source": "Transport Canberra",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUTJvR19oLWExcmk4dmpUXzVxRXUtcHhqV1I0N19UUGIxRFlBLWZ4QnBnUUNvUUdLS0RhWlRDYWNFR240ZW13YWxaMnI5cnNXbkExVFdhOFphY1Ffa2xHSmVQTkZsT3RRVE5iS0VkZVBvSW9pUmw1Q1FXMDZpZTVxNjNEaFNrdmgxUnprT2hVWjNUMEZMQVgzMm1OM0RKTG5sbWxoV1FZNlVJb3BUSVdFWkVlanB2YV9TQktEZXI5RWZuMF9vbk5hNTR5VzlEUQ?oc=5",
-      "published_at": "2026-12-07T08:52:29Z",
-      "region": "Canberra",
-      "topic": "Infrastructure"
     }
   ]
 }
