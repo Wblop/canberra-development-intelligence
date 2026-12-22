@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-21T21:06:15Z",
+  "updated_at": "2026-12-22T06:47:37Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "Families turn to multigenerational living as housing supply crisis deepens",
+      "source": "The Canberra Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeFhGWmZ5X2xBcTBjTHk0ZFdQYVQtMVdrbDJmSVVCcVZqMVlmTVhqRUtaWkc1aVFyTHRnSjRtX09VOEJZdk4tMm5CcGZQNlVxbEhqN0x6bVBTX3ZzVHNsWGFaeEtlN2lDMndZanJSaHhFX19Qck9LV0dheDZjTllmSGtmeXFtOVl4RHA3YWxTcmVOMkhoWnJIZ1lOM1U0VWpldjZpVlRKV0FRcXZy?oc=5",
+      "published_at": "2026-12-22T01:15:43Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "WA’s Ageing Population Fuels New Wave of Seniors Housing Development",
+      "source": "The Urban Developer",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEJSbmp4MV9UZHNLMGNXRlA0dG1lM01qaEdnbWZJdndBXzJfMVl4VE04ai1FRGotYzRhSFZhQWk4aVBYX0ZoUE1VMVZYdnl2b01zdDNVdTV4ZkNicVQ1Ym1QTzdiU1FEWUJ5MzRzLXhJWkxIbHF0SVlTdmtnY0c3d1R6cHJaTEFOd0c3akJmMTZzdXk2cVBlNWdlU3BBcFJmNHZEYlMxOEQzMDl5OVdRWWxlTFlubV8ySVVIenJPQWFFNm9TY2VLU2xXdw?oc=5",
+      "published_at": "2026-12-22T00:43:34Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
     {
       "title": "United Overseas Australia (ASX:UOS) Expands Its Vietnam Development Footprint",
       "source": "Kalkine",
@@ -114,14 +130,6 @@
       "source": "The Canberra Times",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkdjOUwwT0RfcjNncVpKMGJLZ3VrWHBRQUYzWVlRblVaZktkX0ZBSE5WcjdtOEgzY1ExWE9tQTR2Y25jZkQwdXBFLUV3MC1jdzVQa1hNSFIwdGpLMFZRc0lPYW8wYkMwNWRmZ3ZUOVlQYU5KYmZsOUp3UGNtVDlWRW1IblZVVE5BMk1yNVEwRkJldEhERm1lanF3MDZhNlhmdkE?oc=5",
       "published_at": "2026-12-19T01:30:31Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Families turn to multigenerational living as housing supply crisis deepens",
-      "source": "The Canberra Times",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeFhGWmZ5X2xBcTBjTHk0ZFdQYVQtMVdrbDJmSVVCcVZqMVlmTVhqRUtaWkc1aVFyTHRnSjRtX09VOEJZdk4tMm5CcGZQNlVxbEhqN0x6bVBTX3ZzVHNsWGFaeEtlN2lDMndZanJSaHhFX19Qck9LV0dheDZjTllmSGtmeXFtOVl4RHA3YWxTcmVOMkhoWnJIZ1lOM1U0VWpldjZpVlRKV0FRcXZy?oc=5",
-      "published_at": "2026-12-18T02:46:24Z",
       "region": "Canberra",
       "topic": "Housing & residential"
     },
@@ -384,7 +392,7 @@
     {
       "title": "Housing cost savings risk going out the window under proposed tariffs",
       "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUU5tOEhjdGd4OUVJTVRzc3V5TFo4dGlNSDFYeDBWTTFCSTdaeWhNaFFKMGNTdmpEa0pYMmNDMy1NYnNuSEFHaWFxWmtvbDNKdlItelJ0SWR2cl9TdGRJeGJibHZiQ0N2ck41M1FQNll6REJtekdGUkZiXy1Gb0RaekxmX0FMUHgzWXVST1pyRzJ5Q053RTFCUWNXbGkzeUFvdV81aUpqT2xEUHZMbm5uc0lRNA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjZ0VnNrTUdRY09wdmNVRzdLQ1pieGI1eTVNWUZybUd5MHM2Nm9xVkhwNWxVMmVEbFh6QXpsaXdfYU1QOGExay1SUVRIa3AwVE1oNEVmMjI3SEc5clJ3NGM2OWtfNTE5QVZ6dkd5VUczN3ZrMXBaTHhQT18wSVY1MU9NckU3R0x5VV9QRkZZOF9tYmFBWlVta2NpSVhjelNGcVZGYTk4QnJuRk1zWklEbEpPN1l3bUppR0V1N0lDWTBHcm9YdUE?oc=5",
       "published_at": "2026-12-15T05:09:41Z",
       "region": "Australia",
       "topic": "Housing & residential"
@@ -404,14 +412,6 @@
       "published_at": "2026-12-15T02:38:31Z",
       "region": "Australia",
       "topic": "Housing & residential"
-    },
-    {
-      "title": "Antipodean secures approval for landmark Surrey Hills residential development",
-      "source": "Apartments.com.au",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaURqYVZ3azU0dXJodlNBZmJlMFZmdExHRm5zNTlvcWF4MTdQMGtjcFktRjNDTXFiSUIxV3lSTlUyX0FmeUhyVEpQNjNkeFFub1dOajA2YV9CWVBWUjUxdTlUdWFmZEc3cjYxa3YyM3YzYW4wUmlYNDZ5STg5c1lqYlB0UmJlMEtILW5qeldCSUx6R3NSZlBwZTZicXAtSl9WektkM2l0X2pyN1d1aTFjeW0ycHAyUjg?oc=5",
-      "published_at": "2026-12-15T01:44:41Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
     },
     {
       "title": "Light rail progress may mean an early ride to Commonwealth Park",
