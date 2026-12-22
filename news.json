@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-22T06:47:37Z",
+  "updated_at": "2026-12-22T19:23:02Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "TLC to start work on $200m Melbourne integrated healthcare precinct",
+      "source": "Green Street News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLXpQX0I1RjJVclhHYlE3NkptbHZ0YlR5MG5ncGVfbWl2elNsdWNtUkgzVWxWeHFLcmNlM3pIMEd2Y3gyVUxaY3NSSUR2amZDX2dwX3poUkQwcU9JTnFwU2J0OHhobEt0WlNUSzd1TThIMlNjYjdldjBpY1l2UUNVUkxkVEY2RFFQS1REbTA4SUk3aXhQVTZvVmZESXVqTk9MVFhjaFVR?oc=5",
+      "published_at": "2026-12-22T12:04:20Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "Hospital bed crisis demands housing rethink: Retirement Living Council",
+      "source": "Property Council Australia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDNGdlpYY092ZUlHTklxTXVvWldXNk5qMm00MDh2Y3lKd2stQ3VTTVdOcEVYQVh0SF90R0ZJQVV5ajNCNUhuYlJIeGtmYkdIOHhRUDhKNFRubkQwaFlCdWRBR09ZeVlCWHd6VW5laTFFQjZmNklYVTBnWHJDcFJQaGxtNjJjdjhiOWhrdkg1YTU4SVRMd000RUpQeVY2bkVycXdzY3QwTXFHZVkxTXFjVW90S08zY3NVdUEw?oc=5",
+      "published_at": "2026-12-22T06:40:52Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
     {
       "title": "Families turn to multigenerational living as housing supply crisis deepens",
       "source": "The Canberra Times",
@@ -124,6 +140,14 @@
       "published_at": "2026-12-19T18:30:00Z",
       "region": "Canberra",
       "topic": "Land & precincts"
+    },
+    {
+      "title": "Everything you need to know about the state of Australia’s property markets in 20 charts – December 2026",
+      "source": "Property Update",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkN6RFJtQ3VLaUtjSklFc1pnS2E3X29hUmtROEtwdWtyV0xRSUJENmdkR0hpdmtPb0lRY1k5WXQxMXJYWHBFdElYOGJXdTJQcUhZT05ZcE1DR0tnYWtzN1poVVJvNmVwSkRxMTRBNTRDSTRNWHRJdmJMWUt2M3BkX1NneFdHZEcwRGh2a3JJeklwWURXUVpJU0QyTnllUVlzZmc2c05lenJseGlGOUhzcW5xNkNpQQ?oc=5",
+      "published_at": "2026-12-19T08:00:00Z",
+      "region": "Australia",
+      "topic": "Development"
     },
     {
       "title": "Red tape strangling efforts to tackle housing crisis",
@@ -386,30 +410,6 @@
       "source": "Property Council Australia",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbUE3Y3VYbzN3VkpUbXQyUDA5QW5hZ3IteTBwRGlLYV9YQUZKZkJRQ281THdUOG4yRVdzQ3ZOX3RjbVFQWkhuMEt1NHZsU0FOUlU2SWVxeTQ1bmwtOFo2LWU1Wl80WTFvUmpZTnExaWpRSHB6djBEZUVDMmpiODktRzF0TG5CMnZEVFJ0Y3RCN0R1UnVtZmZyMnJPcy0zQVRHTGx2VW55MWxWSElwT1lnSUJSbjR3eGJNTkdtdFhvbnFpbTQ2NWRB?oc=5",
       "published_at": "2026-12-15T05:28:06Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Housing cost savings risk going out the window under proposed tariffs",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjZ0VnNrTUdRY09wdmNVRzdLQ1pieGI1eTVNWUZybUd5MHM2Nm9xVkhwNWxVMmVEbFh6QXpsaXdfYU1QOGExay1SUVRIa3AwVE1oNEVmMjI3SEc5clJ3NGM2OWtfNTE5QVZ6dkd5VUczN3ZrMXBaTHhQT18wSVY1MU9NckU3R0x5VV9QRkZZOF9tYmFBWlVta2NpSVhjelNGcVZGYTk4QnJuRk1zWklEbEpPN1l3bUppR0V1N0lDWTBHcm9YdUE?oc=5",
-      "published_at": "2026-12-15T05:09:41Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Vietnamese buyer picks up Melbourne serviced apartment complex",
-      "source": "realestatesource",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORDJnaGtEVkNGLTl5NC1Rc3lBS3c1T0NjMmhfNEk2TEZWbGZTU01rNFZhZ3k0dTlac1FndzhhRmFnaWdRR05uZGp2N2FnVjc5akYyX0pnZUdBZklqcEt3SUNHTWN5Y0pkNmVHNDQwVXB1MENWZEZmcDU0MFhnMHN6UnhzWUJfTk9FQ3R5bE90NHctRnpYaUZCWDItSFNkb3lC?oc=5",
-      "published_at": "2026-12-15T03:15:17Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Ho Bee Land purchases two Australia residential sites for A$66.5 mil, can yield 529 lots",
-      "source": "EdgeProp Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWm03MXcxaTN6T090eXl3cFhvZ01ibWlBUllIXzlaYjNOd1RLTzltV1B5Zzk0QVRZdEE1cGtLSTdsZFRfbFZyc0hWOVhOZGVNYk44UE9iSUtnSzFOeldHVE5OR0xhRjM2NHRfUU9KRG01ckh5LUtZUVB1MzVkaVRhdzMyTUN0NDhxMy1RTl9za0JpRHpwN1Zzd1lRRXJNRFY3dk95d2Z5TmZ2TmJfRk1IcVA1Tl9FR1p5eU9z?oc=5",
-      "published_at": "2026-12-15T02:38:31Z",
       "region": "Australia",
       "topic": "Housing & residential"
     },
