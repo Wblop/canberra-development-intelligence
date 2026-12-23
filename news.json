@@ -1,10 +1,50 @@
 {
-  "updated_at": "2026-12-22T19:23:02Z",
+  "updated_at": "2026-12-23T06:06:51Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "Why judge more than halved developer Shane Anderson’s jail term",
+      "source": "Region Canberra",
+      "url": "https://region.com.au/why-judge-more-than-halved-developer-shane-andersons-jail-term/1026637/",
+      "published_at": "2026-12-23T00:30:26Z",
+      "region": "Canberra",
+      "topic": "Development"
+    },
+    {
+      "title": "2026: Delivering more homes, more choice and a more affordable Canberra",
+      "source": "Chief Minister, Treasury and Economic Development Directorate",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNUJEYXhKNFAxSWZ0emRQX0g2S1k2bzBCeVI2b2R5Y0htMFdFU3ZGTFZzaDI3Rnp1WHBoc0plQ0F4MTZFbmdvN3BpbjI3cUtLV0tWeVhjT3JtdXJQeklHTG5BX0dxbjBqOFZ0dnJuZWM3YzVtRC1OTHRQMzhFUFFNb2M1SjNqeVV2S09pWEV6Z1lVZEtvdnVMR2dXT1ZOY0wtVjVaVWh3Q1oxTzhDR3ItSHQ5c241Nnp3cWpabXJmdDR0QVIxeDduWU1oQTlQZHpBYWZGaGdJb3F5TzBIQVJiOXk4d3JFUDZuUDFjRmxPVUppblZLbGc?oc=5",
+      "published_at": "2026-12-22T23:13:28Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "This three-year-old Adelaide business has helped fund more than 100 new homes, with 34 more in the pipeline",
+      "source": "Glam Adelaide",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2VjV3duT0FaRWkxQnliOW9LXzJXak1OUmotNmdPZHFFQUpTWkFjc2lJclhsODhQNWxhT2hzMzRKUVVHaEVBb2N3WW9TZlFQdzN2R3NtS2ZzMmNJM2JoV0pyaXVXeVFhRDFMejdLc0Nrb0p0RW92QjdVSnpucVVLYnVNdElPX0QxVHpPcnhiNWljcjVpNVl2UnFJRXV3N29SXzA0aGdUZw?oc=5",
+      "published_at": "2026-12-22T22:20:58Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Canberra Homes Can Sit Closer to the Fence From 1 January. How Much Bigger Can They Get?",
+      "source": "The Good Builder",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVUd1YTk1THZNQk1mN20xN2thVWVxUDk2SEZnTXNQdE1kN2JieXZhbElDWjhBSWVvSlVjakRPU3pDSXZiUkxzZWdMZ0U5UG5vSnV4Tld1dzhHZE11MEQxRXh2QTFHT3loWDlYNWVkWHFMVm53ZFBucXJpYm95N3BkdFFVeVE1Z2txWVJKeUxneWxjRFFFTmtVejNzUU5tYW5qM3E3dEd6LU1PbUZUcUwwbVFPUzJLQXU1?oc=5",
+      "published_at": "2026-12-22T21:04:53Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "TIME TO HEAD WEST –BANKSTOWN & CAMPSIE HOME TO SPECIAL ENTERTAINMENT PRECINCT TRIALS",
+      "source": "Sydney Times",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVl0a1U1d0FEbXUwSUNWZG53SmtkeV9WMXZtTHRoRnBEbWRtQjZEMkRIOEVZbkxnMXg2X1dNclBJT2hPV0VFb2lNR1BuX3lTeTM1cFFYbGJFQ2w5d2ZPSXhYNG9oVHVfaHNkRWFIN3RGUUtUNV9MamluS0xQdHhZV2xvdHB0bVFQbTd6N3lkaXpweG83M2N4ZzdjWGdsLUM2bmJIZFA0cXg1S21sN1NkUmhlQ29oNkFERVRxd042Vll4NERQZkNrSGhGaFA?oc=5",
+      "published_at": "2026-12-22T14:39:34Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
     {
       "title": "TLC to start work on $200m Melbourne integrated healthcare precinct",
       "source": "Green Street News",
@@ -18,6 +58,14 @@
       "source": "Property Council Australia",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDNGdlpYY092ZUlHTklxTXVvWldXNk5qMm00MDh2Y3lKd2stQ3VTTVdOcEVYQVh0SF90R0ZJQVV5ajNCNUhuYlJIeGtmYkdIOHhRUDhKNFRubkQwaFlCdWRBR09ZeVlCWHd6VW5laTFFQjZmNklYVTBnWHJDcFJQaGxtNjJjdjhiOWhrdkg1YTU4SVRMd000RUpQeVY2bkVycXdzY3QwTXFHZVkxTXFjVW90S08zY3NVdUEw?oc=5",
       "published_at": "2026-12-22T06:40:52Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Battle to protect bushland from bulldozers amid housing crisis",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQk1VZllmVVZ4MjhWZ0pFME8yWENEVDQwTV93aXhiSmhlOHdJSmxYc3BFRzhqRGZDU2xzV2hBNHJua1NQajZRVklLbDRLdkVNZ3FzLVg3RlV1LUN2SVFWM1pTT1UyMGF4S1Z3ZDY2TDA5RWR3TVdsYU5sRHMwbWh1WFAxWHd3d2ZXMzIyZ0Y5RHA2VVZFNVZZTzFydXI1bEU3d2haLUtB?oc=5",
+      "published_at": "2026-12-22T03:12:22Z",
       "region": "Australia",
       "topic": "Housing & residential"
     },
@@ -390,30 +438,6 @@
       "topic": "Development"
     },
     {
-      "title": "Housing All Australians joins as Charity Partner for Women in Property Signature Lunch",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT2pOa2c1cXBXVUNLejhQUERHWWNJVF85VTB5N1BsV3RnZHQ5Wk1kUm9wVm5ObVJxYk9pQXRuYjEzYmwydnRTdHVzYkhkSzU3dHJud0hjRDNBZGZxcTZUUlFJS18zZ3RUaDg2bFVwV2tUTnlJd1p0WFI1VGFhUTRFQzl0UndzbU1xUGJjTjlhZ3ZEZzgyMk9NTU5pLUNEMGl6TTAtSmVPUDdSWDY0R3BKVTQ3T1Vzd2RFVmdYeU8yM0pfUQ?oc=5",
-      "published_at": "2026-12-15T08:14:00Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Melbourne Property Market Outlook 2025",
-      "source": "Property Update",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QdHg0V21ZUXB4Z2UwUnV0WF9LMVd3d05MbVhuZTA3MmNFVFFGTTZPNGdkdVNrQTE4bjRSSmdBMjVWLW5pVVAwaXpFLWpMNzlteGtia2ZRRWNUdUFUOGJ6UlhDajNmVm16YXlrcw?oc=5",
-      "published_at": "2026-12-15T08:00:00Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "Housing’s Christmas hangover comes early as Treasury slashes supply outlook",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbUE3Y3VYbzN3VkpUbXQyUDA5QW5hZ3IteTBwRGlLYV9YQUZKZkJRQ281THdUOG4yRVdzQ3ZOX3RjbVFQWkhuMEt1NHZsU0FOUlU2SWVxeTQ1bmwtOFo2LWU1Wl80WTFvUmpZTnExaWpRSHB6djBEZUVDMmpiODktRzF0TG5CMnZEVFJ0Y3RCN0R1UnVtZmZyMnJPcy0zQVRHTGx2VW55MWxWSElwT1lnSUJSbjR3eGJNTkdtdFhvbnFpbTQ2NWRB?oc=5",
-      "published_at": "2026-12-15T05:28:06Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
       "title": "Light rail progress may mean an early ride to Commonwealth Park",
       "source": "Region Canberra",
       "url": "https://region.com.au/light-rail-progress-may-mean-an-early-ride-to-commonwealth-park/1023904/",
@@ -492,30 +516,6 @@
       "published_at": "2026-12-11T02:35:28Z",
       "region": "Canberra",
       "topic": "Development"
-    },
-    {
-      "title": "Recommendation to cut Staffordshire Terrace from Hume precinct rejected",
-      "source": "The Canberra Times",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORjNQRVA3MzcxeU9kYlJwTlM4ZWh4NFdVRVBjdnRMUkpqYTc0aWpFVFBQUlN5aTdUREgteFQxWTF6SG1mUjNsTTdUc1lueFZhSkFHWmpoQUVwMHc0dkFqSDEtSVhlQ2VjMThOZG8ydFI5b3VhZnZJbkc2cU54MFZ6X1M5WWM3X0hjQWlBejN2WGRJUVRVRW5KNXNEMTRYYmtfZVJmREY5QWs?oc=5",
-      "published_at": "2026-12-09T20:53:11Z",
-      "region": "Canberra",
-      "topic": "Land & precincts"
-    },
-    {
-      "title": "Planning progresses for the future of Telstra Tower",
-      "source": "Chief Minister, Treasury and Economic Development Directorate",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb19SU0IxQmM0MWlkcUxtaVpBWFJ4dVo0c3JPTTFmQkZFcUxsaHNlQThiUjlaTnZJY29aQzl2OEYxSl9fR2ZzR3hTVTdFNFVwMFpIMUl0SEdoUUVTbExFdGtGNERaVG5uTFQxd1E2RW1KeUZ5NFo4aWI2VGx1MzVnbkZRLUlYLVlpckJJckNzUUdVNm9STTNCNVR0Ui1yaThDM20yVllOLW5tNTE0eGdObDRoUDZSd3lqTzFSNXlaRTRZT2syQlhqNWg3UXhMZ3ZLNzlDRlpZaW1raGhS?oc=5",
-      "published_at": "2026-12-09T08:00:00Z",
-      "region": "Canberra",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "Fears power bills may soar under housing code overhaul",
-      "source": "The Canberra Times",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV0d0VmwxeUVZczhxXzYzUlBxdGZiM25MRVE0WER2blpWdlZJZFFXUG9BZU9zZEx2UTgzVjlIcGs0dTRveWRFeG9iZjYwcmJGclZIejBDbGxUY2ZSeWlfdlRlak9DS29oX3BHc3pON3dPVGkwWW03X2ZxbFVZWXBISVFjX3I4ZXlLY0dJTXZRV2xBT1FHR2VVa0xjQWVyUzlxR1BOag?oc=5",
-      "published_at": "2026-12-09T04:10:41Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
     }
   ]
 }
