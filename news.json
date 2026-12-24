@@ -1,15 +1,39 @@
 {
-  "updated_at": "2026-12-23T19:02:45Z",
+  "updated_at": "2026-12-24T06:13:03Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
     {
+      "title": "How persistence and short-term leasing delivered an above-median Dickson apartment sale",
+      "source": "Elite Agent",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVYm9oVEZjQzJEQVQ3SlZCSExBbUFaQnJVVDVoZkI2WTN1Y3VhNFJyamhRb3lRVGg5RWlnT0dxZGFkVUwtUjdvVE53WEFDdDBiWDVxUGxlempoNGxMVGpxX3Y5STBfZzFNWno0?oc=5",
+      "published_at": "2026-12-24T05:16:51Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Rezoning Timeframes in Australia: How Long It Takes",
+      "source": "The Good Builder",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUVFrQXlzMS1qVC1tYjl2cXdDUHNqQ3RpQ28zb21ncU1FcXNxTmgxTy1jUkNWTjVEbjhpR2xMZHhaTjZiYzJJcUM4R2hGYmxZY2dmcGxONmRPeG9uR0dUcWZjZ09xaHNPUWlHbWI3TG1Hckp4a0RwakgzX1JpbS1pc2ZkR1JjckpGbGRUeUlNUkFzSDBHTXlnbw?oc=5",
+      "published_at": "2026-12-24T00:10:04Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
       "title": "'It's an idiotic proposal': critics take aim at lakeside housing plan",
       "source": "The Canberra Times",
       "url": "https://www.canberratimes.com.au/story/9413585/canberras-4800-home-lakeside-plan-faces-grassland-concerns/?src=rss",
       "published_at": "2026-12-23T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "How to avoid the costly mistake apartment owners make with new defects",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9412837/building-defects-in-off-the-plan-homes-what-are-your-rights/?src=rss",
+      "published_at": "2026-12-23T16:00:00Z",
       "region": "Canberra",
       "topic": "Housing & residential"
     },
@@ -438,14 +462,6 @@
       "topic": "Housing & residential"
     },
     {
-      "title": "Inside the desperate final days of collapsed Sydney developer Bathla",
-      "source": "SMH.com.au",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnhncmZCNGxsMHNQcTlWcnFNMnpNNzVtWXFZS2hfc2QtSE4zT25DWFF0TU1WRzRxdUJ1SzJFaUE4YW10ZlppeU1hUVM0VUd3OUdGNU9WR21ZLXdqbUVOZVFuRFlad2dwMWxmdjRhdDhsVlFJQlM4TEU5a2VVMkx1REw5bmhEX3FZRDJBVngybnEtR0E2SE84T2l4LUdLU2RQUTZPU0hhYURvZWJTUU50b19NbFlTeUdXOWFJaHczbF9QSFU?oc=5",
-      "published_at": "2026-12-15T18:00:00Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
       "title": "Light rail progress may mean an early ride to Commonwealth Park",
       "source": "Region Canberra",
       "url": "https://region.com.au/light-rail-progress-may-mean-an-early-ride-to-commonwealth-park/1023904/",
@@ -498,22 +514,6 @@
       "source": "Region Canberra",
       "url": "https://region.com.au/act-earmarks-28-million-to-restore-vacant-public-housing-as-thousands-wait/1022254/",
       "published_at": "2026-12-13T00:30:12Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "'Deliver homes': plans to make it quicker and easier for developers in the ACT",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9407664/act-opens-lease-variation-charge-review-to-public-consultation/?src=rss",
-      "published_at": "2026-12-12T18:30:00Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Industry warns ACT housing tax reform must go further",
-      "source": "Canberra CityNews",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2l2aVJ3ejREMWhiRjRsVk1JMms4aW9lb2tYYXRZWGlkM1hkc252RWpMaEc5V3M3NHBsWTcyY1JhTklPQXNMOEVJaXR1YjFPc19uSUk5bUYxSlFOWU9kaGYxZGlvVkx0Z0tEOGhSUEVSendQWVJZdmZzMnp6d0Q1blNiVjIwNlFxd19B?oc=5",
-      "published_at": "2026-12-11T08:00:00Z",
       "region": "Canberra",
       "topic": "Housing & residential"
     }
