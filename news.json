@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:10:40Z",
+  "updated_at": "2026-12-25T18:45:26Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
@@ -28,6 +28,14 @@
       "published_at": "2026-12-24T10:09:00Z",
       "region": "Australia",
       "topic": "Housing & residential"
+    },
+    {
+      "title": "How Is United Overseas Australia (ASX:UOS) Expanding Its Southeast Asian Property Investment Footprint?",
+      "source": "Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdUo4UE1zSjhZNUhHVldvVkE1S3VBQW1YaTVkUTdWelVKeGxENEJVRFQ0TzJMZWg3akFfcWt1ZXEya19UbWUteV9GN0E0akZDMFRVMVBxRUdmc3BZX0JjX29yQTVtVUNqcXJ0bjE0NVZUdjJPcDNKbjd1aGZlZDc0N05aOUxWZ3IwVkhjTlg1Y0NZODFyV3U0dk1lTE5rTDA1S0lqTkg5N3p4MVpiNVRqTlZFaFpWMGtUemRyRDM5NzVrMERwNHJBajFTRDJjeTZXVWoyNWRn?oc=5",
+      "published_at": "2026-12-24T10:09:00Z",
+      "region": "Australia",
+      "topic": "Development"
     },
     {
       "title": "How persistence and short-term leasing delivered an above-median Dickson apartment sale",
@@ -452,14 +460,6 @@
       "published_at": "2026-12-16T09:22:00Z",
       "region": "Australia",
       "topic": "Housing & residential"
-    },
-    {
-      "title": "The $380 million surprise waiting in Melbourne’s arts precinct",
-      "source": "SMH.com.au",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMDkyTmVXajZlLUl6TUdvR3M1QkVxOGhFbThMb2F3LXdGeDcwSk9JOWs4RWZuNkZqUDloeWlmVnhQTkFuZ0pOYnllaTcwNU5ISkZoOExlZEd6UlRlMlF5aFd3WjhCSk9PRnUxSGFnOGw3cnA2bWJyc09VMUZFeU11aTZ0Rms3elVKU1Q1MF9JcWllTzRIZ0pWVW9rMXoxNFBZc01XMFUtaExCVXR1SURfT3dRaDE0WkM1WnhhanFtc1Q?oc=5",
-      "published_at": "2026-12-16T08:07:21Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
     },
     {
       "title": "Things to know before planning a reno",
