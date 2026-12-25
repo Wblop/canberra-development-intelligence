@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:48:43Z",
+  "updated_at": "2026-12-25T06:10:40Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
@@ -62,6 +62,14 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "This three-year-old Adelaide business has helped fund more than 100 new homes, with 34 more in the pipeline",
+      "source": "Glam Adelaide",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2VjV3duT0FaRWkxQnliOW9LXzJXak1OUmotNmdPZHFFQUpTWkFjc2lJclhsODhQNWxhT2hzMzRKUVVHaEVBb2N3WW9TZlFQdzN2R3NtS2ZzMmNJM2JoV0pyaXVXeVFhRDFMejdLc0Nrb0p0RW92QjdVSnpucVVLYnVNdElPX0QxVHpPcnhiNWljcjVpNVl2UnFJRXV3N29SXzA0aGdUZw?oc=5",
+      "published_at": "2026-12-23T08:00:00Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
       "title": "Why judge more than halved developer Shane Anderson’s jail term",
       "source": "Region Canberra",
       "url": "https://region.com.au/why-judge-more-than-halved-developer-shane-andersons-jail-term/1026637/",
@@ -75,14 +83,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNUJEYXhKNFAxSWZ0emRQX0g2S1k2bzBCeVI2b2R5Y0htMFdFU3ZGTFZzaDI3Rnp1WHBoc0plQ0F4MTZFbmdvN3BpbjI3cUtLV0tWeVhjT3JtdXJQeklHTG5BX0dxbjBqOFZ0dnJuZWM3YzVtRC1OTHRQMzhFUFFNb2M1SjNqeVV2S09pWEV6Z1lVZEtvdnVMR2dXT1ZOY0wtVjVaVWh3Q1oxTzhDR3ItSHQ5c241Nnp3cWpabXJmdDR0QVIxeDduWU1oQTlQZHpBYWZGaGdJb3F5TzBIQVJiOXk4d3JFUDZuUDFjRmxPVUppblZLbGc?oc=5",
       "published_at": "2026-12-22T23:13:28Z",
       "region": "Canberra",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "This three-year-old Adelaide business has helped fund more than 100 new homes, with 34 more in the pipeline",
-      "source": "Glam Adelaide",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2VjV3duT0FaRWkxQnliOW9LXzJXak1OUmotNmdPZHFFQUpTWkFjc2lJclhsODhQNWxhT2hzMzRKUVVHaEVBb2N3WW9TZlFQdzN2R3NtS2ZzMmNJM2JoV0pyaXVXeVFhRDFMejdLc0Nrb0p0RW92QjdVSnpucVVLYnVNdElPX0QxVHpPcnhiNWljcjVpNVl2UnFJRXV3N29SXzA0aGdUZw?oc=5",
-      "published_at": "2026-12-22T22:20:58Z",
-      "region": "Australia",
       "topic": "Housing & residential"
     },
     {
@@ -142,12 +142,36 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "Robin Khuda adds builder to development empire",
+      "source": "realestatesource",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd01sYVBFd3prcEQ5OHMtbUxuZGFNNXUyQWlraVJoWlJ5ZlR1YjUyMnBVd0ZXclNCYnNWNnJyemR6TVFYWnVQdHJaYkFsSzJPUmVudW9fS29BSEtaVVV5dndhTFQ4SEoxcHpTUXA1ajJhQzk3clhWNUtqV2tnZWU1MnhXVmtjTVhkbWk0?oc=5",
+      "published_at": "2026-12-22T01:00:48Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
       "title": "WA’s Ageing Population Fuels New Wave of Seniors Housing Development",
       "source": "The Urban Developer",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEJSbmp4MV9UZHNLMGNXRlA0dG1lM01qaEdnbWZJdndBXzJfMVl4VE04ai1FRGotYzRhSFZhQWk4aVBYX0ZoUE1VMVZYdnl2b01zdDNVdTV4ZkNicVQ1Ym1QTzdiU1FEWUJ5MzRzLXhJWkxIbHF0SVlTdmtnY0c3d1R6cHJaTEFOd0c3akJmMTZzdXk2cVBlNWdlU3BBcFJmNHZEYlMxOEQzMDl5OVdRWWxlTFlubV8ySVVIenJPQWFFNm9TY2VLU2xXdw?oc=5",
       "published_at": "2026-12-22T00:43:34Z",
       "region": "Australia",
       "topic": "Housing & residential"
+    },
+    {
+      "title": "Rezoning clears way for 1,500 homes",
+      "source": "Infrastructure Magazine",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05alRCMmpUR2dMQnRVenFaSmxueFlDcG1QRXBlYUtKb3ZtVll4Vk9YVEdTcFpIZ19EZVNmVFB6OVJMSE1TR1RaazFEN3NMeFNYalB2T1h3XzhTYnlCR2FyRFpoWGlvQ3JqNWRhNzVzc1RVemNFOFROLTd6eGR0Zw?oc=5",
+      "published_at": "2026-12-21T22:51:11Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
+      "title": "Woollahra Station Activation",
+      "source": "Transport for NSW",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNejlOS2p0TVphb1JFRWV3TW1iQUZQelRQb0ZObGJuZjYwVS1MQ01xVDlrRlVqQUdUTE8wWjVlZkV5ZHMxaGZkWFBxbFRqcjNWVGhSR3ZFOWpBOC1JQ0RBSHhkS1V5UnlYZVhfbzFTQjhkd0dXc0JMVzFGRGgyZnAteExsYk1YcWNsUlJoeXYtdTg?oc=5",
+      "published_at": "2026-12-21T22:22:04Z",
+      "region": "Australia",
+      "topic": "Infrastructure"
     },
     {
       "title": "United Overseas Australia (ASX:UOS) Expands Its Vietnam Development Footprint",
@@ -443,30 +467,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUpIbGlDNEFtTEVsNUhLZENMT2NNT0xtVEw3aGV4RF9iU3Nib1hEOUN0Zzc2aHl0QnJtY2NxSzZyVk5Ya1hVWVJtNWVueEpCYWt4MmRXTWhLa2hNQ0ZKSWtpWXNhal9ieXNWaEhiOUJoQzFVQ2tHMFowcGhmZG5acmg4TkxlNFM0NERQcFNURV9CTWFiT19GYjVlbVpDNFBx?oc=5",
       "published_at": "2026-12-16T08:00:00Z",
       "region": "Canberra",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "‘Dishonest and corrupt’: Labor hid $380m blowout on Melbourne’s $2.08bn arts precinct",
-      "source": "The Australian",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcm1NQXdQTk12Ml9ibWJMZzJWZ3A5U3hPUzJjUU0zd0U2cGdUbHJEQm4zWUp2RXFRRi05Q3M3Si1sbVIwYnRrbHZuRlRRc25JRkV6MDBFamExc1VyOWtTN19KdzJPZUVQUm5la3JuS3RPcTI3Umk5V2dKbWo1RnhSYTVRbGJKZUpVQ012ZG5iZ1ZidFozZ3MwcUtHZE5hbDk2a0VPc0dxYVB2cFZRSXg0M19NSU5tekhyOUZtZDBTaGpvT1JnNFlaVWpMbGk5R0ViVzdSMk5mYWE?oc=5",
-      "published_at": "2026-12-16T06:56:30Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
-    },
-    {
-      "title": "Wee Hur expands beyond its construction heritage",
-      "source": "The Edge Singapore",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaURHeUhBcHFVVmI1T01ob2prUy12SmZLd3c4c0E2LVlZdmdHRHM4bVY1X1dvQVh2cGJ6ZFZUdTlvd0dDUjFpN1lCSkJNZHJtSVVxbVoteC1kTmdxREYwRHRKT3N1OTdNOGJkTjVFWWFHMWVyZzZ6NkVieDVHMnVSVkk4ZW52bEpqOWpaSmo0S01uSUl4NzdBZTZZSzlGXzRfTWVZNlZUcFdENFFRYVQ0TV92UlFCQQ?oc=5",
-      "published_at": "2026-12-16T03:31:00Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
-      "title": "Bay County approves commercial rezoning for car storage facility",
-      "source": "NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ0lUQmNGUkUybm5fdTZMS2s2Q3JCb2poanRZSlJjRzZXTE94TXByME80QUlGdXdKcGV6WUxFcF93SXl3Q0RWV25sZk15REwtMWpjbU03QnVQNExvYU4zOFBsTkpxdTRDUU1HX2xOVkVPNS1iX2VVblE3THNMbThlTTVRd19pczRuTkdMUVZROVpBVmg0WXV3VWQwQlVBcTllNExxRnpFRWtCVkkyV0NYcFRIcHBBN2c2?oc=5",
-      "published_at": "2026-12-16T00:07:52Z",
-      "region": "Australia",
       "topic": "Planning & zoning"
     },
     {
