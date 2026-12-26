@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-25T18:45:26Z",
+  "updated_at": "2026-12-26T05:59:30Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "The rates sting in ACT Government’s missing middle housing push",
+      "source": "Region Canberra",
+      "url": "https://region.com.au/the-rates-sting-in-act-governments-missing-middle-housing-push/1024586/",
+      "published_at": "2026-12-25T22:30:39Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "7 facilities in 7 years: Sydney’s sports precinct takes shape",
+      "source": "Sydney Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONDlISU5uOFRDYzVnWS0xVmNxNzFSU0FGVnBtWFRLc29zeU5Oc2V6dE9KRk1QR0FzcnFDZVlvVEdsRmM4RUFPVVFGQ1psNVRGbk12djU5Y25lUVJTWG5JcU1NWjZPZXVvUDNKUElMeUpETVJncGZJUU1yUm9sX1dsQXZ6eFRCMGlGRm5XcElFLWlOOVhOZGNNOEJXeGYyZFE1aWltdnRDaDBjZE0?oc=5",
+      "published_at": "2026-12-24T23:59:54Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
     {
       "title": "People are upset about our Lake Burley Griffin development proposal. This is what I want them to know",
       "source": "The Canberra Times",
@@ -454,14 +470,6 @@
       "topic": "Development"
     },
     {
-      "title": "What Does Cedar Woods' Record FY26 Profit Mean for Its Residential Development Pipeline (ASX:CWP)?",
-      "source": "Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM3N5MmZYMTJBVDNfVGJwSURYSUxHcEdPZTJZbm5fODdlSktTVUdPSW82ekZhNy1pZ1BBMks5TmFROUp5dGdXM0szNUlidWlNaDg3b05ic0VSTnBuRDJBQ2h1d3JVOW9QR0pac0Q2eWZSdkptaGlFVXBSeHVndXJwWGZlalhQQjQ5VVAyb082Q2FyaWctTUNORElEZ3pxSkdYMi1QNGVFRl8yRGVJZmRkNmNoNWFSVnR2emt1M3VrUkNMV0xRZ3VSUXJRcXNsQQ?oc=5",
-      "published_at": "2026-12-16T09:22:00Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
       "title": "Things to know before planning a reno",
       "source": "ACT Government",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUpIbGlDNEFtTEVsNUhLZENMT2NNT0xtVEw3aGV4RF9iU3Nib1hEOUN0Zzc2aHl0QnJtY2NxSzZyVk5Ya1hVWVJtNWVueEpCYWt4MmRXTWhLa2hNQ0ZKSWtpWXNhal9ieXNWaEhiOUJoQzFVQ2tHMFowcGhmZG5acmg4TkxlNFM0NERQcFNURV9CTWFiT19GYjVlbVpDNFBx?oc=5",
@@ -508,14 +516,6 @@
       "published_at": "2026-12-13T22:00:52Z",
       "region": "Canberra",
       "topic": "Development"
-    },
-    {
-      "title": "ACT to spend $1 million developing housing pattern book, but no dwelling target set",
-      "source": "Region Canberra",
-      "url": "https://region.com.au/act-to-spend-1-million-developing-housing-pattern-book-but-no-dwelling-target-set/1022406/",
-      "published_at": "2026-12-13T18:30:07Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
     }
   ]
 }
