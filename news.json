@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:59:30Z",
+  "updated_at": "2026-12-26T17:42:07Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
@@ -94,6 +94,14 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "Development Approval Times by State: New Figures",
+      "source": "The Good Builder",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ21LdGM0VEhfaWVIbHpGb2VQNjdjejkwREJUT216QUlkekVIbktFeWZGM0tyeDVBX0ZBNm9jdHFteVM5S09MalRfV3hfeENmVGhEX2FqSzVCMjlyOG9QN0tteVpCUTB0Q1QzVVIxT1VvU1lMOHNWU3pYVnJycHlqS1NVWldXZDRqbUZkcVpvdWtUQXk0bVB5eQ?oc=5",
+      "published_at": "2026-12-23T00:44:38Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
       "title": "Why judge more than halved developer Shane Anderson’s jail term",
       "source": "Region Canberra",
       "url": "https://region.com.au/why-judge-more-than-halved-developer-shane-andersons-jail-term/1026637/",
@@ -178,6 +186,14 @@
       "source": "The Urban Developer",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNEJSbmp4MV9UZHNLMGNXRlA0dG1lM01qaEdnbWZJdndBXzJfMVl4VE04ai1FRGotYzRhSFZhQWk4aVBYX0ZoUE1VMVZYdnl2b01zdDNVdTV4ZkNicVQ1Ym1QTzdiU1FEWUJ5MzRzLXhJWkxIbHF0SVlTdmtnY0c3d1R6cHJaTEFOd0c3akJmMTZzdXk2cVBlNWdlU3BBcFJmNHZEYlMxOEQzMDl5OVdRWWxlTFlubV8ySVVIenJPQWFFNm9TY2VLU2xXdw?oc=5",
       "published_at": "2026-12-22T00:43:34Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Victoria Gas Ban for New Homes: What Happens 1 January",
+      "source": "The Good Builder",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX29sRXR5RERrbDFabUd5eXBvc1NHUnZla21Kd2lobW92bW9lS1VtV3Z4all0aDF6dWNFbk1pU1pQalhzTndqLVdyX3dXWERkME85dWdjTzNxOXA2WnVsUTQyUWpoZ25rLTFud1dHWTFqMjVHUlRJUFdDV2dVSzZ2ZHdmNkNFWGN4bnJWeTRPcHlOWngxcEtITnlZbTFEbkt6bGpuNA?oc=5",
+      "published_at": "2026-12-21T23:49:47Z",
       "region": "Australia",
       "topic": "Housing & residential"
     },
@@ -326,6 +342,14 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "Sydney Terminal Building Revitalisation project",
+      "source": "Transport for NSW",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOC1DZjJrMmNXeWZKUjJRb2t1YkMxN1hnbVJ4cGVPMTZlRlR6UF9xS3VhYWRua2tyUnA3QkhLcXowQzgtV0dUVGh5VXVNVkt3LVF5S0VtNTc1T1hsbGtPODIzQWpibEM3M1FreHRnQWNBWk9iWnJUZlNGY2JoOF84Y2s3SDlRNnhuaTBJNnp1RS1NWUlFMjdxWExKS0VENkR4bFNYaWZ0MXNCQQ?oc=5",
+      "published_at": "2026-12-18T03:03:23Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
       "title": "Sydney Harbour Bridge precinct",
       "source": "Transport for NSW",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oNlFYcTZjdVgtR0tXM1oyNlRnbkZlQVNkU3lIa3JWdjVKRUgyMmVWUy1TS2pZVmlWSUNGUHlSbldfQ09MYkk5TG5qYzFwaG1G?oc=5",
@@ -398,14 +422,6 @@
       "topic": "Housing & residential"
     },
     {
-      "title": "Precinct reform key to unlocking billions in housing, jobs and investment",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnZxYkJvRUxBVEQ0dkdNSDloZklTdlZaTlY5cm1rdU4teERtYW40d3MtWFJmMDBoZWhfdVJhaE1fZnQ3ZDVBU2FKVFZkMGdtZGRsRnk5X3RzTTZkclVOdmF3RlEwRk5aMk5IRHdUODZRZ0FBbHZqNUJ3WkFYeUxPbDA5N0NUTGpNQ3hsYlRGV2lQdGVscmVMQlVmRTZuMmliQnoxTzlMYVBROTlUR2NFekpNdGV5SDVZTUlONjNVUQ?oc=5",
-      "published_at": "2026-12-17T02:41:05Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
       "title": "Commonwealth Avenue closures and rail replacement buses in December and January",
       "source": "Chief Minister, Treasury and Economic Development Directorate",
       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQd2VreU5kb3loVmdaMGVGeFdYN1VGM09Za1lFZGduZnRqakJCbVNaVEd1cjgtbE5JODc0eFZLRXRCbVVaUTFvOHBpYlZpaTEyT2xMUFRVZnZKY1V1WGlQWjhKdEJlM3Y4YjFRWUFKc1Q4eERSZ0RicTQ4UVBHTG5JcHc4M29VWFRzcEJWNkFURjBMblBXdzZJTkNheFRyMEtDMW5pY1VISHZkamxDdDgtMHljQWtVWC1Ec1FGVkxnMnFOV1JTZ0Zwdy04c1RiY29KVVZVWFpBdEljMTM3M2ZMaDUzeFRMdzhLVEVZWEdmT3F0MFlNRzBvbmQ0WmpkZi1XUEZNVnY1dWNxbWFNVGFyZE9Sb3NPd29GSVhz?oc=5",
@@ -430,14 +446,6 @@
       "topic": "Development"
     },
     {
-      "title": "Hills Rezoning Plans Delayed Following Community Feedback",
-      "source": "The Hills Echo Community Newsmagazine",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiMlFETTNyVEJxTXpwM3p2LW9SdWJqZzZrVFc1cEZMRjNWdWh1eXNxSnZ4WHoxeWZkOU5reXpmN2dtWVZjUlM5Uw?oc=5",
-      "published_at": "2026-12-16T20:42:38Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
-    },
-    {
       "title": "Summer travel impacts for Light Rail Stage 2A",
       "source": "ACT Government",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1BySnlHeFV3T1VHdElqNXVBNWZTV3hiN215UldiRkJLaXVyNmRzYmh2LWlnZGdxMDJZd2IwQkRMZVRfZnV1elZiX1I0eGdtaWtVSmZiMWRNRHVRZlU5VUxmTDJUTEJyTXNpUGlPWTZhLXBQU3QzbDBuRWpYeG1DeEZBWmFfbUhBQi0yUWFScVhCT2JabzFZdE9NMDBIVXFZckJLV1FNQnZxa0k?oc=5",
@@ -459,14 +467,6 @@
       "url": "https://www.canberratimes.com.au/story/9409656/buying-property-with-super-smsf-rules-and-costs-explained/?src=rss",
       "published_at": "2026-12-16T18:30:00Z",
       "region": "Canberra",
-      "topic": "Development"
-    },
-    {
-      "title": "NSW Education Property Summit",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rVWFFN3luOUVtNGtkc0o0TWJWa2VPYktMcVFVZHpXYzhZMWk5N29XZkZtaGtmMGtreFhoTjNzdlQ2TFdJb3hrajRYZl9yY3pyN2Q1SG1CeVNWYUtIeUtYOEZ2S29YV1JEUnl6N29RckUxejd6U0ZqSm53?oc=5",
-      "published_at": "2026-12-16T09:38:09Z",
-      "region": "Australia",
       "topic": "Development"
     },
     {
