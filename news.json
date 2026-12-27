@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-26T17:42:07Z",
+  "updated_at": "2026-12-27T05:52:00Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "Climate Exposure, Future Net Zero Expectations Reshaping Australia’s Property Investment Landscape",
+      "source": "The Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbFRkQW9kNlJKa1ROTkJ2akNkVUQ1NHFLak1NQTFVTlBMXzY3X25sNzhWdTZxZXBQSGFWdEVBcVlFOU9pSDBIdTl1ZS1YQ05Xclpqel9VMDIzY3MyU0hRZHZXcDgtMElrbFpnRkVQeTJPSFFwbUZQZFU1Wl9tNDFvWVV1YXlOdmpFcjVubFo2bkJZOTUtS2J3VWdJUlNHQzNMTWlNWmV1X0wwWU9Qb2JSXzZNYkN4dU5NcnV6WjZRQ3F6ckY4dFkwZ0xMekJ5ZkFH?oc=5",
+      "published_at": "2026-12-27T02:19:37Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
     {
       "title": "The rates sting in ACT Government’s missing middle housing push",
       "source": "Region Canberra",
@@ -154,6 +162,14 @@
       "source": "Property Council Australia",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDNGdlpYY092ZUlHTklxTXVvWldXNk5qMm00MDh2Y3lKd2stQ3VTTVdOcEVYQVh0SF90R0ZJQVV5ajNCNUhuYlJIeGtmYkdIOHhRUDhKNFRubkQwaFlCdWRBR09ZeVlCWHd6VW5laTFFQjZmNklYVTBnWHJDcFJQaGxtNjJjdjhiOWhrdkg1YTU4SVRMd000RUpQeVY2bkVycXdzY3QwTXFHZVkxTXFjVW90S08zY3NVdUEw?oc=5",
       "published_at": "2026-12-22T06:40:52Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "VMCH launches new affordable housing development",
+      "source": "theageingagenda.com.au",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYkRrZ0pnUVJWZjgwSnhWa1AxVDBULWpMVnF6UFNrdVJiSmRBRFpjLTlsUVdmUXZ6aHl1S2ZNZGRTNWFXUDFlVnJlUGxCMGluWHBtaFA5bU1WUnFqWmxIa3B3blV6YUY0akxVSHpKa1lzcUdOZDlLQnl3ZVpBRDRvMlkxMzVBNGtqZTFrcHpuRXpfZy1rYkMwdjRTQnlEUl8wY3c?oc=5",
+      "published_at": "2026-12-22T04:27:02Z",
       "region": "Australia",
       "topic": "Housing & residential"
     },
@@ -390,18 +406,10 @@
       "topic": "Housing & residential"
     },
     {
-      "title": "Climate Exposure, Future Net Zero Expectations Reshaping Australia’s Property Investment Landscape",
-      "source": "The Times Australia",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbFRkQW9kNlJKa1ROTkJ2akNkVUQ1NHFLak1NQTFVTlBMXzY3X25sNzhWdTZxZXBQSGFWdEVBcVlFOU9pSDBIdTl1ZS1YQ05Xclpqel9VMDIzY3MyU0hRZHZXcDgtMElrbFpnRkVQeTJPSFFwbUZQZFU1Wl9tNDFvWVV1YXlOdmpFcjVubFo2bkJZOTUtS2J3VWdJUlNHQzNMTWlNWmV1X0wwWU9Qb2JSXzZNYkN4dU5NcnV6WjZRQ3F6ckY4dFkwZ0xMekJ5ZkFH?oc=5",
-      "published_at": "2026-12-17T07:08:35Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
-    },
-    {
       "title": "Payment delays leave homes in Labor’s $10b housing fund sitting empty",
       "source": "AFR",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQelYtX1g4NlVZU3A1b0FMY0dTcUcwVGNIam5Ua3IyRDlKZS1LQlFIcjZVU091ZUlmNkFVYVlNYzBoSHJfMm5kdTRQNS1XVlBnQXZxUy1sTGtDTm9BYVV1bktwbWNrY0IyMmQyWl9GcngxLVo2aVRSc0JIbXhDeHpSUlVDZW9tV2syTTFwaVhDV1hHZ19iYmFwZ3pVZ2x6U0JvMnZjYzZoVmVoTnBtVFZuMTBoTDlIRlhfWjY0a1poUG9Lc2duNHQycw?oc=5",
-      "published_at": "2026-12-17T06:44:00Z",
+      "published_at": "2026-12-17T08:00:00Z",
       "region": "Australia",
       "topic": "Housing & residential"
     },
@@ -412,14 +420,6 @@
       "published_at": "2026-12-17T06:09:00Z",
       "region": "Australia",
       "topic": "Land & precincts"
-    },
-    {
-      "title": "From Proximity to Productivity: Unlocking housing, investment and social infrastructure through precinct-based delivery in NSW",
-      "source": "Property Council Australia",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTUtqSFE1aWVtZ1hid0FfejFKVkVqNGN6cmJubVhpY3RCZThvZjdPZS00aHFjeUR4eEV2azIwNjlnVjA0aHgtNEJwdHVTblN4UF9OdFJHZVdyR1lMVjVtZFgxbWI3MDB0YndUdjcyWFpmUUU0d1paN3ZiSlVfNGZ1bW1Jbm9BanVOSGJ4aW9UcjVqdGN0TFNrcUkzaHZtTXE5aGNKa284dWgxVmRmZ2pTUVpqM296LXdOdzNIbjlPX0VaQ2hpSVNaNjJDOFJrRFo3RExzcTJwWU0tYUV0ZGRPZnlUbHZ2VUxOeW1ISDVsUVl3ZzItNmpUMnNQcm1tRXpx?oc=5",
-      "published_at": "2026-12-17T05:22:44Z",
-      "region": "Australia",
-      "topic": "Housing & residential"
     },
     {
       "title": "Commonwealth Avenue closures and rail replacement buses in December and January",
