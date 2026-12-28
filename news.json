@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:05:55Z",
+  "updated_at": "2026-12-28T06:45:20Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
@@ -374,20 +374,20 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "Sydney Harbour Bridge precinct",
+      "source": "Transport for NSW",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oNlFYcTZjdVgtR0tXM1oyNlRnbkZlQVNkU3lIa3JWdjVKRUgyMmVWUy1TS2pZVmlWSUNGUHlSbldfQ09MYkk5TG5qYzFwaG1G?oc=5",
+      "published_at": "2026-12-18T08:00:00Z",
+      "region": "Australia",
+      "topic": "Infrastructure"
+    },
+    {
       "title": "Sydney Terminal Building Revitalisation project",
       "source": "Transport for NSW",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOC1DZjJrMmNXeWZKUjJRb2t1YkMxN1hnbVJ4cGVPMTZlRlR6UF9xS3VhYWRua2tyUnA3QkhLcXowQzgtV0dUVGh5VXVNVkt3LVF5S0VtNTc1T1hsbGtPODIzQWpibEM3M1FreHRnQWNBWk9iWnJUZlNGY2JoOF84Y2s3SDlRNnhuaTBJNnp1RS1NWUlFMjdxWExKS0VENkR4bFNYaWZ0MXNCQQ?oc=5",
       "published_at": "2026-12-18T03:03:23Z",
       "region": "Australia",
       "topic": "Development"
-    },
-    {
-      "title": "Sydney Harbour Bridge precinct",
-      "source": "Transport for NSW",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oNlFYcTZjdVgtR0tXM1oyNlRnbkZlQVNkU3lIa3JWdjVKRUgyMmVWUy1TS2pZVmlWSUNGUHlSbldfQ09MYkk5TG5qYzFwaG1G?oc=5",
-      "published_at": "2026-12-18T00:47:33Z",
-      "region": "Australia",
-      "topic": "Infrastructure"
     },
     {
       "title": "Infrastructure Canberra to no longer stand alone in surprise shake-up",
@@ -422,6 +422,14 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "Summer travel impacts for Light Rail Stage 2A",
+      "source": "ACT Government",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1BySnlHeFV3T1VHdElqNXVBNWZTV3hiN215UldiRkJLaXVyNmRzYmh2LWlnZGdxMDJZd2IwQkRMZVRfZnV1elZiX1I0eGdtaWtVSmZiMWRNRHVRZlU5VUxmTDJUTEJyTXNpUGlPWTZhLXBQU3QzbDBuRWpYeG1DeEZBWmFfbUhBQi0yUWFScVhCT2JabzFZdE9NMDBIVXFZckJLV1FNQnZxa0k?oc=5",
+      "published_at": "2026-12-17T08:00:00Z",
+      "region": "Canberra",
+      "topic": "Infrastructure"
+    },
+    {
       "title": "Payment delays leave homes in Labor’s $10b housing fund sitting empty",
       "source": "AFR",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQelYtX1g4NlVZU3A1b0FMY0dTcUcwVGNIam5Ua3IyRDlKZS1LQlFIcjZVU091ZUlmNkFVYVlNYzBoSHJfMm5kdTRQNS1XVlBnQXZxUy1sTGtDTm9BYVV1bktwbWNrY0IyMmQyWl9GcngxLVo2aVRSc0JIbXhDeHpSUlVDZW9tV2syTTFwaVhDV1hHZ19iYmFwZ3pVZ2x6U0JvMnZjYzZoVmVoTnBtVFZuMTBoTDlIRlhfWjY0a1poUG9Lc2duNHQycw?oc=5",
@@ -452,14 +460,6 @@
       "published_at": "2026-12-17T00:35:52Z",
       "region": "Canberra",
       "topic": "Development"
-    },
-    {
-      "title": "Summer travel impacts for Light Rail Stage 2A",
-      "source": "ACT Government",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1BySnlHeFV3T1VHdElqNXVBNWZTV3hiN215UldiRkJLaXVyNmRzYmh2LWlnZGdxMDJZd2IwQkRMZVRfZnV1elZiX1I0eGdtaWtVSmZiMWRNRHVRZlU5VUxmTDJUTEJyTXNpUGlPWTZhLXBQU3QzbDBuRWpYeG1DeEZBWmFfbUhBQi0yUWFScVhCT2JabzFZdE9NMDBIVXFZckJLV1FNQnZxa0k?oc=5",
-      "published_at": "2026-12-16T20:03:28Z",
-      "region": "Canberra",
-      "topic": "Infrastructure"
     },
     {
       "title": "Lease Variation Charge changes to boost housing but Steel doubles down on need for tax",
