@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:33:01Z",
+  "updated_at": "2026-12-29T07:14:50Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
@@ -9,7 +9,7 @@
       "title": "Community presses Byron Council to fight Mitre 10 site rezoning",
       "source": "Echonetdaily",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEt5elppc2ItWWtyMWlfTjJGQ2JLQzEwRTBiNHpuV3B5N2NYUTlyYVNtRkYxa1NKT1lZUW45RXFyZks0NVB1ZlZ4X3BuS3E5Sm5DRkNic19BazNzMTlmN25iREpzLWJDbzJybWtvZVZvUVNyM2twYXFLcHVNREl6aXo0M1hNc2M4UURxbnBCYkJ2ODI5QTdMVENxU3E?oc=5",
-      "published_at": "2026-12-28T20:40:01Z",
+      "published_at": "2026-12-29T02:40:01Z",
       "region": "Australia",
       "topic": "Planning & zoning"
     },
@@ -25,7 +25,7 @@
       "title": "Climate Exposure, Future Net Zero Expectations Reshaping Australia’s Property Investment Landscape",
       "source": "The Times Australia",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbFRkQW9kNlJKa1ROTkJ2akNkVUQ1NHFLak1NQTFVTlBMXzY3X25sNzhWdTZxZXBQSGFWdEVBcVlFOU9pSDBIdTl1ZS1YQ05Xclpqel9VMDIzY3MyU0hRZHZXcDgtMElrbFpnRkVQeTJPSFFwbUZQZFU1Wl9tNDFvWVV1YXlOdmpFcjVubFo2bkJZOTUtS2J3VWdJUlNHQzNMTWlNWmV1X0wwWU9Qb2JSXzZNYkN4dU5NcnV6WjZRQ3F6ckY4dFkwZ0xMekJ5ZkFH?oc=5",
-      "published_at": "2026-12-27T02:19:37Z",
+      "published_at": "2026-12-28T13:26:20Z",
       "region": "Australia",
       "topic": "Land & precincts"
     },
@@ -196,6 +196,14 @@
       "published_at": "2026-12-22T06:40:52Z",
       "region": "Australia",
       "topic": "Housing & residential"
+    },
+    {
+      "title": "Bridging property development and lived experience of ageing",
+      "source": "theageingagenda.com.au",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXBNd1F1Mlc1LW9CMGg1aGFNUjh2X05fWDMxNGZ4czdTTXFYUVVJVEhJWGdFQkFuclRkRmctQnhZZkJ4X1JpQ0JhMGQwdm94S2lPNG12THBvZmJqNkQ2Zlc4UGdQcWxLUzFpMmVPcEh3aEtRUFZPZ0J2bEdIZS1ZbmYwY19sNkdrbG1ibGRXb1dzcXBmNjI5NzlkWEUtNi14dkNySg?oc=5",
+      "published_at": "2026-12-22T04:27:02Z",
+      "region": "Australia",
+      "topic": "Development"
     },
     {
       "title": "VMCH launches new affordable housing development",
@@ -404,14 +412,6 @@
       "published_at": "2026-12-18T08:00:00Z",
       "region": "Australia",
       "topic": "Infrastructure"
-    },
-    {
-      "title": "Sydney Terminal Building Revitalisation project",
-      "source": "Transport for NSW",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOC1DZjJrMmNXeWZKUjJRb2t1YkMxN1hnbVJ4cGVPMTZlRlR6UF9xS3VhYWRua2tyUnA3QkhLcXowQzgtV0dUVGh5VXVNVkt3LVF5S0VtNTc1T1hsbGtPODIzQWpibEM3M1FreHRnQWNBWk9iWnJUZlNGY2JoOF84Y2s3SDlRNnhuaTBJNnp1RS1NWUlFMjdxWExKS0VENkR4bFNYaWZ0MXNCQQ?oc=5",
-      "published_at": "2026-12-18T08:00:00Z",
-      "region": "Australia",
-      "topic": "Development"
     },
     {
       "title": "Infrastructure Canberra to no longer stand alone in surprise shake-up",
