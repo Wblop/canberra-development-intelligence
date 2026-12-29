@@ -1,15 +1,39 @@
 {
-  "updated_at": "2026-12-29T07:14:50Z",
+  "updated_at": "2026-12-29T20:01:25Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
-  "feeds_ok": 8,
+  "feeds_ok": 6,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "What's next for property: the ACT's experts weigh in",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9389261/canberra-property-market-outlook-for-2027-what-experts-expect/?src=rss",
+      "published_at": "2026-12-29T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Development"
+    },
+    {
+      "title": "Funding A Shortfall In A Property Development (Video)",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRm1jWW0wZFR5RnpFbXhNRkl4c2U4ODBNY2Z1RWlRR3k0WWl5NVJ4Y1R0UmYza3BZZ21Gb3AtOXdVcF9CRElWbm9XZjJWU0t1QWNEaUZIaHNDT2tIM3pYcy16VFVuVWprWGE4ck8wd3FJS2ZMcXpJemdjQUhvc3RhMEdjbmJPYWUzd3NGNFFlSGUyYkFmSlFfZ2l4VE1qanNTQnZ4R084amgtT0MxMFhvY0JaQ0Rta21wTkdJ?oc=5",
+      "published_at": "2026-12-29T15:53:30Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
+    {
+      "title": "Ingenia Communities Group (ASX:INA) Expands Residential Development Pipeline Through Peet Acquisition",
+      "source": "Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOWY2MXh2azJWSlNVX3NWN0V1MDgwSFJxakN5ZjVhWkFZdEl0ejY5Nno3X2hXZk8zQ19UUXJkOE15dGhxQklIUzk2MDhNaUF1aFNNaGN3UnBCZXJLSFZ4X0JlVm42WUt4N1V5ZmVydnJHaGVEOW5xZ0ZoNUFPU0VTWXRuVWRscXo0Q3ZSZTQ2QkpIV3FLWkhTcUxteDJzUHpIdWluUXJzTDNtb1Y2OWRXT0FqRF9ZS0dyaUxiMTJtN3QwUHFXQ3NuVzN4OVpmbUh2YUhsUQ?oc=5",
+      "published_at": "2026-12-29T11:47:00Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
     {
       "title": "Community presses Byron Council to fight Mitre 10 site rezoning",
       "source": "Echonetdaily",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEt5elppc2ItWWtyMWlfTjJGQ2JLQzEwRTBiNHpuV3B5N2NYUTlyYVNtRkYxa1NKT1lZUW45RXFyZks0NVB1ZlZ4X3BuS3E5Sm5DRkNic19BazNzMTlmN25iREpzLWJDbzJybWtvZVZvUVNyM2twYXFLcHVNREl6aXo0M1hNc2M4UURxbnBCYkJ2ODI5QTdMVENxU3E?oc=5",
-      "published_at": "2026-12-29T02:40:01Z",
+      "published_at": "2026-12-29T07:30:44Z",
       "region": "Australia",
       "topic": "Planning & zoning"
     },
@@ -390,28 +414,12 @@
       "topic": "Land & precincts"
     },
     {
-      "title": "Everything you need to know about the state of Australia’s property markets in 20 charts – December 2026",
-      "source": "Property Update",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkN6RFJtQ3VLaUtjSklFc1pnS2E3X29hUmtROEtwdWtyV0xRSUJENmdkR0hpdmtPb0lRY1k5WXQxMXJYWHBFdElYOGJXdTJQcUhZT05ZcE1DR0tnYWtzN1poVVJvNmVwSkRxMTRBNTRDSTRNWHRJdmJMWUt2M3BkX1NneFdHZEcwRGh2a3JJeklwWURXUVpJU0QyTnllUVlzZmc2c05lenJseGlGOUhzcW5xNkNpQQ?oc=5",
-      "published_at": "2026-12-19T08:00:00Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
       "title": "Red tape strangling efforts to tackle housing crisis",
       "source": "The Canberra Times",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNkdjOUwwT0RfcjNncVpKMGJLZ3VrWHBRQUYzWVlRblVaZktkX0ZBSE5WcjdtOEgzY1ExWE9tQTR2Y25jZkQwdXBFLUV3MC1jdzVQa1hNSFIwdGpLMFZRc0lPYW8wYkMwNWRmZ3ZUOVlQYU5KYmZsOUp3UGNtVDlWRW1IblZVVE5BMk1yNVEwRkJldEhERm1lanF3MDZhNlhmdkE?oc=5",
       "published_at": "2026-12-19T01:30:31Z",
       "region": "Canberra",
       "topic": "Housing & residential"
-    },
-    {
-      "title": "Sydney Harbour Bridge precinct",
-      "source": "Transport for NSW",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oNlFYcTZjdVgtR0tXM1oyNlRnbkZlQVNkU3lIa3JWdjVKRUgyMmVWUy1TS2pZVmlWSUNGUHlSbldfQ09MYkk5TG5qYzFwaG1G?oc=5",
-      "published_at": "2026-12-18T08:00:00Z",
-      "region": "Australia",
-      "topic": "Infrastructure"
     },
     {
       "title": "Infrastructure Canberra to no longer stand alone in surprise shake-up",
@@ -508,14 +516,6 @@
       "published_at": "2026-12-14T22:47:03Z",
       "region": "Canberra",
       "topic": "Land & precincts"
-    },
-    {
-      "title": "New light rail stops cap off milestone year of construction",
-      "source": "Chief Minister, Treasury and Economic Development Directorate",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR09pWmtrLURCbVhodl9kS0hXcHNiYzFDdlVrTUYtTjR0NDlyUEJsSkV3ei1RWVhibms1bkRXN25xc3FrTUtSMmk1SUNYUk9YN1JzYkpYckhORzFmZDZnOGptSlZvbmxXZmJwUWJZN2MyS1JxOTNWLXRaOXpwX01RaXB6V2QwVk9UOUhnNEpBQlIwc0N2Vm1rUHBOX3U2T3VONzN0NFNCZFltbmNvR3NQQmNjc1BjbU1kbVc4V1ZjXzNLSDJWMlpfa2x5My1JTWNYLWRKVS1kRDgtTkFNWGRsZjRRWmtGYnpJcGc?oc=5",
-      "published_at": "2026-12-14T22:29:27Z",
-      "region": "Canberra",
-      "topic": "Infrastructure"
     }
   ]
 }
