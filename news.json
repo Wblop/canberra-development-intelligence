@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-29T20:01:25Z",
+  "updated_at": "2026-12-30T06:37:27Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
-  "feeds_ok": 6,
+  "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "Two homes, two school zones: What happens when Canberra parents share custody?",
+      "source": "Region Canberra",
+      "url": "https://region.com.au/two-homes-two-school-zones-what-happens-when-canberra-parents-share-custody/1018895/",
+      "published_at": "2026-12-29T23:00:12Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Revealed: the Canberra suburb with a median income over $104k",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9403502/barton-kingston-and-forrest-lead-canberras-income-rankings/?src=rss",
+      "published_at": "2026-12-29T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Land & precincts"
+    },
     {
       "title": "What's next for property: the ACT's experts weigh in",
       "source": "The Canberra Times",
@@ -12,6 +28,14 @@
       "published_at": "2026-12-29T18:30:00Z",
       "region": "Canberra",
       "topic": "Development"
+    },
+    {
+      "title": "Affordable community housing land tax exemption",
+      "source": "ACT Government",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTktHZjZlRHh5SkIxQUFsbUFrSGVUZ0drLVVvMzdTWUYzempBbTVBaEh5UFk2R2s3dl9vZmY3aVdyM3NoMmhwUkhYU0ZfSzc1S3pZeXM1NkJsYXo4MXNKNGNGVjdsZHhSckVncG1EbkJ1d01qSy1nWjJMUG1iMDNHdVpsZUpEcU55a2d4MUYta2pjN3dtQ01aMmI2VmwzSm12ajlVTlF2Z0JzVmdLSTljcFotN19nTFBKSk1qc05ZQU5raDIwQ0tzcUVWNW4xUDg?oc=5",
+      "published_at": "2026-12-29T18:26:37Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
     },
     {
       "title": "Funding A Shortfall In A Property Development (Video)",
@@ -492,30 +516,6 @@
       "published_at": "2026-12-16T18:30:00Z",
       "region": "Canberra",
       "topic": "Development"
-    },
-    {
-      "title": "Things to know before planning a reno",
-      "source": "ACT Government",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNUpIbGlDNEFtTEVsNUhLZENMT2NNT0xtVEw3aGV4RF9iU3Nib1hEOUN0Zzc2aHl0QnJtY2NxSzZyVk5Ya1hVWVJtNWVueEpCYWt4MmRXTWhLa2hNQ0ZKSWtpWXNhal9ieXNWaEhiOUJoQzFVQ2tHMFowcGhmZG5acmg4TkxlNFM0NERQcFNURV9CTWFiT19GYjVlbVpDNFBx?oc=5",
-      "published_at": "2026-12-16T08:00:00Z",
-      "region": "Canberra",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "Light rail progress may mean an early ride to Commonwealth Park",
-      "source": "Region Canberra",
-      "url": "https://region.com.au/light-rail-progress-may-mean-an-early-ride-to-commonwealth-park/1023904/",
-      "published_at": "2026-12-15T01:18:48Z",
-      "region": "Canberra",
-      "topic": "Infrastructure"
-    },
-    {
-      "title": "National Security Office Precinct project unmissable, but we can't say much",
-      "source": "Region Canberra",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEh6VFY0bXpheHpUTU5tRjlaUloyQWNlb1F4RzN0WUFqeUxXYlFpNmVZWmRPbmNjdXFzRmE3TmZsanVxWnlDX3lmclR6Y084NGhLTEUzODByQ195dndfUVpzbXJ0S3Q0RWJVNHdkTWRMNnU3SUJyazRkUWsxVEFLLUNyN1l6VXAyRTMwVFI2TmstQ1ZvMEhtb25GaWpTeE5jVWdSZy1aYw?oc=5",
-      "published_at": "2026-12-14T22:47:03Z",
-      "region": "Canberra",
-      "topic": "Land & precincts"
     }
   ]
 }
