@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-30T06:37:27Z",
+  "updated_at": "2026-12-30T19:37:33Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "South Coast homes have dropped in value since COVID. Is it time to jump in?",
+      "source": "The Canberra Times",
+      "url": "https://www.canberratimes.com.au/story/9415431/south-coast-house-prices-hold-steady-as-apartments-fall/?src=rss",
+      "published_at": "2026-12-30T18:30:00Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
+      "title": "Families turn to multigenerational living as housing supply crisis deepens",
+      "source": "The Canberra Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeFhGWmZ5X2xBcTBjTHk0ZFdQYVQtMVdrbDJmSVVCcVZqMVlmTVhqRUtaWkc1aVFyTHRnSjRtX09VOEJZdk4tMm5CcGZQNlVxbEhqN0x6bVBTX3ZzVHNsWGFaeEtlN2lDMndZanJSaHhFX19Qck9LV0dheDZjTllmSGtmeXFtOVl4RHA3YWxTcmVOMkhoWnJIZ1lOM1U0VWpldjZpVlRKV0FRcXZy?oc=5",
+      "published_at": "2026-12-30T02:08:51Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
     {
       "title": "Two homes, two school zones: What happens when Canberra parents share custody?",
       "source": "Region Canberra",
@@ -74,6 +90,14 @@
       "source": "The Times Australia",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbFRkQW9kNlJKa1ROTkJ2akNkVUQ1NHFLak1NQTFVTlBMXzY3X25sNzhWdTZxZXBQSGFWdEVBcVlFOU9pSDBIdTl1ZS1YQ05Xclpqel9VMDIzY3MyU0hRZHZXcDgtMElrbFpnRkVQeTJPSFFwbUZQZFU1Wl9tNDFvWVV1YXlOdmpFcjVubFo2bkJZOTUtS2J3VWdJUlNHQzNMTWlNWmV1X0wwWU9Qb2JSXzZNYkN4dU5NcnV6WjZRQ3F6ckY4dFkwZ0xMekJ5ZkFH?oc=5",
       "published_at": "2026-12-28T13:26:20Z",
+      "region": "Australia",
+      "topic": "Land & precincts"
+    },
+    {
+      "title": "News Corp Australia to Unveil $2 Billion Millennium Square Precinct",
+      "source": "Brisbane Development",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeG9vMnNyTmtoY18xMFppbEN1UzR1dWtSYVcwSFVJQmREWFFmdDJHeVVLd1VBQnJTaklzc21oekhSMzAweGtiaFFRaGF5ajMycUxFczhEY1BubG5XdWpiYXVxNm91eWMweW92WHZpMXpncGlQUFpSakZGVGhIT2lId2h1cm1WOVlaRlBIamFGaXZ6dHdfd1J2SGRRYURBN0tJQjB0RNIBrAFBVV95cUxQM1dUZGhkNzFjb19MMFlsR1l0aGx6ZUZBdDBCU0NfQVVEOWt1MUxpNUtaZmRDTU5tUGp6TVQ5NFdIdHZzbWlQYklfaXRIZEpEbDVMc2pjQlpid29sZVdEZnFRdWFadEh6Ykx2R0NHTUI3MVhSMmc0VEFFMlRyUEZ4TC13Mkp0Z3hxOWlReUVLbDZtR2VxNENVNFJWclRIYXJHT2ppVWNhcmdGbmts?oc=5",
+      "published_at": "2026-12-27T06:38:23Z",
       "region": "Australia",
       "topic": "Land & precincts"
     },
@@ -238,6 +262,14 @@
       "topic": "Land & precincts"
     },
     {
+      "title": "Woollahra Station Activation",
+      "source": "Transport for NSW",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNejlOS2p0TVphb1JFRWV3TW1iQUZQelRQb0ZObGJuZjYwVS1MQ01xVDlrRlVqQUdUTE8wWjVlZkV5ZHMxaGZkWFBxbFRqcjNWVGhSR3ZFOWpBOC1JQ0RBSHhkS1V5UnlYZVhfbzFTQjhkd0dXc0JMVzFGRGgyZnAteExsYk1YcWNsUlJoeXYtdTg?oc=5",
+      "published_at": "2026-12-22T08:00:00Z",
+      "region": "Australia",
+      "topic": "Infrastructure"
+    },
+    {
       "title": "Hospital bed crisis demands housing rethink: Retirement Living Council",
       "source": "Property Council Australia",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDNGdlpYY092ZUlHTklxTXVvWldXNk5qMm00MDh2Y3lKd2stQ3VTTVdOcEVYQVh0SF90R0ZJQVV5ajNCNUhuYlJIeGtmYkdIOHhRUDhKNFRubkQwaFlCdWRBR09ZeVlCWHd6VW5laTFFQjZmNklYVTBnWHJDcFJQaGxtNjJjdjhiOWhrdkg1YTU4SVRMd000RUpQeVY2bkVycXdzY3QwTXFHZVkxTXFjVW90S08zY3NVdUEw?oc=5",
@@ -267,14 +299,6 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQk1VZllmVVZ4MjhWZ0pFME8yWENEVDQwTV93aXhiSmhlOHdJSmxYc3BFRzhqRGZDU2xzV2hBNHJua1NQajZRVklLbDRLdkVNZ3FzLVg3RlV1LUN2SVFWM1pTT1UyMGF4S1Z3ZDY2TDA5RWR3TVdsYU5sRHMwbWh1WFAxWHd3d2ZXMzIyZ0Y5RHA2VVZFNVZZTzFydXI1bEU3d2haLUtB?oc=5",
       "published_at": "2026-12-22T03:12:22Z",
       "region": "Australia",
-      "topic": "Housing & residential"
-    },
-    {
-      "title": "Families turn to multigenerational living as housing supply crisis deepens",
-      "source": "The Canberra Times",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeFhGWmZ5X2xBcTBjTHk0ZFdQYVQtMVdrbDJmSVVCcVZqMVlmTVhqRUtaWkc1aVFyTHRnSjRtX09VOEJZdk4tMm5CcGZQNlVxbEhqN0x6bVBTX3ZzVHNsWGFaeEtlN2lDMndZanJSaHhFX19Qck9LV0dheDZjTllmSGtmeXFtOVl4RHA3YWxTcmVOMkhoWnJIZ1lOM1U0VWpldjZpVlRKV0FRcXZy?oc=5",
-      "published_at": "2026-12-22T01:15:43Z",
-      "region": "Canberra",
       "topic": "Housing & residential"
     },
     {
@@ -316,14 +340,6 @@
       "published_at": "2026-12-21T22:51:11Z",
       "region": "Australia",
       "topic": "Planning & zoning"
-    },
-    {
-      "title": "Woollahra Station Activation",
-      "source": "Transport for NSW",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNejlOS2p0TVphb1JFRWV3TW1iQUZQelRQb0ZObGJuZjYwVS1MQ01xVDlrRlVqQUdUTE8wWjVlZkV5ZHMxaGZkWFBxbFRqcjNWVGhSR3ZFOWpBOC1JQ0RBSHhkS1V5UnlYZVhfbzFTQjhkd0dXc0JMVzFGRGgyZnAteExsYk1YcWNsUlJoeXYtdTg?oc=5",
-      "published_at": "2026-12-21T22:22:04Z",
-      "region": "Australia",
-      "topic": "Infrastructure"
     },
     {
       "title": "United Overseas Australia (ASX:UOS) Expands Its Vietnam Development Footprint",
@@ -422,14 +438,6 @@
       "topic": "Development"
     },
     {
-      "title": "A rezoning headline is only the beginning for a property owner",
-      "source": "The Times Australia",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbFU3RW4wUFVvbTZBb25kQzFSSl9ULTVOS3NWVE5NSms4cWlvZWNxVWgzSTdrMk4tNG1XNzUtWXZRWk9rVVJOVS1sT3FsdXlfbm5DQ296VXc2UXdSdmJKam1iajNaSHdYZ3dCM1diNm1xNERYd0NFdmZFd2VFY0tXOGlfdW96LUR6NFloVnJCVmZ4SF9xUTRUcDY4ekY0Ym1QTGhMTmhBLUo5ZGM2S3JsRTBn?oc=5",
-      "published_at": "2026-12-20T03:34:30Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
-    },
-    {
       "title": "Rents jumped 8.2 per cent in this suburb while property values plummeted",
       "source": "The Canberra Times",
       "url": "https://www.canberratimes.com.au/story/9412020/canberra-rents-rise-in-inner-suburbs-as-house-prices-fall/?src=rss",
@@ -508,14 +516,6 @@
       "published_at": "2026-12-16T18:45:56Z",
       "region": "Canberra",
       "topic": "Housing & residential"
-    },
-    {
-      "title": "The new super rule you should check before buying an investment property",
-      "source": "The Canberra Times",
-      "url": "https://www.canberratimes.com.au/story/9409656/buying-property-with-super-smsf-rules-and-costs-explained/?src=rss",
-      "published_at": "2026-12-16T18:30:00Z",
-      "region": "Canberra",
-      "topic": "Development"
     }
   ]
 }
