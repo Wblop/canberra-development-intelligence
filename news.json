@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:32:18Z",
+  "updated_at": "2026-12-31T19:54:21Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
@@ -102,6 +102,14 @@
       "topic": "Land & precincts"
     },
     {
+      "title": "Western Sydney Airport Metro white elephant fears spark calls for mass rezoning",
+      "source": "9Now",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNFpabW9RM0xoYTVhV3NIem5sZi1aTWpLWVFpd2VMRUFZRlZzQ1hwMlJ0WElSY3g0QU9telA0U1hBejFnVEZTVzdRemx0b0RxaGhIcFVOd3VFaE5abFRSejJvQWl2QnR0US1hTHZuQk53bFFpSlFJT0NCeEt2dGN1Qmt1ZURPRGR2S3ZoZw?oc=5",
+      "published_at": "2026-12-28T07:13:16Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
       "title": "News Corp Australia to Unveil $2 Billion Millennium Square Precinct",
       "source": "Brisbane Development",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeG9vMnNyTmtoY18xMFppbEN1UzR1dWtSYVcwSFVJQmREWFFmdDJHeVVLd1VBQnJTaklzc21oekhSMzAweGtiaFFRaGF5ajMycUxFczhEY1BubG5XdWpiYXVxNm91eWMweW92WHZpMXpncGlQUFpSakZGVGhIT2lId2h1cm1WOVlaRlBIamFGaXZ6dHdfd1J2SGRRYURBN0tJQjB0RNIBrAFBVV95cUxQM1dUZGhkNzFjb19MMFlsR1l0aGx6ZUZBdDBCU0NfQVVEOWt1MUxpNUtaZmRDTU5tUGp6TVQ5NFdIdHZzbWlQYklfaXRIZEpEbDVMc2pjQlpid29sZVdEZnFRdWFadEh6Ykx2R0NHTUI3MVhSMmc0VEFFMlRyUEZ4TC13Mkp0Z3hxOWlReUVLbDZtR2VxNENVNFJWclRIYXJHT2ppVWNhcmdGbmts?oc=5",
@@ -116,6 +124,14 @@
       "published_at": "2026-12-25T22:30:39Z",
       "region": "Canberra",
       "topic": "Housing & residential"
+    },
+    {
+      "title": "United Overseas Australia (ASX:UOS) Highlights Development Sales and Its Expanding Property Pipeline",
+      "source": "Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMHBuanJwaVZBazhhdzZHa2NrU1YyWmt2eC05cE50V2ZETy0wZ1ZsRlg5WW80Z1p1dXFWc2Jtc21VcGRWdHdHTzA1N2xnZ3RnZ3drbU9CNDllZVVUN1FIWnlLcUhRTWx5akl3ZDJoNFRoS1lnZFFJLTRzang1Z3BmR1ppLU4wQmNwVzFwa2dENnEtZzhfSUNzc0tfS2MybG95OGp3dGMwcktIY29NZFdWYlZtU2NTWXRqYXVBU3N1SU0ybXUxbEd0SVpSRk9NVjhNd0tN?oc=5",
+      "published_at": "2026-12-25T10:05:00Z",
+      "region": "Australia",
+      "topic": "Development"
     },
     {
       "title": "7 facilities in 7 years: Sydney’s sports precinct takes shape",
@@ -382,14 +398,6 @@
       "topic": "Planning & zoning"
     },
     {
-      "title": "The $19bn Vietnamese Development Giant Quietly Circling Australia",
-      "source": "The Urban Developer",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcGNpMldVb25fVzRUeC1pSUQ5bnRrM3ZFMlFrQWFWb0NDek5wcjBQSExKa2xjZ0Z5N19CcE5VelFKbWNnZHJKX3BzVGhwRDRiWUpCUDkxUUY2ckNGdnFLSXgtSWhJeUNibDA2WElJcWxVaFpoUGkzZFd3ZEF6R09ONjRSQ2Q5MTllS2dmalBpN18wNHhPUTRCSU5BSzFiTXpnUmRHOWhGUEV2T2o3SlFOVHFwbXJvWW5z?oc=5",
-      "published_at": "2026-12-21T01:39:21Z",
-      "region": "Australia",
-      "topic": "Development"
-    },
-    {
       "title": "Developer Shane Anderson given jail term over bikie threats at building site",
       "source": "Region Canberra",
       "url": "https://region.com.au/developer-shane-anderson-given-jail-term-over-bikie-threats-at-building-site/1026116/",
@@ -404,14 +412,6 @@
       "published_at": "2026-12-21T00:30:00Z",
       "region": "Canberra",
       "topic": "Development"
-    },
-    {
-      "title": "Werrington Precinct approval unlocks new homes in Western Sydney",
-      "source": "NSW Government",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FIS2Vtc0VDS25SUENoRnFUVVRlNkdIYmZSbGVQZmFyS1NtcGxpU21ya1RSWHl6eTktemxCRHVzdTJxaktOay1mamFZc1hjQ3VCWGsyV3E4cTNOemJkcWNsNEJfSHNqcXk5cU9PR3ZNQ3BSc1pTb2YtQlpWQWJLZlJlNE5Cbks2NXE4ZFZmejlYQm5qM0QwaW5peTU1MjFNdF9DUWJxV1U?oc=5",
-      "published_at": "2026-12-20T22:23:35Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
     },
     {
       "title": "Child care and medical centres proposed next to Village townhouse project in Weston",
