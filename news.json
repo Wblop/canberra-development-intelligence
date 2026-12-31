@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-30T19:37:33Z",
+  "updated_at": "2026-12-31T06:32:18Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "The north shore Liberals vowing to end NSW Labor’s housing policies",
+      "source": "SMH.com.au",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaXRZSVViUjZ3a1RqeDNjc1ZFdUJua0kzYmloQXF4cGVRWnZkZHNLT2IwZFdPZTVPaVdRLTlEODRBYkctSEZLamxBV0dyRHNLa3VhRkpFektmLWx2ekZYMVo0RGJieFRPTUhXLThDMmY0ZTd3OUJsOUpiY09SYmtfNjhoQ3Jtc0xyU3hmUzh0RnpYUEo2azdjQUhOdkswdzB0eTV4QUdPWXFoOVZzWmJKQjEtVjNCSmNKNGh2eDNENFBqdw?oc=5",
+      "published_at": "2026-12-31T00:45:00Z",
+      "region": "Australia",
+      "topic": "Housing & residential"
+    },
     {
       "title": "South Coast homes have dropped in value since COVID. Is it time to jump in?",
       "source": "The Canberra Times",
@@ -402,14 +410,6 @@
       "source": "NSW Government",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FIS2Vtc0VDS25SUENoRnFUVVRlNkdIYmZSbGVQZmFyS1NtcGxpU21ya1RSWHl6eTktemxCRHVzdTJxaktOay1mamFZc1hjQ3VCWGsyV3E4cTNOemJkcWNsNEJfSHNqcXk5cU9PR3ZNQ3BSc1pTb2YtQlpWQWJLZlJlNE5Cbks2NXE4ZFZmejlYQm5qM0QwaW5peTU1MjFNdF9DUWJxV1U?oc=5",
       "published_at": "2026-12-20T22:23:35Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
-    },
-    {
-      "title": "Woods Bagot's landscape-led Mosman residential development wins planning approval",
-      "source": "Architecture & Design",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEYxUGJ6TGo0bWlkZmdxU050ZDhWeGxGZy1sRUNFbzhBRzdoYUJYODVfM1puQXRqZWJKZVBjWGpqUjc5Q3lwLV9heFgtWGVuTGt2Q1RBelk2b3VDMjRiUWZLY1FQWFgwcUZtZ1ZIVE1pNDdOb0R2ZHMyQlBaUVZqcDF5SHZ6cGxVWEh2QnJiSnFCX00yM2dMTktqWlhoM2U4Smtvd180RFlVcVU?oc=5",
-      "published_at": "2026-12-20T20:48:35Z",
       "region": "Australia",
       "topic": "Planning & zoning"
     },
