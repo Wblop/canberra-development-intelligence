@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:54:21Z",
+  "updated_at": "2027-01-01T07:01:11Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
   "feeds_ok": 8,
@@ -214,6 +214,14 @@
       "topic": "Housing & residential"
     },
     {
+      "title": "2026: Delivering more homes, more choice and a more affordable Canberra",
+      "source": "Chief Minister, Treasury and Economic Development Directorate",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNUJEYXhKNFAxSWZ0emRQX0g2S1k2bzBCeVI2b2R5Y0htMFdFU3ZGTFZzaDI3Rnp1WHBoc0plQ0F4MTZFbmdvN3BpbjI3cUtLV0tWeVhjT3JtdXJQeklHTG5BX0dxbjBqOFZ0dnJuZWM3YzVtRC1OTHRQMzhFUFFNb2M1SjNqeVV2S09pWEV6Z1lVZEtvdnVMR2dXT1ZOY0wtVjVaVWh3Q1oxTzhDR3ItSHQ5c241Nnp3cWpabXJmdDR0QVIxeDduWU1oQTlQZHpBYWZGaGdJb3F5TzBIQVJiOXk4d3JFUDZuUDFjRmxPVUppblZLbGc?oc=5",
+      "published_at": "2026-12-23T08:00:00Z",
+      "region": "Canberra",
+      "topic": "Housing & residential"
+    },
+    {
       "title": "This three-year-old Adelaide business has helped fund more than 100 new homes, with 34 more in the pipeline",
       "source": "Glam Adelaide",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb2VjV3duT0FaRWkxQnliOW9LXzJXak1OUmotNmdPZHFFQUpTWkFjc2lJclhsODhQNWxhT2hzMzRKUVVHaEVBb2N3WW9TZlFQdzN2R3NtS2ZzMmNJM2JoV0pyaXVXeVFhRDFMejdLc0Nrb0p0RW92QjdVSnpucVVLYnVNdElPX0QxVHpPcnhiNWljcjVpNVl2UnFJRXV3N29SXzA0aGdUZw?oc=5",
@@ -236,14 +244,6 @@
       "published_at": "2026-12-23T00:30:26Z",
       "region": "Canberra",
       "topic": "Development"
-    },
-    {
-      "title": "2026: Delivering more homes, more choice and a more affordable Canberra",
-      "source": "Chief Minister, Treasury and Economic Development Directorate",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNUJEYXhKNFAxSWZ0emRQX0g2S1k2bzBCeVI2b2R5Y0htMFdFU3ZGTFZzaDI3Rnp1WHBoc0plQ0F4MTZFbmdvN3BpbjI3cUtLV0tWeVhjT3JtdXJQeklHTG5BX0dxbjBqOFZ0dnJuZWM3YzVtRC1OTHRQMzhFUFFNb2M1SjNqeVV2S09pWEV6Z1lVZEtvdnVMR2dXT1ZOY0wtVjVaVWh3Q1oxTzhDR3ItSHQ5c241Nnp3cWpabXJmdDR0QVIxeDduWU1oQTlQZHpBYWZGaGdJb3F5TzBIQVJiOXk4d3JFUDZuUDFjRmxPVUppblZLbGc?oc=5",
-      "published_at": "2026-12-22T23:13:28Z",
-      "region": "Canberra",
-      "topic": "Housing & residential"
     },
     {
       "title": "A big year of infrastructure delivery for Canberra",
@@ -478,18 +478,18 @@
       "topic": "Infrastructure"
     },
     {
-      "title": "Summer travel impacts for Light Rail Stage 2A",
-      "source": "ACT Government",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1BySnlHeFV3T1VHdElqNXVBNWZTV3hiN215UldiRkJLaXVyNmRzYmh2LWlnZGdxMDJZd2IwQkRMZVRfZnV1elZiX1I0eGdtaWtVSmZiMWRNRHVRZlU5VUxmTDJUTEJyTXNpUGlPWTZhLXBQU3QzbDBuRWpYeG1DeEZBWmFfbUhBQi0yUWFScVhCT2JabzFZdE9NMDBIVXFZckJLV1FNQnZxa0k?oc=5",
+      "title": "Commonwealth Avenue closures and rail replacement buses in December and January",
+      "source": "Chief Minister, Treasury and Economic Development Directorate",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQd2VreU5kb3loVmdaMGVGeFdYN1VGM09Za1lFZGduZnRqakJCbVNaVEd1cjgtbE5JODc0eFZLRXRCbVVaUTFvOHBpYlZpaTEyT2xMUFRVZnZKY1V1WGlQWjhKdEJlM3Y4YjFRWUFKc1Q4eERSZ0RicTQ4UVBHTG5JcHc4M29VWFRzcEJWNkFURjBMblBXdzZJTkNheFRyMEtDMW5pY1VISHZkamxDdDgtMHljQWtVWC1Ec1FGVkxnMnFOV1JTZ0Zwdy04c1RiY29KVVZVWFpBdEljMTM3M2ZMaDUzeFRMdzhLVEVZWEdmT3F0MFlNRzBvbmQ0WmpkZi1XUEZNVnY1dWNxbWFNVGFyZE9Sb3NPd29GSVhz?oc=5",
       "published_at": "2026-12-17T08:00:00Z",
       "region": "Canberra",
       "topic": "Infrastructure"
     },
     {
-      "title": "Commonwealth Avenue closures and rail replacement buses in December and January",
-      "source": "Chief Minister, Treasury and Economic Development Directorate",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQd2VreU5kb3loVmdaMGVGeFdYN1VGM09Za1lFZGduZnRqakJCbVNaVEd1cjgtbE5JODc0eFZLRXRCbVVaUTFvOHBpYlZpaTEyT2xMUFRVZnZKY1V1WGlQWjhKdEJlM3Y4YjFRWUFKc1Q4eERSZ0RicTQ4UVBHTG5JcHc4M29VWFRzcEJWNkFURjBMblBXdzZJTkNheFRyMEtDMW5pY1VISHZkamxDdDgtMHljQWtVWC1Ec1FGVkxnMnFOV1JTZ0Zwdy04c1RiY29KVVZVWFpBdEljMTM3M2ZMaDUzeFRMdzhLVEVZWEdmT3F0MFlNRzBvbmQ0WmpkZi1XUEZNVnY1dWNxbWFNVGFyZE9Sb3NPd29GSVhz?oc=5",
-      "published_at": "2026-12-17T02:09:24Z",
+      "title": "Summer travel impacts for Light Rail Stage 2A",
+      "source": "ACT Government",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1BySnlHeFV3T1VHdElqNXVBNWZTV3hiN215UldiRkJLaXVyNmRzYmh2LWlnZGdxMDJZd2IwQkRMZVRfZnV1elZiX1I0eGdtaWtVSmZiMWRNRHVRZlU5VUxmTDJUTEJyTXNpUGlPWTZhLXBQU3QzbDBuRWpYeG1DeEZBWmFfbUhBQi0yUWFScVhCT2JabzFZdE9NMDBIVXFZckJLV1FNQnZxa0k?oc=5",
+      "published_at": "2026-12-17T08:00:00Z",
       "region": "Canberra",
       "topic": "Infrastructure"
     },
