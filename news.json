@@ -1,10 +1,18 @@
 {
-  "updated_at": "2027-01-01T19:55:17Z",
+  "updated_at": "2027-01-02T06:31:22Z",
   "refresh_method": "GitHub Actions; publisher and Google News RSS",
   "note": "Headlines from external publishers; linked sources are responsible for accuracy. Not independently fact-checked.",
-  "feeds_ok": 8,
+  "feeds_ok": 6,
   "feeds_checked": 8,
   "articles": [
+    {
+      "title": "Binyan Studios - Architecture Before Construction",
+      "source": "yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1vY0k4U2RmV2VwUWdabnlwNEhtdjVQcDJnakotSm1xa244OXh1RFNYT08wV1djMU10Ui15TXNheEdyNWFFNmt2WjFn?oc=5",
+      "published_at": "2027-01-01T21:25:08Z",
+      "region": "Australia",
+      "topic": "Development"
+    },
     {
       "title": "Families turn to multigenerational living as housing supply crisis deepens",
       "source": "The Canberra Times",
@@ -294,6 +302,14 @@
       "topic": "Infrastructure"
     },
     {
+      "title": "Robin Khuda adds builder to development empire",
+      "source": "realestatesource",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd01sYVBFd3prcEQ5OHMtbUxuZGFNNXUyQWlraVJoWlJ5ZlR1YjUyMnBVd0ZXclNCYnNWNnJyemR6TVFYWnVQdHJaYkFsSzJPUmVudW9fS29BSEtaVVV5dndhTFQ4SEoxcHpTUXA1ajJhQzk3clhWNUtqV2tnZWU1MnhXVmtjTVhkbWk0?oc=5",
+      "published_at": "2026-12-22T08:00:00Z",
+      "region": "Australia",
+      "topic": "Planning & zoning"
+    },
+    {
       "title": "Hospital bed crisis demands housing rethink: Retirement Living Council",
       "source": "Property Council Australia",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDNGdlpYY092ZUlHTklxTXVvWldXNk5qMm00MDh2Y3lKd2stQ3VTTVdOcEVYQVh0SF90R0ZJQVV5ajNCNUhuYlJIeGtmYkdIOHhRUDhKNFRubkQwaFlCdWRBR09ZeVlCWHd6VW5laTFFQjZmNklYVTBnWHJDcFJQaGxtNjJjdjhiOWhrdkg1YTU4SVRMd000RUpQeVY2bkVycXdzY3QwTXFHZVkxTXFjVW90S08zY3NVdUEw?oc=5",
@@ -324,14 +340,6 @@
       "published_at": "2026-12-22T03:12:22Z",
       "region": "Australia",
       "topic": "Housing & residential"
-    },
-    {
-      "title": "Robin Khuda adds builder to development empire",
-      "source": "realestatesource",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd01sYVBFd3prcEQ5OHMtbUxuZGFNNXUyQWlraVJoWlJ5ZlR1YjUyMnBVd0ZXclNCYnNWNnJyemR6TVFYWnVQdHJaYkFsSzJPUmVudW9fS29BSEtaVVV5dndhTFQ4SEoxcHpTUXA1ajJhQzk3clhWNUtqV2tnZWU1MnhXVmtjTVhkbWk0?oc=5",
-      "published_at": "2026-12-22T01:00:48Z",
-      "region": "Australia",
-      "topic": "Planning & zoning"
     },
     {
       "title": "WA’s Ageing Population Fuels New Wave of Seniors Housing Development",
@@ -388,14 +396,6 @@
       "published_at": "2026-12-21T08:00:00Z",
       "region": "Australia",
       "topic": "Development"
-    },
-    {
-      "title": "Run the AO: Exclusive first-look at AO precinct before gates open",
-      "source": "Australian Open",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRUdQLUhVSUwxLVR0T1k0bThEa283aW1vRTNJQ2lnS01YbHRRbmNGaFFIZm5TWGZZbk5vRi1CVEdZZkRHODc1WEtKUHZXOWltRUxUakRFb3FsVS1ueEI3Vy1Jd3Y0UWdyazBZYzBzLU4yZmxwUEZ2NWRXbEFOQ0dSZ3dIUS1ydFhfT2RCNw?oc=5",
-      "published_at": "2026-12-21T04:11:56Z",
-      "region": "Australia",
-      "topic": "Land & precincts"
     },
     {
       "title": "Developer Shane Anderson given jail term over bikie threats at building site",
